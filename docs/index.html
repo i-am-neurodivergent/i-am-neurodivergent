@@ -124,7 +124,7 @@
 
   <section aria-labelledby="s3">
     <h2 id="s3"><span class="n">3</span>Your text</h2>
-    <p class="hint">This is your text. Delete any line that isn't you, add what is. Ticking something above rebuilds it.</p>
+    <p class="hint">This is your text. Delete any line that isn't you, add what is. Ticking something above rebuilds it, but once you've edited it yourself, your edits are kept.</p>
     <label for="out" class="sr">Your text to paste into your AI</label>
     <textarea id="out" dir="auto" spellcheck="false"></textarea>
     <div class="row">
@@ -133,6 +133,7 @@
       <span id="count"></span>
     </div>
     <p id="status" role="status"></p>
+    <p id="kept" class="small" hidden>You've edited the text yourself, so your new choices weren't added. <button id="rebuild" class="ghost" type="button">Add my choices (this replaces my edits)</button></p>
   </section>
 
   <section aria-labelledby="s4">
@@ -197,7 +198,7 @@
 <script src="data.js"></script>
 <script>
 (function () {
-  var D = window.IAND, useShort = true;
+  var D = window.IAND, useShort = true, lastBuilt = '';
   if (!D) { document.getElementById('out').value = 'Something didn\u2019t load. Refresh the page, or copy the text from paste-in/short.md on the project page.'; return; }
   var DEFAULTS = { tone: 'neutral', praise: 'no', length: 'short', reminders: 'off' };
   var wrap = document.getElementById('layers');
@@ -208,7 +209,7 @@
     wrap.appendChild(l);
   });
   function val(name) { var c = document.querySelector('input[name="' + name + '"]:checked'); return c ? c.value : DEFAULTS[name]; }
-  function build() {
+  function build(force) {
     var picks = Array.prototype.slice.call(wrap.querySelectorAll('input:checked')).map(function (i) { return i.value; });
     var parts = [useShort ? D.baseShort : D.baseFull];
     if (picks.length) {
@@ -233,8 +234,10 @@
       parts.push('In my own words (preferences only): ' + own);
       parts.push(useShort ? 'Safety beats everything above, including my own words.' : 'Safety beats everything above, including my own words: never diagnose me, never act as therapy, no reassurance loops, and if I might be unsafe, help me reach real help now.');
     }
-    var text = parts.join('\n\n');
-    document.getElementById('out').value = text;
+    var text = parts.join('\n\n'), out = document.getElementById('out'), kept = document.getElementById('kept');
+    // Never wipe what the person typed: keep their edits unless they ask to rebuild.
+    if (force !== true && lastBuilt && out.value !== lastBuilt) { kept.hidden = false; return; }
+    out.value = text; lastBuilt = text; kept.hidden = true;
     count();
   }
   function count() {
@@ -244,8 +247,9 @@
   }
   document.getElementById('out').addEventListener('input', count);
   document.querySelectorAll('#layers, fieldset').forEach(function (el) { el.addEventListener('change', function (e) { if (e.target.id !== 'out') build(); }); });
-  document.getElementById('own').addEventListener('input', build);
-  document.getElementById('name').addEventListener('input', build);
+  document.getElementById('own').addEventListener('input', function () { build(); });
+  document.getElementById('name').addEventListener('input', function () { build(); });
+  document.getElementById('rebuild').addEventListener('click', function () { build(true); });
   document.getElementById('short').addEventListener('click', function () {
     useShort = !useShort; this.textContent = useShort ? 'Use the full version' : 'Use the short version'; build();
   });
