@@ -7,8 +7,8 @@
 <h1 align="center">i am neurodivergent</h1>
 
 <p align="center">
-  <strong>Sag deiner KI, was du brauchst. Sie wird besser, nicht kleiner.</strong><br>
-  Antworten, die so funktionieren wie dein Gehirn. In ChatGPT, Claude, Gemini und Programmier-Tools.<br>
+  <strong>Sag deiner KI, was du brauchst. Sie begegnet dir da, wo du gerade bist.</strong><br>
+  Antworten, die so funktionieren wie dein Gehirn. In Claude, ChatGPT, Gemini und Programmier-Tools.<br>
   Für autistische Gehirne und für Gehirne mit ADHS, AuDHD, PDA, Legasthenie, Dyspraxie und vielem mehr. Keine Diagnose nötig. Kostenlos.
 </p>
 
@@ -44,7 +44,7 @@ Also machen die meisten von uns am Ende das, was wir überall sonst auch machen.
 
 ## So bekommst du es
 
-- **Chat-Apps (ChatGPT, Claude, Gemini):** [die Auswahlseite](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). Ankreuzen, kopieren, einmal einfügen. Nichts, was du ankreuzt, verlässt die Seite.
+- **Chat-Apps (Claude, ChatGPT, Gemini):** [die Auswahlseite](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). Ankreuzen, kopieren, einmal einfügen. Nichts, was du ankreuzt, verlässt die Seite.
 - **Programmier-Tools (Claude Code, Cursor, Copilot, Gemini CLI, Codex):** Füge das hier bei deinem Agenten ein:
 
   ```text

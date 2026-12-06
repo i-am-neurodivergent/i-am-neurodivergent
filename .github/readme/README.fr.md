@@ -7,8 +7,8 @@
 <h1 align="center">i am neurodivergent</h1>
 
 <p align="center">
-  <strong>Dites à votre IA ce dont vous avez besoin. Elle devient meilleure, pas plus limitée.</strong><br>
-  Des réponses qui fonctionnent comme votre cerveau, dans ChatGPT, Claude, Gemini et les outils de programmation.<br>
+  <strong>Dites à votre IA ce dont vous avez besoin. Elle s'adapte à vous, là où vous en êtes.</strong><br>
+  Des réponses qui fonctionnent comme votre cerveau, dans Claude, ChatGPT, Gemini et les outils de programmation.<br>
   Pour les cerveaux TDAH, autistes, AuDHD, PDA, dyslexiques, dyspraxiques et bien d'autres. Pas besoin de diagnostic. C'est gratuit.
 </p>
 
@@ -44,7 +44,7 @@ Alors la plupart d'entre nous finissent par faire ce qu'on fait partout ailleurs
 
 ## L'obtenir
 
-- **Applications de chat (ChatGPT, Claude, Gemini) :** [le sélecteur](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). Cochez, copiez, collez une seule fois. Rien de ce que vous cochez ne quitte la page.
+- **Applications de chat (Claude, ChatGPT, Gemini) :** [le sélecteur](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). Cochez, copiez, collez une seule fois. Rien de ce que vous cochez ne quitte la page.
 - **Outils de programmation (Claude Code, Cursor, Copilot, Gemini CLI, Codex) :** collez ceci dans votre agent :
 
   ```text
