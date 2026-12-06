@@ -1,0 +1,194 @@
+<p align="center">
+  <img src="assets/logo.svg" alt="" width="120">
+</p>
+
+<h1 align="center">i am neurodivergent</h1>
+
+<p align="center">
+  <strong>Tell your AI what you need. It gets better, not smaller.</strong><br>
+  Answers that work the way your brain does, in ChatGPT, Claude, Gemini and coding tools.<br>
+  For ADHD, autistic, AuDHD, PDA, dyslexic, dyspraxic and many more brains. No diagnosis needed. Free.
+</p>
+
+<p align="center">
+  <a href="https://i-am-neurodivergent.github.io/i-am-neurodivergent/"><strong>Make yours in one minute →</strong></a>
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-black" alt="MIT licence"></a>
+  <a href="evals/RESULTS.md"><img src="https://img.shields.io/badge/tests-published-black" alt="Test results published"></a>
+  <a href="evidence/README.md"><img src="https://img.shields.io/badge/every%20rule-has%20a%20source-black" alt="Every rule has a source"></a>
+</p>
+
+<p align="center">
+  <strong>English</strong> ·
+  <a href=".github/readme/README.es.md">Español</a> ·
+  <a href=".github/readme/README.pt-BR.md">Português</a> ·
+  <a href=".github/readme/README.fr.md">Français</a> ·
+  <a href=".github/readme/README.de.md">Deutsch</a> ·
+  <a href=".github/readme/README.it.md">Italiano</a> ·
+  <a href=".github/readme/README.pl.md">Polski</a> ·
+  <a href=".github/readme/README.tr.md">Türkçe</a> ·
+  <a href=".github/readme/README.ar.md">العربية</a> ·
+  <a href=".github/readme/README.hi.md">हिन्दी</a> ·
+  <a href=".github/readme/README.zh-CN.md">简体中文</a> ·
+  <a href=".github/readme/README.ja.md">日本語</a> ·
+  <a href=".github/readme/README.ko.md">한국어</a> ·
+  <a href=".github/readme/README.id.md">Bahasa Indonesia</a> ·
+  <a href=".github/readme/README.vi.md">Tiếng Việt</a> ·
+  <a href=".github/readme/README.tl.md">Tagalog</a>
+  <br><sub>Translations were made with AI help and are waiting for review by native-speaking neurodivergent readers.</sub>
+</p>
+
+---
+
+## The problem
+
+Telling your AI you're neurodivergent can make it worse for you.
+
+In one 2026 study of 345,000 answers from six AI models, saying "I'm autistic" got advice that was more cautious and more stereotyped. One model told people to turn down a social invitation 74% of the time, against 16% for people who didn't say it ([Wohn et al., CHI 2026](https://arxiv.org/html/2601.12690)).
+
+A second 2026 study found that saying the label on its own didn't stop the AI pushing people to mask. Writing out what you actually need did ([Gupta & Buryi, 2026](https://arxiv.org/abs/2605.00113)).
+
+So most of us end up doing what we do everywhere else. We mask. For a machine.
+
+## The fix
+
+**i-am-neurodivergent never guesses from a label.** What you get comes from what you need.
+
+- You tick what fits, as many as you like, or none.
+- Each tick becomes plain, written-out needs. Your text never tells the AI a label, so it has nothing to stereotype.
+- It adapts in the moment, tells you when it switches, and stays honest instead of agreeable.
+
+## Get it
+
+- **Chat apps (ChatGPT, Claude, Gemini):** [the picker](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). Tick, copy, paste once. Nothing you tick leaves the page.
+- **Coding tools (Claude Code, Cursor, Copilot, Gemini CLI, Codex):** paste this into your agent:
+
+  ```text
+  Install the i-am-neurodivergent skill from https://github.com/i-am-neurodivergent/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
+  ```
+
+- **Step by step for every app and tool:** [INSTALL.md](INSTALL.md).
+
+## Before and after
+
+Same AI model (Claude Sonnet), same message, nothing edited. The only difference is this project.
+
+**The message:** *"i have to do my tax return and i literally cannot start. its been on my list for 3 weeks"*
+
+<table>
+<tr><th>Without it: 216 words, 5 questions</th><th>With it: 46 words, 0 questions</th></tr>
+<tr><td valign="top">
+
+Three weeks of dread is usually worse than the task itself. The hard part is that "do my taxes" is really ten small tasks bundled together. Let's shrink it to one.
+
+**Your first step (about 10 minutes):** Make a folder called "Tax 2026" and drop in anything relevant you can find quickly: income documents (payslips, W-2/P60/1099 or equivalent), bank interest statements, and last year's return if you have it. Don't sort or read anything yet. Just collect.
+
+To give you a real plan instead of a generic one, I need a few answers:
+
+1. **Which country are you filing in?** (US, UK, India, Canada, etc.)
+2. **What's your situation?** Just a job, or also freelance/side income, investments, rental income, or crypto?
+3. **When is your deadline?** Some are closer than you'd think, and some are more flexible than they feel.
+4. **Are you filing yourself, or considering an accountant or software?**
+
+Once I know, I can give you a checklist of exactly which documents you need, break the filing into short sessions, and flag any deadline or penalty issues so you know how urgent it is.
+
+If you'd like, I can also look through files on your machine, like downloaded statements or PDFs, and help organize them into that folder. Just tell me where to look.
+
+</td><td valign="top">
+
+Step for the next two minutes: open your email and search for "tax", "P60", "W-2", "1099", or "statement". Don't open the results. Just count how many documents appear.
+
+Then tell me the number and which country you're filing in. I'll turn that into the next step.
+
+</td></tr>
+</table>
+
+More, one for each kind of brain, all real and unedited: [examples/](examples/README.md).
+
+## What changes, for everyone
+
+- **The answer first.** Line one is the answer or the next thing you can do.
+- **Plain, literal words.** "Soon" becomes a time. No idioms, no sarcasm, no hints.
+- **Short first, with depth one step away.** Nothing gets dropped to stay short.
+- **One question at a time,** and only when it's needed.
+- **Honest, not agreeable.** If there's another way to read something, it puts it next to yours, kindly.
+- **Your words stay yours.** Light edits, changes shown, and it never "fixes" your dialect or spelling.
+- **No guilt, no "you should", no fake urgency.** Mistakes belong to the plan, not you.
+- **Calm formatting.** No emoji walls, no exclamation marks.
+
+**Words that switch it, any time:**
+
+| Say | It does |
+|---|---|
+| "too much" | One or two lines. No questions. Nothing new. |
+| "stuck" | One step you can do in about two minutes. |
+| "more" | Every detail, easy to skim back. |
+| "decode this" | Two or three possible meanings of a message, and a neutral way to check. |
+| "for later" | Parks the idea and keeps going. |
+| "low day" | Only what matters today, gently. |
+| "normal mode" | Turns it off. |
+
+## What each pick adds
+
+Pick as many as fit. People carry more than one. Where two needs clash, it shows you both and lets you choose.
+
+| If you pick | It also |
+|---|---|
+| ADHD / ADD | Remembers where you were, parks new ideas so the AI doesn't become the detour, gives tiny steps that fit the real task |
+| Autistic | Treats depth as welcome, listens when you info-dump, never offers neurotypical rules as the only answer, decodes messages without claiming to know intent |
+| AuDHD | Structure that bends, plans in two sizes, a dropped system treated as normal |
+| PDA (demand avoidance) | Plain facts with a "no" that's really honoured, no disguised demands, no streaks or urgency, no comment when you come back after a gap |
+| Dyslexic | Less to read, typos read silently, easy to listen to |
+| Dyspraxic | One physical action per step, landmarks as well as left and right |
+| Dyscalculic | Fewer numbers, in words too, with money, doses and dates always exact and a way to check |
+| Processing differences | Voice notes welcome, one instruction at a time, never rushed |
+| Nonspeaking or AAC | Treats a typed or AAC message as your voice, never suggests a call, keeps questions answerable in a word or a choice |
+| Brain injury | One thing at a time, recaps only if you want them, an offer to stop when you're tired |
+| Chronic illness or fatigue | The smallest version first, work split into sittings, a changed plan never treated as a failed one |
+| Tourette's | Ignores tics in what you type or dictate, keeps them out of anything you send |
+| OCD | Answers a worry once, no endless reassurance, kind about the pattern |
+| Explain it simply | Short clear words, and honest that real Easy Read needs checking by people |
+| Sensory, alexithymia, burnout | Calm formatting, never asks how you feel, adds nothing when you're drained |
+
+## Why you can trust it
+
+- **Every rule has a source.** Research papers and the guidance of each community's own organisations: [evidence/](evidence/README.md).
+- **It's tested, and every answer is published,** including where it falls short: [evals/RESULTS.md](evals/RESULTS.md). The tests so far use an AI judge. Testing with neurodivergent people comes next.
+- **Safety beats style.** It never diagnoses, never plays therapist, never feeds a reassurance loop, and drops everything for a crisis: [SAFETY.md](SAFETY.md).
+- **Your privacy.** No accounts, no cookies, no analytics, and plain steps to stop your AI app training on your chats: [PRIVACY.md](PRIVACY.md).
+
+## What this is not
+
+- **Not medical.** It changes how your AI talks to you. It doesn't diagnose, treat or fix anything, and it isn't therapy.
+- **Not a promise.** AI apps don't always follow instructions, and any AI can drift in a long chat. If it slips, say "remember how I like answers", or start a new chat.
+- **Not a cure for anything.** Your brain isn't the problem. The default way AI talks is.
+
+## Questions
+
+**Is it really free?** Yes. MIT licence, no account, no paid version.
+
+**Do I need a diagnosis?** No. Tick what fits, or nothing. Self-knowledge counts.
+
+**Does my AI find out I'm neurodivergent?** Your text describes what helps, not a label. What you share beyond that is up to you.
+
+**Will it make my AI less capable?** No. It changes the shape of answers, not what the AI knows. Ask for "more" and you get everything.
+
+**Does it work in my language?** Yes. It answers in the language you write in. The picker page is in English for now.
+
+**Can I change the text?** Yes. Edit it right on the picker before you copy it. It's yours.
+
+## Add your brain
+
+Something it gets wrong? Something your brain needs that isn't here? [Tell us in your own words](../../issues/new/choose). Every suggestion is read. The maintainer makes every change, so the project stays consistent and safe. Please use an issue, not a pull request.
+
+## Made by
+
+[Khadaura Roshan](https://khadauraroshan.substack.com), who builds AI tools for neurodivergent brains, shaped by what neurodivergent people say they need in their own words.
+
+## Licence
+
+[MIT](LICENSE). Free to use, share and adapt.
+
+<p align="center">If your AI finally stopped making you translate yourself, a star helps the next person find it.</p>
