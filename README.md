@@ -15,28 +15,32 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-black" alt="MIT licence"></a>
-  <a href="evals/RESULTS.md"><img src="https://img.shields.io/badge/tests-published-black" alt="Test results published"></a>
-  <a href="evidence/README.md"><img src="https://img.shields.io/badge/every%20rule-has%20a%20source-black" alt="Every rule has a source"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-FFF500?style=for-the-badge&logo=opensourceinitiative&logoColor=black" alt="MIT licence"></a>
+  <a href="INSTALL.md"><img src="https://img.shields.io/badge/Claude-works-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Works in Claude"></a>
+  <a href="INSTALL.md"><img src="https://img.shields.io/badge/ChatGPT-works-10A37F?style=for-the-badge" alt="Works in ChatGPT"></a>
+  <a href="INSTALL.md"><img src="https://img.shields.io/badge/Gemini-works-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Works in Gemini"></a>
+  <br>
+  <a href="evals/RESULTS.md"><img src="https://img.shields.io/badge/%F0%9F%A7%AA_tests-published-161616?style=for-the-badge" alt="Test results published"></a>
+  <a href="evidence/README.md"><img src="https://img.shields.io/badge/%F0%9F%93%9A_every_rule-has_a_source-161616?style=for-the-badge" alt="Every rule has a source"></a>
 </p>
 
 <p align="center">
-  <strong>English</strong> ·
-  <a href=".github/readme/README.es.md">Español</a> ·
-  <a href=".github/readme/README.pt-BR.md">Português</a> ·
-  <a href=".github/readme/README.fr.md">Français</a> ·
-  <a href=".github/readme/README.de.md">Deutsch</a> ·
-  <a href=".github/readme/README.it.md">Italiano</a> ·
-  <a href=".github/readme/README.pl.md">Polski</a> ·
-  <a href=".github/readme/README.tr.md">Türkçe</a> ·
-  <a href=".github/readme/README.ar.md">العربية</a> ·
-  <a href=".github/readme/README.hi.md">हिन्दी</a> ·
-  <a href=".github/readme/README.zh-CN.md">简体中文</a> ·
-  <a href=".github/readme/README.ja.md">日本語</a> ·
-  <a href=".github/readme/README.ko.md">한국어</a> ·
-  <a href=".github/readme/README.id.md">Bahasa Indonesia</a> ·
-  <a href=".github/readme/README.vi.md">Tiếng Việt</a> ·
-  <a href=".github/readme/README.tl.md">Tagalog</a>
+  🇺🇸 <strong>English</strong> ·
+  🇪🇸 <a href=".github/readme/README.es.md">Español</a> ·
+  🇧🇷 <a href=".github/readme/README.pt-BR.md">Português</a> ·
+  🇫🇷 <a href=".github/readme/README.fr.md">Français</a> ·
+  🇩🇪 <a href=".github/readme/README.de.md">Deutsch</a> ·
+  🇮🇹 <a href=".github/readme/README.it.md">Italiano</a> ·
+  🇵🇱 <a href=".github/readme/README.pl.md">Polski</a> ·
+  🇹🇷 <a href=".github/readme/README.tr.md">Türkçe</a> ·
+  🇸🇦 <a href=".github/readme/README.ar.md">العربية</a> ·
+  🇮🇳 <a href=".github/readme/README.hi.md">हिन्दी</a> ·
+  🇨🇳 <a href=".github/readme/README.zh-CN.md">简体中文</a> ·
+  🇯🇵 <a href=".github/readme/README.ja.md">日本語</a> ·
+  🇰🇷 <a href=".github/readme/README.ko.md">한국어</a> ·
+  🇮🇩 <a href=".github/readme/README.id.md">Bahasa Indonesia</a> ·
+  🇻🇳 <a href=".github/readme/README.vi.md">Tiếng Việt</a> ·
+  🇵🇭 <a href=".github/readme/README.tl.md">Tagalog</a>
   <br><sub>Translations were made with AI help and are waiting for review by native-speaking neurodivergent readers.</sub>
 </p>
 
@@ -186,6 +190,8 @@ Something it gets wrong? Something your brain needs that isn't here? [Tell us in
 ## Made by
 
 [Khadaura Roshan](https://khadauraroshan.substack.com), who builds AI tools for neurodivergent brains, shaped by what neurodivergent people say they need in their own words.
+
+**Want to work together?** Find me on [Instagram](https://www.instagram.com/khadauraroshan/) or at [khadaura.com](https://www.khadaura.com).
 
 ## Licence
 
