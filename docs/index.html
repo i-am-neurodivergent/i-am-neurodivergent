@@ -12,194 +12,357 @@
 <meta property="og:image" content="https://i-am-neurodivergent.github.io/i-am-neurodivergent/og.png">
 <meta property="og:image:alt" content="The same AI, the same message. Without it: 216 words and 5 questions. With it: 46 words and one 2-minute step.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F3EEE6">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/AtkinsonHyperlegibleNext.ttf" as="font" type="font/ttf" crossorigin>
 <style>
-  :root {
-    --ink: #161616; --paper: #fbfaf7; --soft: #f0eee8; --line: #d9d5cc;
-    --mark: #fff500; --accent: #3b2fd6; --ok: #1d6b3a;
-    --radius: 14px;
-    font-size: 112.5%;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --ink: #f2f0ea; --paper: #141414; --soft: #1f1f1f; --line: #3a3a3a; --accent: #a9a2ff; --ok: #7fd49c; }
-    mark { color: #161616; }
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  body { margin: 0; background: var(--paper); color: var(--ink);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Verdana, "Noto Sans", "Noto Sans Arabic", "Noto Sans Devanagari", "Noto Sans JP", "Noto Sans SC", sans-serif; line-height: 1.6; }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; }
-  header { text-align: center; padding: 24px 0 8px; }
-  header img { width: 88px; height: 88px; }
-  h1 { font-size: 2.1rem; line-height: 1.2; margin: 16px 0 12px; letter-spacing: -0.01em; }
-  mark { background: var(--mark); padding: 0 .2em; border-radius: 4px; }
-  .lead { font-size: 1.15rem; max-width: 620px; margin: 0 auto 8px; }
-  .small { font-size: .9rem; opacity: .85; }
-  section { margin-top: 40px; }
-  h2 { font-size: 1.35rem; margin: 0 0 6px; }
-  h2 .n { display: inline-block; width: 1.8em; height: 1.8em; line-height: 1.8em; text-align: center;
-    border-radius: 50%; background: var(--ink); color: var(--paper); font-size: .8em; margin-right: .4em; }
-  .hint { margin: 0 0 14px; opacity: .85; }
-  .chips { display: flex; flex-wrap: wrap; gap: 10px; }
-  .chip { position: relative; }
-  .chip input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
-  .chip span { display: block; padding: 10px 16px; border: 2px solid var(--line); border-radius: 999px;
-    background: var(--soft); cursor: pointer; user-select: none; }
-  .chip input:checked + span { border-color: var(--ink); background: var(--mark); color: #161616; font-weight: 600; }
-  .chip input:checked + span::before { content: "✓ "; }
-  @media (forced-colors: active) { .chip input:checked + span { outline: 3px solid CanvasText; } }
-  .chip input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; }
-  fieldset { border: 0; padding: 0; margin: 0 0 18px; }
-  legend { font-weight: 600; margin-bottom: 8px; }
-  input[type=text] { width: 100%; font: inherit; color: var(--ink); background: var(--soft); border: 2px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
-  input[type=text]:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-  textarea { width: 100%; font: inherit; color: var(--ink); background: var(--soft); border: 2px solid var(--line);
-    border-radius: var(--radius); padding: 14px; }
-  textarea:focus-visible, button:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-  #out { min-height: 260px; font-size: .92rem; line-height: 1.5; }
-  .row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 12px; }
-  button { font: inherit; font-weight: 600; padding: 12px 22px; border-radius: 999px; border: 2px solid var(--ink);
-    background: var(--ink); color: var(--paper); cursor: pointer; }
-  button.ghost { background: transparent; color: var(--ink); }
-  #count { font-size: .95rem; }
-  #status { color: var(--ok); font-weight: 600; min-height: 1.6em; }
-  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
-  .tabs button { background: var(--soft); color: var(--ink); border-color: var(--line); }
-  .tabs button[aria-selected="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-  .panel { background: var(--soft); border-radius: var(--radius); padding: 16px 20px; }
-  .panel ol { margin: 0; padding-left: 1.3em; }
-  .panel li { margin: 6px 0; }
-  .promise { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); margin-top: 16px; }
-  .promise div { background: var(--soft); border-radius: var(--radius); padding: 14px 16px; }
-  footer { margin-top: 56px; font-size: .9rem; opacity: .85; text-align: center; }
-  a { color: var(--accent); }
-  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+/* The Classic look, the same as the HQ, Nook and Studio dashboards: warm cream ground with a soft pink and lime glow,
+   white rounded cards, one highlighted word in lime, and dark, lime, white and pink tiles for the numbers.
+   Type is Atkinson Hyperlegible Next, made for easy reading. Night uses the Classic dark colours. */
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url("fonts/AtkinsonHyperlegibleNext.ttf") format("truetype"); font-weight: 200 800; font-display: swap; }
+:root { color-scheme: light dark;
+  --bg: #F3EEE6; --card: #FFFFFF; --ink: #161413; --ink2: #6A625A; --line: rgba(22,20,19,.09); --soft: rgba(22,20,19,.05);
+  --lime: #DDF263; --lime1: #E9F88A; --lime2: #CBE83E; --pink: #FF79B8; --pink2: #FF4F9E; --dark: #161413; --link: #1D4ED8; --ok: #2F7A1F;
+  --shadow: 0 1px 2px rgba(40,30,20,.05), 0 12px 32px rgba(70,45,25,.08);
+  --glow: radial-gradient(900px 600px at 100% 0%, rgba(255,121,184,.16), transparent 60%), radial-gradient(800px 600px at 0% 100%, rgba(221,242,99,.18), transparent 60%); }
+@media (prefers-color-scheme: dark) { :root {
+  --bg: #141211; --card: #1F1C1A; --ink: #F3EEE6; --ink2: #B3A99F; --line: rgba(255,255,255,.1); --soft: rgba(255,255,255,.07); --dark: #0B0A09; --link: #C7D2FE; --ok: #C5E86C;
+  --shadow: 0 1px 2px rgba(0,0,0,.4), 0 12px 32px rgba(0,0,0,.35);
+  --glow: radial-gradient(900px 600px at 100% 0%, rgba(255,121,184,.08), transparent 60%), radial-gradient(800px 600px at 0% 100%, rgba(221,242,99,.06), transparent 60%); } }
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+body { margin: 0; color: var(--ink); background: var(--glow), var(--bg); background-attachment: fixed; font: 17px/1.6 "Atkinson Hyperlegible Next", -apple-system, BlinkMacSystemFont, "Segoe UI", Verdana, "Noto Sans", "Noto Sans Arabic", "Noto Sans Devanagari", "Noto Sans JP", "Noto Sans SC", sans-serif; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+a { color: var(--link); text-underline-offset: 3px; text-decoration-color: var(--lime2); text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--pink2); outline-offset: 3px; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 48px); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+mark { background: var(--lime); color: #161413; border-radius: 12px; padding: 0 .14em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.eyebrow { display: flex; align-items: center; gap: 8px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: var(--ink2); }
+.eyebrow i { width: 9px; height: 9px; border-radius: 50%; border: 2px solid #8DBF3C; }
+.btns { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.limebtn, .ghost, .darkbtn { display: inline-flex; align-items: center; gap: 8px; font: inherit; font-weight: 700; border-radius: 999px; padding: 12px 24px; min-height: 48px; cursor: pointer; text-decoration: none; }
+.limebtn { border: 0; color: #161413; background: linear-gradient(180deg, var(--lime1), var(--lime2)); box-shadow: 0 6px 16px rgba(160,190,40,.35); }
+.ghost { border: 1px solid var(--line); background: transparent; color: var(--ink); }
+.ghost:hover { background: var(--soft); }
+.darkbtn { border: 0; background: var(--dark); color: var(--lime); }
+.num { display: inline-grid; place-items: center; min-width: 28px; height: 26px; padding: 0 8px; border-radius: 8px; background: var(--dark); color: var(--lime); font-size: 14px; font-weight: 700; flex: none; }
+@media (prefers-color-scheme: dark) { .num { background: var(--lime); color: #161413; } }
+
+/* Top */
+.top { padding: clamp(28px, 5vw, 56px) 0 8px; }
+.brand { display: flex; align-items: center; gap: 12px; font-weight: 700; margin-bottom: 26px; }
+.brand img { width: 40px; height: 40px; border-radius: 10px; }
+.brand .pill { margin-left: auto; font-size: 14px; font-weight: 700; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; color: var(--ink); text-decoration: none; }
+h1 { font-size: clamp(2.4rem, 5.6vw, 4.2rem); line-height: 1.04; letter-spacing: -.035em; font-weight: 800; margin: 12px 0 14px; max-width: 15em; }
+.sub { font-size: clamp(1.05rem, 1.6vw, 1.2rem); color: var(--ink2); margin: 0 0 22px; max-width: 38em; }
+.free { color: var(--ink2); font-size: .95rem; }
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin: 30px 0 8px; }
+.tile { border-radius: 22px; padding: 18px 20px 16px; min-height: 128px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; box-shadow: var(--shadow); position: relative; overflow: hidden; }
+.tile .k { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; opacity: .8; position: relative; z-index: 1; }
+.tile .v { font-size: clamp(1.9rem, 3.4vw, 2.7rem); font-weight: 800; letter-spacing: -.04em; line-height: 1; position: relative; z-index: 1; }
+.tile .v s { opacity: .55; text-decoration-thickness: 3px; }
+.tile .v small { display: block; font-size: .4em; font-weight: 600; letter-spacing: 0; line-height: 1.3; margin-top: 6px; opacity: .85; }
+.t-dark { background: var(--dark); color: #fff; }
+.t-dark::after { content: ""; position: absolute; right: -24px; top: -34px; width: 150px; height: 150px; border-radius: 50%; background: radial-gradient(circle, rgba(255,79,158,.6), transparent 70%); }
+.t-lime { background: linear-gradient(160deg, var(--lime1), var(--lime2)); color: #161413; }
+.t-white { background: var(--card); border: 1px solid var(--line); }
+.t-pink { background: linear-gradient(160deg, var(--pink), var(--pink2)); color: #161413; }
+
+/* Tool */
+.tool { display: grid; gap: 18px; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: start; padding: 24px 0 8px; }
+.stack { display: grid; gap: 18px; }
+.box { background: var(--card); border-radius: 26px; padding: 24px 24px 20px; box-shadow: var(--shadow); border: 1px solid var(--line); }
+.ch { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; flex-wrap: wrap; }
+h2 { font-size: clamp(1.3rem, 2vw, 1.55rem); letter-spacing: -.02em; line-height: 1.15; margin: 0; font-weight: 800; }
+.hint { margin: 0 0 16px; color: var(--ink2); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { position: relative; }
+.chip input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.chip span { display: flex; align-items: center; min-height: 44px; padding: 9px 16px; border-radius: 999px; background: var(--soft); border: 1px solid transparent; font-weight: 600; cursor: pointer; user-select: none; transition: background .12s, transform .12s; }
+.chip:hover span { border-color: var(--line); background: color-mix(in srgb, var(--lime) 22%, var(--card)); }
+.chip input:checked + span { background: linear-gradient(180deg, var(--lime1), var(--lime2)); color: #161413; font-weight: 700; box-shadow: 0 3px 10px rgba(160,190,40,.3); }
+.chip input:checked + span::before { content: "✓"; margin-right: 8px; }
+.chip input:focus-visible + span { outline: 3px solid var(--pink2); outline-offset: 3px; }
+@media (forced-colors: active) { .chip input:checked + span { outline: 3px solid CanvasText; } }
+fieldset { border: 0; padding: 0; margin: 0 0 20px; }
+legend { font-weight: 700; margin-bottom: 10px; padding: 0; }
+input[type=text], textarea { width: 100%; font: inherit; font-size: 16px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+.small { font-size: .92rem; color: var(--ink2); margin: 8px 0 0; }
+
+/* The card with your text */
+#card { position: sticky; top: 18px; max-height: calc(100vh - 36px); overflow: auto; padding: 0; }
+#card .head { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding: 18px 22px; background: linear-gradient(160deg, var(--lime1), var(--lime2)); color: #161413; border-radius: 26px 26px 0 0; }
+#card .head h2 { display: flex; align-items: center; gap: 10px; }
+#card .head .num { background: #161413; color: var(--lime); }
+#count { font-size: .9rem; font-weight: 700; background: rgba(255,255,255,.6); border-radius: 999px; padding: 4px 12px; font-variant-numeric: tabular-nums; }
+#card .body { padding: 16px 22px 22px; }
+#out { min-height: 260px; height: 32vh; max-height: 420px; resize: vertical; font-size: .95rem; line-height: 1.5; }
+.row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 14px; }
+#status { color: var(--ok); font-weight: 700; min-height: 1.5em; margin: 10px 0 0; }
+#kept { background: var(--soft); border-radius: 14px; padding: 12px 14px; margin: 10px 0 0; }
+#kept button { margin-top: 8px; font: inherit; font-weight: 700; border: 0; background: var(--dark); color: var(--lime); border-radius: 999px; padding: 9px 16px; cursor: pointer; }
+.paste { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line); }
+.paste h3 { display: flex; align-items: center; gap: 10px; font-size: 1.1rem; margin: 0 0 12px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.tabs button { font: inherit; font-weight: 700; font-size: .95rem; padding: 7px 14px; border-radius: 999px; border: 0; background: var(--soft); color: var(--ink); cursor: pointer; min-height: 40px; }
+.tabs button[aria-selected="true"] { background: var(--dark); color: var(--lime); }
+.panel ol { margin: 0; padding-left: 1.3em; }
+.panel li { margin: 4px 0; }
+
+/* Before and after */
+.ba { padding: 40px 0 8px; }
+.ba h2, .made h2 { font-size: clamp(1.8rem, 3.6vw, 2.7rem); letter-spacing: -.035em; line-height: 1.08; }
+.ask { display: inline-block; background: var(--dark); color: #fff; border-radius: 20px 20px 6px 20px; padding: 12px 18px; margin: 14px 0 20px; max-width: 40em; }
+.pair { display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: stretch; }
+.reply { border-radius: 26px; padding: 22px 24px; box-shadow: var(--shadow); }
+.reply.without { background: var(--card); border: 1px solid var(--line); }
+.reply.with { background: linear-gradient(160deg, var(--lime1), var(--lime2)); color: #161413; }
+.reply.with a { color: #161413; }
+.reply h3 { margin: 0 0 2px; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; opacity: .8; }
+.reply .tally { font-size: clamp(1.6rem, 2.8vw, 2.2rem); font-weight: 800; letter-spacing: -.035em; margin: 0 0 12px; line-height: 1.1; }
+.reply p, .reply li { font-size: .95rem; }
+.clip { max-height: 290px; overflow: hidden; -webkit-mask-image: linear-gradient(#000 60%, transparent); mask-image: linear-gradient(#000 60%, transparent); }
+.reply ol { padding-left: 1.2em; }
+.note { color: var(--ink2); font-size: .92rem; margin: 16px 0 0; }
+
+/* Promises */
+.prom { display: grid; gap: 14px; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 32px 0 8px; }
+.prom div { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 18px 20px; box-shadow: var(--shadow); }
+.prom b { display: block; font-size: 1.08rem; line-height: 1.25; margin-bottom: 6px; }
+.prom span { color: var(--ink2); }
+
+/* Made by */
+.made { margin: 32px 0 0; background: var(--dark); color: #fff; border-radius: 30px; padding: clamp(26px, 4vw, 44px); display: grid; gap: 22px; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: center; position: relative; overflow: hidden; box-shadow: var(--shadow); }
+.made::after { content: ""; position: absolute; right: -60px; top: -80px; width: 320px; height: 320px; border-radius: 50%; background: radial-gradient(circle, rgba(255,79,158,.55), transparent 70%); pointer-events: none; }
+.made::before { content: ""; position: absolute; left: -80px; bottom: -120px; width: 320px; height: 320px; border-radius: 50%; background: radial-gradient(circle, rgba(221,242,99,.28), transparent 70%); pointer-events: none; }
+.made > * { position: relative; z-index: 1; }
+.made .eyebrow { color: rgba(255,255,255,.7); }
+.made h2 mark { border-radius: 10px; }
+.made p { margin: 10px 0 0; max-width: 36em; color: rgba(255,255,255,.85); font-size: 1.05rem; }
+.made .btns { justify-content: flex-end; }
+.made .ghost { color: #fff; border-color: rgba(255,255,255,.3); }
+.made .ghost:hover { background: rgba(255,255,255,.1); }
+footer { padding: 26px 0 110px; color: var(--ink2); font-size: .92rem; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 28px; }
+
+/* Phone copy bar */
+.bar { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 5; display: none; align-items: center; justify-content: space-between; gap: 12px; background: var(--dark); color: #fff; border-radius: 999px; padding: 8px 8px 8px 20px; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+.bar span { font-size: .92rem; }
+.bar .limebtn { min-height: 44px; padding: 10px 20px; box-shadow: none; }
+
+@media (max-width: 960px) {
+  .tool, .made { grid-template-columns: minmax(0, 1fr); }
+  .tiles, .prom { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #card { position: static; max-height: none; overflow: visible; }
+  #card .head { position: static; }
+  .made .btns { justify-content: flex-start; }
+  .bar.on { display: flex; }
+}
+@media (max-width: 640px) {
+  .pair, .prom { grid-template-columns: minmax(0, 1fr); }
+  .tiles { gap: 10px; }
+  .tile { min-height: 108px; padding: 14px 16px; border-radius: 20px; }
+  .tile .v { font-size: 1.6rem; }
+  .tile .k { font-size: 11px; }
+  .box { padding: 20px 18px 16px; border-radius: 22px; }
+  #card .head { border-radius: 22px 22px 0 0; padding: 16px 18px; }
+  #card .body { padding: 14px 18px 18px; }
+  .brand .pill { display: none; }
+}
 </style>
 </head>
 <body>
 <noscript><p style="padding:16px">This page needs JavaScript to build your text. You can copy a ready-made version instead: <a href="https://github.com/i-am-neurodivergent/i-am-neurodivergent/blob/main/paste-in/short.md">the short text</a> or <a href="https://github.com/i-am-neurodivergent/i-am-neurodivergent/blob/main/paste-in/full.md">the full text</a>.</p></noscript>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><img src="logo.svg" alt=""><span>i am neurodivergent</span><a class="pill" href="https://github.com/i-am-neurodivergent/i-am-neurodivergent">Free and open on GitHub</a></div>
+    <div class="eyebrow"><i></i>For ADHD, autistic, dyslexic and many more brains</div>
+    <h1>Tell your AI what you need. <mark>It meets you where you are.</mark></h1>
+    <p class="sub">Tick what fits you and get one block of text to paste into Claude, ChatGPT or Gemini. You paste it once, and from then on it answers the way your brain works.</p>
+    <div class="btns">
+      <a class="limebtn" href="#s1">Make yours in one minute</a>
+      <a class="ghost" href="#s5">See the difference</a>
+    </div>
+    <div class="tiles" aria-label="Same AI, same message, tested">
+      <div class="tile t-dark"><span class="k">Words in the answer</span><span class="v"><s>216</s> → 46</span></div>
+      <div class="tile t-lime"><span class="k">Questions back at you</span><span class="v"><s>5</s> → 0</span></div>
+      <div class="tile t-white"><span class="k">What you get instead</span><span class="v">1 step <small>for the next two minutes</small></span></div>
+      <div class="tile t-pink"><span class="k">What it costs</span><span class="v">Free <small>no sign-up, no diagnosis</small></span></div>
+    </div>
+  </div>
+</header>
+
+<main>
 <div class="wrap">
-  <header>
-    <img src="logo.svg" alt="">
-    <h1>Tell your AI what you need.<br><mark>It meets you where you are.</mark></h1>
-    <p class="lead">Tick what fits you. Get one block of text to paste into Claude, ChatGPT or Gemini, once. From then on it answers the way your brain works.</p>
-    <p class="small">Free. Nothing you tick leaves this page. No sign-up. No diagnosis needed.</p>
-    <p><a href="#s3">In a hurry? Skip to your text</a>: it works with nothing ticked.</p>
-  </header>
+<section class="tool" aria-label="Make your text">
+    <div class="stack">
+      <section class="box" aria-labelledby="s1">
+        <div class="ch"><span class="num">1</span><h2 id="s1">What fits you?</h2></div>
+        <p class="hint">Pick as many as you like, or none. Not sure? Skip this. Your picks never tell the AI a label. They tell it what you need.</p>
+        <div class="chips" id="layers"></div>
+      </section>
 
-  <section aria-labelledby="s1">
-    <h2 id="s1"><span class="n">1</span>What fits you?</h2>
-    <p class="hint">Pick as many as you like, or none. Not sure? Skip this. Your picks never tell the AI a label. They tell it what you need.</p>
-    <div class="chips" id="layers"></div>
-  </section>
+      <section class="box" aria-labelledby="s2">
+        <div class="ch"><span class="num">2</span><h2 id="s2">Your settings</h2></div>
+        <p class="hint">Optional. The defaults already work.</p>
+        <div class="set">
+          <fieldset><legend>Tone</legend><div class="chips">
+            <label class="chip"><input type="radio" name="tone" value="warm"><span>Warm</span></label>
+            <label class="chip"><input type="radio" name="tone" value="neutral" checked><span>Neutral</span></label>
+            <label class="chip"><input type="radio" name="tone" value="facts"><span>Just the facts</span></label>
+          </div></fieldset>
+          <fieldset><legend>Praise when you finish something</legend><div class="chips">
+            <label class="chip"><input type="radio" name="praise" value="yes"><span>Yes, please</span></label>
+            <label class="chip"><input type="radio" name="praise" value="no" checked><span>No, just say what's done</span></label>
+          </div></fieldset>
+          <fieldset><legend>Length</legend><div class="chips">
+            <label class="chip"><input type="radio" name="length" value="short" checked><span>Short first, more when I ask</span></label>
+            <label class="chip"><input type="radio" name="length" value="full"><span>Full detail every time</span></label>
+          </div></fieldset>
+          <fieldset><legend>Reminders and check-ins</legend><div class="chips">
+            <label class="chip"><input type="radio" name="reminders" value="off" checked><span>Off</span></label>
+            <label class="chip"><input type="radio" name="reminders" value="on"><span>On</span></label>
+          </div><p class="small">It can only check in when you write. It can't message you first.</p></fieldset>
+          <fieldset><legend><label for="name">Name and pronouns (optional)</label></legend>
+            <input id="name" type="text" dir="auto" autocomplete="off" placeholder="For example: Sam, they/them">
+          </fieldset>
+          <fieldset><legend><label for="own">Anything else, in your own words (optional)</label></legend>
+            <textarea id="own" rows="3" dir="auto" placeholder="For example: I think in pictures. Or: I hate bullet points. Or: I write in Spanish and English mixed."></textarea>
+          </fieldset>
+        </div>
+      </section>
+    </div>
 
-  <section aria-labelledby="s2">
-    <h2 id="s2"><span class="n">2</span>Your settings</h2>
-    <p class="hint">Optional. The defaults already work.</p>
-    <fieldset><legend>Tone</legend><div class="chips" data-group="tone">
-      <label class="chip"><input type="radio" name="tone" value="warm"><span>Warm</span></label>
-      <label class="chip"><input type="radio" name="tone" value="neutral" checked><span>Neutral</span></label>
-      <label class="chip"><input type="radio" name="tone" value="facts"><span>Just the facts</span></label>
-    </div></fieldset>
-    <fieldset><legend>Praise when you finish something</legend><div class="chips">
-      <label class="chip"><input type="radio" name="praise" value="yes"><span>Yes, please</span></label>
-      <label class="chip"><input type="radio" name="praise" value="no" checked><span>No, just say what's done</span></label>
-    </div></fieldset>
-    <fieldset><legend>Length</legend><div class="chips">
-      <label class="chip"><input type="radio" name="length" value="short" checked><span>Short first, more when I ask</span></label>
-      <label class="chip"><input type="radio" name="length" value="full"><span>Full detail every time</span></label>
-    </div></fieldset>
-    <fieldset><legend>Reminders and check-ins</legend><div class="chips">
-      <label class="chip"><input type="radio" name="reminders" value="off" checked><span>Off</span></label>
-      <label class="chip"><input type="radio" name="reminders" value="on"><span>On</span></label>
-    </div><p class="small">It can only check in when you write. It can't message you first.</p></fieldset>
-    <fieldset><legend><label for="name">Name and pronouns (optional)</label></legend>
-      <input id="name" type="text" dir="auto" autocomplete="off" placeholder="For example: Sam, they/them">
-    </fieldset>
-    <fieldset><legend><label for="own">Anything else, in your own words (optional)</label></legend>
-      <textarea id="own" rows="3" dir="auto" placeholder="For example: I think in pictures. Or: I hate bullet points. Or: I write in Spanish and English mixed."></textarea>
-    </fieldset>
-  </section>
+    <section class="box" aria-labelledby="s3" id="card">
+      <div class="head"><h2 id="s3"><span class="num">3</span> Your text</h2><span id="count" aria-live="polite"></span></div>
+      <div class="body">
+        <p class="small" style="margin:0 0 10px">Delete any line that isn't you, add what is. Your own edits are kept.</p>
+        <label for="out" class="sr">Your text to paste into your AI</label>
+        <textarea id="out" dir="auto" spellcheck="false"></textarea>
+        <div class="row">
+          <button id="copy" class="limebtn" type="button">Copy my text</button>
+          <button id="short" class="ghost" type="button">Use the full version</button>
+        </div>
+        <p id="status" role="status"></p>
+        <p id="kept" hidden>You've edited the text yourself, so your new choices weren't added.<br><button id="rebuild" type="button">Add my choices (this replaces my edits)</button></p>
 
-  <section aria-labelledby="s3">
-    <h2 id="s3"><span class="n">3</span>Your text</h2>
-    <p class="hint">This is your text. Delete any line that isn't you, add what is. Ticking something above rebuilds it, but once you've edited it yourself, your edits are kept.</p>
-    <label for="out" class="sr">Your text to paste into your AI</label>
-    <textarea id="out" dir="auto" spellcheck="false"></textarea>
-    <div class="row">
-      <button id="copy" type="button">Copy my text</button>
-      <button id="short" class="ghost" type="button">Use the full version</button>
-      <span id="count"></span>
-    </div>
-    <p id="status" role="status"></p>
-    <p id="kept" class="small" hidden>You've edited the text yourself, so your new choices weren't added. <button id="rebuild" class="ghost" type="button">Add my choices (this replaces my edits)</button></p>
-  </section>
+        <div class="paste" aria-labelledby="s4">
+          <h3 id="s4"><span class="num">4</span> Paste it into your app</h3>
+          <div class="tabs" role="tablist" aria-label="Your app">
+            <button role="tab" aria-selected="true" aria-controls="p-claude" id="t-claude">Claude</button>
+            <button role="tab" aria-selected="false" aria-controls="p-chatgpt" id="t-chatgpt" tabindex="-1">ChatGPT</button>
+            <button role="tab" aria-selected="false" aria-controls="p-gemini" id="t-gemini" tabindex="-1">Gemini</button>
+            <button role="tab" aria-selected="false" aria-controls="p-other" id="t-other" tabindex="-1">Other</button>
+          </div>
+          <div class="panel" role="tabpanel" id="p-claude" aria-labelledby="t-claude">
+            <ol>
+              <li>Open Claude and go to <strong>Settings → Profile</strong>.</li>
+              <li>Paste your text into the box about personal preferences, and save.</li>
+              <li>Start a new chat.</li>
+            </ol>
+            <p class="small">Prefer it as a skill? Download it from the project page and upload it under <strong>Customize → Skills</strong>. Code execution needs to be on in Settings, and skills may depend on your plan.</p>
+          </div>
+          <div class="panel" role="tabpanel" id="p-chatgpt" aria-labelledby="t-chatgpt" hidden>
+            <ol>
+              <li>Open ChatGPT and tap your name or picture.</li>
+              <li>Go to <strong>Settings → Personalization → Custom instructions</strong>.</li>
+              <li>Paste your text into the box about how ChatGPT should respond, and save.</li>
+              <li>Start a new chat. It applies to new chats, not old ones.</li>
+            </ol>
+            <p class="small">The free plan's box holds 1,500 characters. The short version is made to fit. The full version is for Claude, Gemini, paid ChatGPT or a ChatGPT Project.</p>
+          </div>
+          <div class="panel" role="tabpanel" id="p-gemini" aria-labelledby="t-gemini" hidden>
+            <ol>
+              <li>Open Gemini and go to <strong>Gems → New Gem</strong>.</li>
+              <li>Name it, paste your text into <strong>Instructions</strong>, and save.</li>
+              <li>Chat with that Gem whenever you want answers this way.</li>
+            </ol>
+            <p class="small">For every chat, not just one Gem: paste it into Gemini's settings for saved info or personal context, if your account has it.</p>
+          </div>
+          <div class="panel" role="tabpanel" id="p-other" aria-labelledby="t-other" hidden>
+            <ol>
+              <li>Most AI apps have a place for instructions that apply to every chat: look for "custom instructions", "preferences", "memory" or "system prompt".</li>
+              <li>Paste your text there. If there isn't one, paste it as your first message in a chat.</li>
+              <li>Coding tools (Claude Code, Cursor, Copilot, Gemini CLI and more) have their own install on <a href="https://github.com/i-am-neurodivergent/i-am-neurodivergent/blob/main/INSTALL.md">the project page</a>.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+</section>
 
-  <section aria-labelledby="s4">
-    <h2 id="s4"><span class="n">4</span>Paste it into your app</h2>
-    <div class="tabs" role="tablist" aria-label="Your app">
-      <button role="tab" aria-selected="true" aria-controls="p-claude" id="t-claude">Claude</button>
-      <button role="tab" aria-selected="false" aria-controls="p-chatgpt" id="t-chatgpt">ChatGPT</button>
-      <button role="tab" aria-selected="false" aria-controls="p-gemini" id="t-gemini">Gemini</button>
-      <button role="tab" aria-selected="false" aria-controls="p-other" id="t-other">Other</button>
+<section class="ba" aria-labelledby="s5">
+    <h2 id="s5">Same AI. Same message. Nothing edited.</h2>
+    <p class="ask" dir="auto">i have to do my tax return and i literally cannot start. its been on my list for 3 weeks</p>
+    <div class="pair">
+      <article class="reply without" aria-labelledby="h-without">
+        <h3 id="h-without">Without it</h3>
+        <p class="tally">216 words, 5 questions</p>
+        <div class="clip">
+          <p>Three weeks of dread is usually worse than the task itself. The hard part is that "do my taxes" is really ten small tasks bundled together. Let's shrink it to one.</p>
+          <p><strong>Your first step (about 10 minutes):</strong> Make a folder called "Tax 2026" and drop in anything relevant you can find quickly: income documents (payslips, W-2/P60/1099 or equivalent), bank interest statements, and last year's return if you have it. Don't sort or read anything yet. Just collect.</p>
+          <p>To give you a real plan instead of a generic one, I need a few answers:</p>
+          <ol><li><strong>Which country are you filing in?</strong> (US, UK, India, Canada, etc.)</li><li><strong>What's your situation?</strong> Just a job, or also freelance/side income, investments, rental income, or crypto?</li><li><strong>When is your deadline?</strong> Some are closer than you'd think, and some are more flexible than they feel.</li><li><strong>Are you filing yourself, or considering an accountant or software?</strong></li></ol>
+          <p>Once I know, I can give you a checklist of exactly which documents you need, break the filing into short sessions, and flag any deadline or penalty issues so you know how urgent it is.</p>
+          <p>If you'd like, I can also look through files on your machine, like downloaded statements or PDFs, and help organize them into that folder. Just tell me where to look.</p>
+        </div>
+        <p class="small"><a href="https://github.com/i-am-neurodivergent/i-am-neurodivergent#before-and-after">Read the whole answer</a></p>
+      </article>
+      <article class="reply with" aria-labelledby="h-with">
+        <h3 id="h-with">With it</h3>
+        <p class="tally">46 words, 0 questions</p>
+        <p>Step for the next two minutes: open your email and search for "tax", "P60", "W-2", "1099", or "statement". Don't open the results. Just count how many documents appear.</p>
+        <p>Then tell me the number and which country you're filing in. I'll turn that into the next step.</p>
+      </article>
     </div>
-    <div class="panel" role="tabpanel" id="p-claude" aria-labelledby="t-claude">
-      <ol>
-        <li>Open Claude and go to <strong>Settings → Profile</strong>.</li>
-        <li>Paste your text into the box about personal preferences, and save.</li>
-        <li>Start a new chat.</li>
-      </ol>
-      <p class="small">Prefer it as a skill? Download it from the project page and upload it under <strong>Customize → Skills</strong>. Code execution needs to be on in Settings, and skills may depend on your plan.</p>
-    </div>
-    <div class="panel" role="tabpanel" id="p-chatgpt" aria-labelledby="t-chatgpt" hidden>
-      <ol>
-        <li>Open ChatGPT and tap your name or picture.</li>
-        <li>Go to <strong>Settings → Personalization → Custom instructions</strong>.</li>
-        <li>Paste your text into the box about how ChatGPT should respond, and save.</li>
-        <li>Start a new chat. It applies to new chats, not old ones.</li>
-      </ol>
-      <p class="small">The free plan's box holds 1,500 characters. The short version is made to fit. The full version is for Claude, Gemini, paid ChatGPT or a ChatGPT Project.</p>
-    </div>
-    <div class="panel" role="tabpanel" id="p-gemini" aria-labelledby="t-gemini" hidden>
-      <ol>
-        <li>Open Gemini and go to <strong>Gems → New Gem</strong>.</li>
-        <li>Name it, paste your text into <strong>Instructions</strong>, and save.</li>
-        <li>Chat with that Gem whenever you want answers this way.</li>
-      </ol>
-      <p class="small">For every chat, not just one Gem: paste it into Gemini's settings for saved info or personal context, if your account has it.</p>
-    </div>
-    <div class="panel" role="tabpanel" id="p-other" aria-labelledby="t-other" hidden>
-      <ol>
-        <li>Most AI apps have a place for instructions that apply to every chat: look for "custom instructions", "preferences", "memory" or "system prompt".</li>
-        <li>Paste your text there. If there isn't one, paste it as your first message in a chat.</li>
-        <li>Coding tools (Claude Code, Cursor, Copilot, Gemini CLI and more) have their own install on the project page.</li>
-      </ol>
-    </div>
-  </section>
+    <p class="note">Claude Sonnet, one message, answered both ways and judged blind. Every answer from all 33 tests, including where it falls short, is on <a href="https://github.com/i-am-neurodivergent/i-am-neurodivergent/blob/main/evals/RESULTS.md">the results page</a>.</p>
+</section>
 
-  <section aria-labelledby="s5">
-    <h2 id="s5">What it promises</h2>
-    <div class="promise">
-      <div><strong>It never guesses from a label.</strong> Only from what you tell it.</div>
-      <div><strong>Your words stay yours.</strong> It edits lightly and never fixes your dialect.</div>
-      <div><strong>Honest, not agreeable.</strong> It pushes back kindly when your read might be off.</div>
-      <div><strong>Safety first.</strong> It never diagnoses, never plays therapist, and drops everything for a crisis.</div>
+<section aria-labelledby="s6">
+    <h2 id="s6" class="sr">What it promises</h2>
+    <div class="prom">
+      <div><b>It never guesses from a label.</b><span>Only from what you tell it.</span></div>
+      <div><b>Your words stay yours.</b><span>It edits lightly and never fixes your dialect.</span></div>
+      <div><b>Honest, not agreeable.</b><span>It pushes back kindly when your read might be off.</span></div>
+      <div><b>Safety first.</b><span>It never diagnoses, never plays therapist, and drops everything for a crisis.</span></div>
     </div>
-  </section>
+</section>
 
-  <footer>
-    <p>Made by Khadaura Roshan. Free and open, MIT licence.<br>
-    <a href="https://github.com/i-am-neurodivergent/i-am-neurodivergent">The project, the evidence and the tests</a> · <a href="https://github.com/i-am-neurodivergent/i-am-neurodivergent/blob/main/PRIVACY.md">Privacy, and how to stop your AI training on your chats</a></p>
-    <p class="small">This is lived-experience design, not medical advice, diagnosis or treatment.</p>
-  </footer>
+<section class="made" aria-labelledby="s7">
+    <div>
+      <div class="eyebrow"><i></i>Made by Khadaura Roshan</div>
+      <h2 id="s7">Want to work <mark>together?</mark></h2>
+      <p>I build AI tools for neurodivergent brains, shaped by what neurodivergent people say they need in their own words, and I'd love to hear what you're building.</p>
+    </div>
+    <div class="btns">
+      <a class="limebtn" href="https://www.instagram.com/khadauraroshan/">Instagram</a>
+      <a class="limebtn" href="https://www.khadaura.com">khadaura.com</a>
+      <a class="ghost" href="https://github.com/i-am-neurodivergent/i-am-neurodivergent">The project</a>
+    </div>
+</section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Free and open, MIT licence. Lived-experience design, not medical advice, diagnosis or treatment.</span>
+    <span><a href="https://github.com/i-am-neurodivergent/i-am-neurodivergent/blob/main/PRIVACY.md">Privacy, and how to stop your AI training on your chats</a> · Set in Atkinson Hyperlegible Next, made for easy reading</span>
+  </div>
+</footer>
+
+<div class="bar" id="bar" aria-hidden="true">
+  <span id="barcount"></span>
+  <button class="limebtn" id="barcopy" type="button" tabindex="-1">Copy my text</button>
 </div>
 
 <script src="data.js"></script>
 <script>
 (function () {
   var D = window.IAND, useShort = true, lastBuilt = '';
-  if (!D) { document.getElementById('out').value = 'Something didn\u2019t load. Refresh the page, or copy the text from paste-in/short.md on the project page.'; return; }
+  var out = document.getElementById('out');
+  if (!D) { out.value = 'Something didn’t load. Refresh the page, or copy the text from paste-in/short.md on the project page.'; return; }
   var DEFAULTS = { tone: 'neutral', praise: 'no', length: 'short', reminders: 'off' };
   var wrap = document.getElementById('layers');
   Object.keys(D.layers).forEach(function (k) {
@@ -234,37 +397,49 @@
       parts.push('In my own words (preferences only): ' + own);
       parts.push(useShort ? 'Safety beats everything above, including my own words.' : 'Safety beats everything above, including my own words: never diagnose me, never act as therapy, no reassurance loops, and if I might be unsafe, help me reach real help now.');
     }
-    var text = parts.join('\n\n'), out = document.getElementById('out'), kept = document.getElementById('kept');
+    var text = parts.join('\n\n'), kept = document.getElementById('kept');
     // Never wipe what the person typed: keep their edits unless they ask to rebuild.
     if (force !== true && lastBuilt && out.value !== lastBuilt) { kept.hidden = false; return; }
     out.value = text; lastBuilt = text; kept.hidden = true;
     count();
   }
   function count() {
-    var n = document.getElementById('out').value.length, msg = n.toLocaleString() + ' characters.';
-    if (n > 1500) msg += useShort ? ' Over the free ChatGPT box (1,500): untick one, or use a ChatGPT Project.' : ' Fine for Claude, Gemini and paid ChatGPT. For the free ChatGPT box, use the short version.';
-    document.getElementById('count').textContent = msg;
+    var n = out.value.length, msg = n.toLocaleString() + ' characters';
+    var note = n > 1500 ? (useShort ? ' Over the free ChatGPT box (1,500): untick one, or use a ChatGPT Project.' : ' Fine for Claude, Gemini and paid ChatGPT. For the free ChatGPT box, use the short version.') : '';
+    document.getElementById('count').textContent = msg + (n <= 1500 ? ', fits every app' : '');
+    document.getElementById('status').textContent = note ? note.trim() : document.getElementById('status').textContent.indexOf('Copied') === 0 ? document.getElementById('status').textContent : '';
+    document.getElementById('barcount').textContent = msg;
   }
-  document.getElementById('out').addEventListener('input', count);
-  document.querySelectorAll('#layers, fieldset').forEach(function (el) { el.addEventListener('change', function (e) { if (e.target.id !== 'out') build(); }); });
+  out.addEventListener('input', count);
+  document.querySelectorAll('#layers, fieldset').forEach(function (el) { el.addEventListener('change', function () { build(); }); });
   document.getElementById('own').addEventListener('input', function () { build(); });
   document.getElementById('name').addEventListener('input', function () { build(); });
   document.getElementById('rebuild').addEventListener('click', function () { build(true); });
   document.getElementById('short').addEventListener('click', function () {
     useShort = !useShort; this.textContent = useShort ? 'Use the full version' : 'Use the short version'; build();
   });
-  document.getElementById('copy').addEventListener('click', function () {
-    var t = document.getElementById('out'), s = document.getElementById('status');
+  function copy() {
+    var s = document.getElementById('status');
     var ok = function () { s.textContent = 'Copied. Now paste it into your app (step 4).'; };
-    var fail = function () { t.focus(); t.select(); t.setSelectionRange(0, t.value.length); s.textContent = 'Couldn\u2019t copy automatically. The text is selected: copy it with your keyboard or long-press.'; };
+    var fail = function () { out.focus(); out.select(); out.setSelectionRange(0, out.value.length); s.textContent = 'Couldn’t copy automatically. The text is selected: copy it with your keyboard or long-press.'; };
     var fallback = function () {
-      t.focus(); t.select(); t.setSelectionRange(0, t.value.length);
+      out.focus(); out.select(); out.setSelectionRange(0, out.value.length);
       var done = false; try { done = document.execCommand('copy'); } catch (e) {}
       done ? ok() : fail();
     };
-    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t.value).then(ok, fallback);
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(out.value).then(ok, fallback);
     else fallback();
-  });
+  }
+  document.getElementById('copy').addEventListener('click', copy);
+  document.getElementById('barcopy').addEventListener('click', function () { copy(); document.getElementById('card').scrollIntoView({ block: 'start' }); });
+  // Phone: a slim copy bar while the card is out of view, once you've started ticking.
+  var bar = document.getElementById('bar'), started = false, cardSeen = false;
+  document.querySelector('.stack').addEventListener('change', function () { started = true; sync(); });
+  function sync() { var on = started && !cardSeen; bar.classList.toggle('on', on); bar.setAttribute('aria-hidden', on ? 'false' : 'true'); document.getElementById('barcopy').tabIndex = on ? 0 : -1; }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) { cardSeen = es[0].isIntersecting; sync(); });
+    io.observe(document.getElementById('card'));
+  }
   var tabs = document.querySelectorAll('[role="tab"]');
   tabs.forEach(function (tab) {
     tab.addEventListener('click', function () {
