@@ -2,7 +2,7 @@
 
 Two ways in. Pick the one that fits how you use AI.
 
-- **You chat with ChatGPT, Claude or Gemini in the app or browser:** use [the picker](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). Tick what fits, copy your text, paste it once. Steps for each app are below too.
+- **You chat with Claude, ChatGPT or Gemini in the app or browser:** use [the picker](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). Tick what fits, copy your text, paste it once. Steps for each app are below too.
 - **You use a coding tool** (Claude Code, Cursor, Copilot, Gemini CLI, Codex and others): jump to [Coding tools](#coding-tools).
 
 Nothing here needs a diagnosis, an account with us, or any of your data.
@@ -18,18 +18,18 @@ Nothing here needs a diagnosis, an account with us, or any of your data.
 
 ### 2. Paste it in
 
+**Claude**
+1. **Settings → Profile**, then paste your text into the personal preferences box. Save.
+2. Start a new chat.
+
+Or upload it as a skill: download this repo as a ZIP, find the `skills/i-am-neurodivergent` folder, zip that folder on its own, then **Customize → Skills → + → Create skill → Upload a skill**. Code execution has to be on in **Settings → Capabilities**.
+
 **ChatGPT**
 1. Tap your name or picture, then **Settings → Personalization → Custom instructions**.
 2. Paste your text into the box about how ChatGPT should respond. Save.
 3. Start a new chat.
 
 The free plan's box holds 1,500 characters. If your text is longer, use the short version, or paste the full text into a Project's instructions.
-
-**Claude**
-1. **Settings → Profile**, then paste your text into the personal preferences box. Save.
-2. Start a new chat.
-
-Or upload it as a skill: download this repo as a ZIP, find the `skills/i-am-neurodivergent` folder, zip that folder on its own, then **Customize → Skills → + → Create skill → Upload a skill**. Code execution has to be on in **Settings → Capabilities**.
 
 **Gemini**
 1. **Gems → New Gem**. Name it.

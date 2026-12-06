@@ -5,8 +5,8 @@
 <h1 align="center">i am neurodivergent</h1>
 
 <p align="center">
-  <strong>Tell your AI what you need. It gets better, not smaller.</strong><br>
-  Answers that work the way your brain does, in ChatGPT, Claude, Gemini and coding tools.<br>
+  <strong>Tell your AI what you need. It meets you where you are.</strong><br>
+  Answers that work the way your brain does, in Claude, ChatGPT, Gemini and coding tools.<br>
   For ADHD, autistic, AuDHD, PDA, dyslexic, dyspraxic and many more brains. No diagnosis needed. Free.
 </p>
 
@@ -62,7 +62,7 @@ So most of us end up doing what we do everywhere else. We mask. For a machine.
 
 ## Get it
 
-- **Chat apps (ChatGPT, Claude, Gemini):** [the picker](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). Tick, copy, paste once. Nothing you tick leaves the page.
+- **Chat apps (Claude, ChatGPT, Gemini):** [the picker](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). Tick, copy, paste once. Nothing you tick leaves the page.
 - **Coding tools (Claude Code, Cursor, Copilot, Gemini CLI, Codex):** paste this into your agent:
 
   ```text
