@@ -26,4 +26,4 @@ body:
     id: app
     attributes:
       label: Which AI?
-      options: [ChatGPT, Claude, Gemini, Copilot, A coding tool, Something else]
+      options: [Claude, ChatGPT, Gemini, Copilot, A coding tool, Something else]

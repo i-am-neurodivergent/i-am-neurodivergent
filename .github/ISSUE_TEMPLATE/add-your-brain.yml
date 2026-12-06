@@ -27,8 +27,8 @@ body:
       label: Which AI do you use? (optional)
       multiple: true
       options:
-        - ChatGPT
         - Claude
+        - ChatGPT
         - Gemini
         - Copilot
         - A coding tool
