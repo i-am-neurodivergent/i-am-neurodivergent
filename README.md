@@ -173,7 +173,7 @@ Pick as many as fit. People carry more than one. Where two needs clash, it shows
 
 **Does my AI find out I'm neurodivergent?** Your text describes what helps, not a label. What you share beyond that is up to you.
 
-**Will it make my AI less capable?** No. It changes the shape of answers, not what the AI knows. Ask for "more" and you get everything.
+**Will it make my AI less capable?** It changes the shape of answers, not what the AI knows, and "more" gets you everything. Shorter answers can leave less in the first reply: in our tests the short paste-in scored a little lower on helpfulness than a plain AI, while the full skill scored about the same. [The numbers](evals/RESULTS.md).
 
 **Does it work in my language?** Yes. It answers in the language you write in. The picker page is in English for now.
 

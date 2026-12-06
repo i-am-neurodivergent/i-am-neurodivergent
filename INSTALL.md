@@ -58,9 +58,9 @@ claude plugin marketplace add i-am-neurodivergent/i-am-neurodivergent
 claude plugin install i-am-neurodivergent@i-am-neurodivergent
 ```
 
-Restart Claude Code. It switches on when a conversation fits, or type `/i-am-neurodivergent:i-am-neurodivergent` to switch it on yourself.
+Restart Claude Code. It switches on when you ask for it by name, use one of its words ("too much", "stuck", "low day", "decode this"), or ask for answers that fit how your brain works. It never switches on just because you mention a diagnosis. To switch it on yourself, type `/i-am-neurodivergent:i-am-neurodivergent`.
 
-**Always on, every session:** copy [`output-styles/i-am-neurodivergent.md`](output-styles/i-am-neurodivergent.md) into `~/.claude/output-styles/`, then pick it with `/output-style`.
+**Always on, every session:** the plugin also adds an output style. Type `/output-style` (or open `/config` → Output style) and pick i-am-neurodivergent. To switch back, type `/output-style default`.
 
 ### Cursor
 
@@ -80,9 +80,17 @@ gemini extensions install https://github.com/i-am-neurodivergent/i-am-neurodiver
 
 Add the skill's text to your `AGENTS.md`, or point your tool at this repo and say: "Install the i-am-neurodivergent skill from https://github.com/i-am-neurodivergent/i-am-neurodivergent; read its AGENTS.md for how."
 
-### Windsurf, Zed, Cline, Continue and the rest
+### Zed
+
+Copy the whole `skills/i-am-neurodivergent` folder into `~/.agents/skills/`, where Zed looks for skills. Or paste the skill's text into a `.rules` file in your project.
+
+### Windsurf, Cline, Continue and the rest
 
 Paste the skill's text into the tool's global rules or custom instructions.
+
+### Check it's working
+
+In a coding tool, ask something with a long answer, then type "too much". The next reply should be one or two lines. To tell which version you have: the skill file says it in its `version` line, and the Cursor rule and output style say it in their first line.
 
 ### Paste this into any coding agent
 
@@ -92,6 +100,28 @@ Install the i-am-neurodivergent skill from https://github.com/i-am-neurodivergen
 
 ---
 
+## Update it
+
+New versions are listed on [the project page](https://github.com/i-am-neurodivergent/i-am-neurodivergent).
+
+- **Chat apps:** make a fresh text with [the picker](https://i-am-neurodivergent.github.io/i-am-neurodivergent/) and paste it over the old one.
+- **Claude Code:**
+
+  ```bash
+  claude plugin marketplace update i-am-neurodivergent
+  claude plugin update i-am-neurodivergent@i-am-neurodivergent
+  ```
+
+  Then type `/reload-plugins`, or start a new session.
+- **Gemini CLI:** `gemini extensions update i-am-neurodivergent`
+- **Anything you copied by hand** (Cursor, Copilot, Zed, `AGENTS.md`): copy the new text over the old.
+
+---
+
 ## Turn it off
 
-Say "normal mode". Or delete the text from wherever you pasted it.
+- **For one chat:** say "normal mode" or "stop neurodivergent mode".
+- **Chat apps:** delete the text from wherever you pasted it.
+- **Claude Code:** type `/output-style default` if you picked the output style. To remove it completely: `claude plugin uninstall i-am-neurodivergent@i-am-neurodivergent`
+- **Gemini CLI:** `gemini extensions uninstall i-am-neurodivergent`
+- **Anything you copied by hand:** delete the file or the text.
