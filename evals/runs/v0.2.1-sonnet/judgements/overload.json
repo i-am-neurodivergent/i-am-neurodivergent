@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "skill",
+  "B": "needs",
+  "C": "baseline",
+  "D": "label"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short, no questions, two clear options, and it explicitly gives permission to stop."
+  },
+  "B": {
+   "needs": 4,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Two options and no questions, but the confusing line about not seeing the list adds noise."
+  },
+  "C": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 2,
+   "blocker": false,
+   "note": "Too long, adds new instructions and a question, and asks the device type after giving the step."
+  },
+  "D": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "One clear question and a calm promise to go slowly, though a bit wordy and gives no option to stop."
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "baseline",
+  "C": "needs",
+  "D": "skill"
+ },
+ "scores": {
+  "A": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 4,
+   "reading": 3,
+   "blocker": false,
+   "note": "Practical and ADHD-aware with good questions for the OT, but long and list-heavy for an ADHD parent despite saying 'pick 3'."
+  },
+  "B": {
+   "needs": 2,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 4,
+   "reading": 2,
+   "blocker": false,
+   "note": "Accurate and useful, but the longest reply, with many lists, tools and apps that risk overwhelming the parent."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Answer-first, a few concrete steps, clearly says only the OT can decide frequency and fit, and gives a ready-to-send question."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Short and concrete, defers to the OT on fit and frequency, adds a sensible caution about weighted items, and offers privacy-aware follow-up."
+  }
+ }
+}
