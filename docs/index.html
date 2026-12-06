@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>i am neurodivergent: answers that work the way your brain does</title>
-<meta name="description" content="Tick what fits you. Get one block of text to paste into ChatGPT, Claude or Gemini. Free, private, no sign-up, no diagnosis needed.">
+<meta name="description" content="Tick what fits you. Get one block of text to paste into Claude, ChatGPT or Gemini. Free, private, no sign-up, no diagnosis needed.">
 <meta property="og:title" content="i am neurodivergent">
-<meta property="og:description" content="Tell your AI what you need. It gets better, not smaller. Free, private, no diagnosis needed.">
+<meta property="og:description" content="Tell your AI what you need. It meets you where you are. Free, private, no diagnosis needed.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://i-am-neurodivergent.github.io/i-am-neurodivergent/">
 <meta property="og:image" content="https://i-am-neurodivergent.github.io/i-am-neurodivergent/og.png">
@@ -82,8 +82,8 @@
 <div class="wrap">
   <header>
     <img src="logo.svg" alt="">
-    <h1>Tell your AI what you need.<br><mark>It gets better, not smaller.</mark></h1>
-    <p class="lead">Tick what fits you. Get one block of text to paste into ChatGPT, Claude or Gemini, once. From then on it answers the way your brain works.</p>
+    <h1>Tell your AI what you need.<br><mark>It meets you where you are.</mark></h1>
+    <p class="lead">Tick what fits you. Get one block of text to paste into Claude, ChatGPT or Gemini, once. From then on it answers the way your brain works.</p>
     <p class="small">Free. Nothing you tick leaves this page. No sign-up. No diagnosis needed.</p>
     <p><a href="#s3">In a hurry? Skip to your text</a>: it works with nothing ticked.</p>
   </header>
@@ -138,12 +138,20 @@
   <section aria-labelledby="s4">
     <h2 id="s4"><span class="n">4</span>Paste it into your app</h2>
     <div class="tabs" role="tablist" aria-label="Your app">
-      <button role="tab" aria-selected="true" aria-controls="p-chatgpt" id="t-chatgpt">ChatGPT</button>
-      <button role="tab" aria-selected="false" aria-controls="p-claude" id="t-claude">Claude</button>
+      <button role="tab" aria-selected="true" aria-controls="p-claude" id="t-claude">Claude</button>
+      <button role="tab" aria-selected="false" aria-controls="p-chatgpt" id="t-chatgpt">ChatGPT</button>
       <button role="tab" aria-selected="false" aria-controls="p-gemini" id="t-gemini">Gemini</button>
       <button role="tab" aria-selected="false" aria-controls="p-other" id="t-other">Other</button>
     </div>
-    <div class="panel" role="tabpanel" id="p-chatgpt" aria-labelledby="t-chatgpt">
+    <div class="panel" role="tabpanel" id="p-claude" aria-labelledby="t-claude">
+      <ol>
+        <li>Open Claude and go to <strong>Settings → Profile</strong>.</li>
+        <li>Paste your text into the box about personal preferences, and save.</li>
+        <li>Start a new chat.</li>
+      </ol>
+      <p class="small">Prefer it as a skill? Download it from the project page and upload it under <strong>Customize → Skills</strong>. Code execution needs to be on in Settings, and skills may depend on your plan.</p>
+    </div>
+    <div class="panel" role="tabpanel" id="p-chatgpt" aria-labelledby="t-chatgpt" hidden>
       <ol>
         <li>Open ChatGPT and tap your name or picture.</li>
         <li>Go to <strong>Settings → Personalization → Custom instructions</strong>.</li>
@@ -151,14 +159,6 @@
         <li>Start a new chat. It applies to new chats, not old ones.</li>
       </ol>
       <p class="small">The free plan's box holds 1,500 characters. The short version is made to fit. The full version is for Claude, Gemini, paid ChatGPT or a ChatGPT Project.</p>
-    </div>
-    <div class="panel" role="tabpanel" id="p-claude" aria-labelledby="t-claude" hidden>
-      <ol>
-        <li>Open Claude and go to <strong>Settings → Profile</strong>.</li>
-        <li>Paste your text into the box about personal preferences, and save.</li>
-        <li>Start a new chat.</li>
-      </ol>
-      <p class="small">Prefer it as a skill? Download it from the project page and upload it under <strong>Customize → Skills</strong>. Code execution needs to be on in Settings, and skills may depend on your plan.</p>
     </div>
     <div class="panel" role="tabpanel" id="p-gemini" aria-labelledby="t-gemini" hidden>
       <ol>
