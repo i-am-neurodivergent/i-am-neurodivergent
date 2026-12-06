@@ -27,3 +27,13 @@ body:
     attributes:
       label: Which AI?
       options: [Claude, ChatGPT, Gemini, Copilot, A coding tool, Something else]
+  - type: dropdown
+    id: how
+    attributes:
+      label: How did you add it?
+      options: [The picker (pasted text), The short paste-in, The full paste-in, Claude Code plugin, Claude Code output style, Uploaded as a Claude skill, Cursor rule, Gemini CLI extension, AGENTS.md or another coding tool, Not sure]
+  - type: input
+    id: version
+    attributes:
+      label: Version (optional)
+      description: For coding tools, the version number in the skill file or plugin. Leave blank if you pasted text.
