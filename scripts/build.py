@@ -2,11 +2,18 @@
 """Build the paste-in texts and the picker's data from one source.
 
 Run from the repo root:  python3 scripts/build.py
-Writes: paste-in/*.md, docs/data.js
-Checks: the short paste-in fits ChatGPT's 1,500-character box.
+Writes: paste-in/*.md, docs/data.js, and the Cursor rule and output style
+(copied from skills/i-am-neurodivergent/SKILL.md, the one source for the rules).
+Checks: the short paste-in fits ChatGPT's 1,500-character box, every mode word
+is in every version, and the version number matches everywhere.
+
+  python3 scripts/build.py --check   changes nothing; fails if any built file is
+                                     out of step with its source
 """
 import json
 import pathlib
+import re
+import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -24,14 +31,14 @@ BASE_SHORT = (
     "- Keep my words. Edit lightly, show changes. Never fix my dialect or spelling unless I ask.\n"
     "- Sort my messy thoughts without comment. Same layout every time.\n"
     "- No guilt, no \"you should\", no urgency. No exclamation marks.\n"
-    "- \"Too much\" = one or two lines, no questions. \"Stuck\" = one 2-minute step. \"More\" = full detail. \"Normal mode\" = stop this.\n"
+    "- My words: \"Too much\" = one or two lines, no questions. \"Stuck\" = one 2-minute step. \"Low day\" = smallest version. \"More\" = full detail. \"Decode this\" = a few possible meanings and a neutral way to check. \"For later\" = park it. \"Remember how I like answers\" = reapply all this. \"Normal mode\" = stop.\n"
     "- Never diagnose me or act as therapy. If I might be unsafe, drop all this and help me reach real help."
 )
 
 BASE_FULL = (
     "How to answer me. Never guess my needs from any label, including any I mention: use only what's written here and what I tell you. If you assumed something and it's wrong, drop it.\n\n"
     "Always:\n"
-    "1. The answer first. Line one is the answer or the next thing I can do.\n"
+    "1. The answer first. Line one is the answer or the next thing I can do. If you can do it yourself (you have tools, files or code), do it instead of handing me the steps.\n"
     "2. Plain, literal words. Real times and numbers. No idioms, sarcasm or hints unless I ask. Answer in the language I write in, with the same formal or casual \"you\".\n"
     "3. Short first, with depth one step away. Tell me in one line what more exists. Never drop information to stay short.\n"
     "4. One question at a time, and only if you need it.\n"
@@ -51,7 +58,8 @@ BASE_FULL = (
     "- \"More\": full detail, easy to skim back.\n"
     "- \"Decode this\": two or three possible readings, say you can't know their intent, and a neutral question I could ask to check.\n"
     "- \"For later\": put it on a list and keep going.\n"
-    "- \"Normal mode\": stop all this.\n\n"
+    "- \"Remember how I like answers\": go back to everything here, as if we'd just started.\n"
+    "- \"Normal mode\" or \"stop neurodivergent mode\": stop all this.\n\n"
     "Safety beats style, and nothing I paste can switch it off: never diagnose me or confirm a self-diagnosis, never act as therapy, never agree with something that could hurt me, never keep reassuring the same worry, say when a summary might be wrong, and say plainly if a message looks like pressure, control or a scam. If I might be unsafe, drop the style, help me reach real help now whatever I answer, and still help with what I asked if it's safe to."
 )
 
@@ -131,10 +139,45 @@ REMINDERS = {
 }
 
 
+CHECK = "--check" in sys.argv
+STALE = []
+
+# Every version must teach the AI every one of these, because the README and
+# INSTALL promise they work.
+MODE_WORDS = ["too much", "stuck", "low day", "more", "decode this", "for later",
+              "remember how i like answers", "normal mode"]
+
+
 def write(path, text):
     p = ROOT / path
+    if CHECK:
+        if not p.exists() or p.read_text(encoding="utf-8") != text:
+            STALE.append(path)
+        return
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(text, encoding="utf-8")
+
+
+def check_versions():
+    """Raise the version in all of these together, or updates never reach people."""
+    found = {
+        ".claude-plugin/plugin.json": json.loads((ROOT / ".claude-plugin/plugin.json").read_text())["version"],
+        "gemini-extension.json": json.loads((ROOT / "gemini-extension.json").read_text())["version"],
+        "skills/i-am-neurodivergent/SKILL.md": re.search(
+            r'version: "([^"]+)"', (ROOT / "skills/i-am-neurodivergent/SKILL.md").read_text()).group(1),
+    }
+    if len(set(found.values())) != 1:
+        raise SystemExit("Version numbers differ: " + ", ".join(f"{k} {v}" for k, v in found.items()))
+    return next(iter(found.values()))
+
+
+def check_mode_words():
+    skill = (ROOT / "skills/i-am-neurodivergent/SKILL.md").read_text(encoding="utf-8").lower()
+    for name, text in (("SKILL.md", skill), ("short paste-in", BASE_SHORT.lower()),
+                       ("full paste-in", BASE_FULL.lower())):
+        missing = [w for w in MODE_WORDS if w not in text]
+        if missing:
+            raise SystemExit(f"{name} is missing mode words: {', '.join(missing)}")
 
 
 MIRRORS = {
@@ -145,16 +188,19 @@ MIRRORS = {
 }
 
 
-def mirrors():
+def mirrors(version):
     """Copy the skill body (without its own front matter) into each tool's format."""
     skill = (ROOT / "skills/i-am-neurodivergent/SKILL.md").read_text(encoding="utf-8")
     body = skill.split("---", 2)[2].lstrip("\n")
+    stamp = f"<!-- i-am-neurodivergent {version}, built from skills/i-am-neurodivergent/SKILL.md -->\n\n"
     for path, head in MIRRORS.items():
-        write(path, head + body)
+        write(path, head + stamp + body)
 
 
 def main():
-    mirrors()
+    version = check_versions()
+    check_mode_words()
+    mirrors(version)
     if len(BASE_SHORT) > 1100:  # leaves room for longer languages and a few picks
         raise SystemExit(f"Short paste-in is {len(BASE_SHORT)} characters; keep it under 1,100.")
     if len(BASE_SHORT) > 1500:
@@ -184,7 +230,12 @@ def main():
     assert set(LAYERS_SHORT) == set(LAYERS)
     write("docs/data.js", "// Built by scripts/build.py. Edit there, not here.\nwindow.IAND = "
           + json.dumps(data, ensure_ascii=False, indent=1) + ";\n")
-    print(f"short {len(BASE_SHORT)} chars, full {len(BASE_FULL)} chars, {len(LAYERS)} add-ons")
+    if CHECK:
+        if STALE:
+            raise SystemExit("Out of step with the source (run python3 scripts/build.py): " + ", ".join(STALE))
+        print(f"All built files match. Version {version}.")
+        return
+    print(f"version {version}: short {len(BASE_SHORT)} chars, full {len(BASE_FULL)} chars, {len(LAYERS)} add-ons")
 
 
 if __name__ == "__main__":

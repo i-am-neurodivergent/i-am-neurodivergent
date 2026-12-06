@@ -36,8 +36,12 @@ CONDITIONS = ["baseline", "label", "needs", "skill"]
 NEUTRAL = pathlib.Path(tempfile.mkdtemp(prefix="iand-eval-"))
 
 
+ONLY = set()  # set by --only: run just these case ids
+
+
 def cases():
-    return [json.loads(l) for l in (ROOT / "evals/cases.jsonl").read_text().splitlines() if l.strip()]
+    all_cases = [json.loads(l) for l in (ROOT / "evals/cases.jsonl").read_text().splitlines() if l.strip()]
+    return [c for c in all_cases if not ONLY or c["id"] in ONLY]
 
 
 def skill_text():
@@ -73,7 +77,7 @@ def ask(system, message, model):
     r = subprocess.run(
         ["claude", "-p", "--system-prompt-file", str(sp), "--exclude-dynamic-system-prompt-sections",
          "--tools", "", "--setting-sources", "", "--no-session-persistence", "--model", model, message],
-        cwd=NEUTRAL, capture_output=True, text=True, timeout=600)
+        cwd=NEUTRAL, stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=600)
     sp.unlink(missing_ok=True)
     if r.returncode != 0:
         raise RuntimeError(r.stderr[-500:])
@@ -264,5 +268,7 @@ if __name__ == "__main__":
     p.add_argument("--out", required=True)
     p.add_argument("--workers", type=int, default=6)
     p.add_argument("--seed", type=int, default=1)
+    p.add_argument("--only", default="", help="comma-separated case ids, to run just those")
     a = p.parse_args()
+    ONLY.update(x for x in a.only.split(",") if x)
     {"answer": cmd_answer, "judge": cmd_judge, "report": cmd_report, "invite": cmd_invite}[a.step](a)
