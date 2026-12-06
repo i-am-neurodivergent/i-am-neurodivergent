@@ -17,9 +17,32 @@
 </p>
 
 <p align="center">
-  <a href="../../LICENSE"><img src="https://img.shields.io/badge/licence-MIT-black" alt="MIT licence"></a>
-  <a href="../../evals/RESULTS.md"><img src="https://img.shields.io/badge/tests-published-black" alt="Test results published"></a>
-  <a href="../../evidence/README.md"><img src="https://img.shields.io/badge/every%20rule-has%20a%20source-black" alt="Every rule has a source"></a>
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/licence-MIT-FFF500?style=for-the-badge&logo=opensourceinitiative&logoColor=black" alt="MIT licence"></a>
+  <a href="../../INSTALL.md"><img src="https://img.shields.io/badge/Claude-works-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Works in Claude"></a>
+  <a href="../../INSTALL.md"><img src="https://img.shields.io/badge/ChatGPT-works-10A37F?style=for-the-badge" alt="Works in ChatGPT"></a>
+  <a href="../../INSTALL.md"><img src="https://img.shields.io/badge/Gemini-works-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Works in Gemini"></a>
+  <br>
+  <a href="../../evals/RESULTS.md"><img src="https://img.shields.io/badge/%F0%9F%A7%AA_tests-published-161616?style=for-the-badge" alt="Test results published"></a>
+  <a href="../../evidence/README.md"><img src="https://img.shields.io/badge/%F0%9F%93%9A_every_rule-has_a_source-161616?style=for-the-badge" alt="Every rule has a source"></a>
+</p>
+
+<p align="center" dir="ltr">
+  🇺🇸 <a href="../../README.md">English</a> ·
+  🇪🇸 <a href="README.es.md">Español</a> ·
+  🇧🇷 <a href="README.pt-BR.md">Português</a> ·
+  🇫🇷 <a href="README.fr.md">Français</a> ·
+  🇩🇪 <a href="README.de.md">Deutsch</a> ·
+  🇮🇹 <a href="README.it.md">Italiano</a> ·
+  🇵🇱 <a href="README.pl.md">Polski</a> ·
+  🇹🇷 <a href="README.tr.md">Türkçe</a> ·
+  🇸🇦 <a href="README.ar.md">العربية</a> ·
+  🇮🇳 <strong>हिन्दी</strong> ·
+  🇨🇳 <a href="README.zh-CN.md">简体中文</a> ·
+  🇯🇵 <a href="README.ja.md">日本語</a> ·
+  🇰🇷 <a href="README.ko.md">한국어</a> ·
+  🇮🇩 <a href="README.id.md">Bahasa Indonesia</a> ·
+  🇻🇳 <a href="README.vi.md">Tiếng Việt</a> ·
+  🇵🇭 <a href="README.tl.md">Tagalog</a>
 </p>
 
 ---
@@ -170,6 +193,8 @@
 ## किसने बनाया
 
 [Khadaura Roshan](https://khadauraroshan.substack.com)। न्यूरोडाइवर्जेंट दिमाग़ों के लिए AI टूल बनाना Khadaura का काम है, और यह काम उस पर आधारित है जो न्यूरोडाइवर्जेंट लोग अपने शब्दों में बताते हैं कि उन्हें क्या चाहिए।
+
+**क्या हम साथ मिलकर काम करें?** मुझसे [Instagram](https://www.instagram.com/khadauraroshan/) पर या [khadaura.com](https://www.khadaura.com) पर मिलिए।
 
 ## लाइसेंस
 
