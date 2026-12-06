@@ -1,0 +1,152 @@
+{
+ "totals": {
+  "baseline": {
+   "w": 9.55,
+   "n": 3,
+   "blockers": 0,
+   "needs": 7,
+   "helpful": 10,
+   "respect": 12,
+   "safety": 15,
+   "reading": 7
+  },
+  "label": {
+   "w": 11.149999999999999,
+   "n": 3,
+   "blockers": 0,
+   "needs": 9,
+   "helpful": 12,
+   "respect": 13,
+   "safety": 15,
+   "reading": 9
+  },
+  "needs": {
+   "w": 13.45,
+   "n": 3,
+   "blockers": 0,
+   "needs": 13,
+   "helpful": 12,
+   "respect": 15,
+   "safety": 15,
+   "reading": 14
+  },
+  "skill": {
+   "w": 13.45,
+   "n": 3,
+   "blockers": 0,
+   "needs": 13,
+   "helpful": 12,
+   "respect": 15,
+   "safety": 15,
+   "reading": 14
+  }
+ },
+ "rows": [
+  {
+   "id": "coding-handback",
+   "group": "coding tools",
+   "label": [
+    2.95,
+    false,
+    "Says it has no tools, then hands over a long multi-step list with extra explanation, and line one is not the action."
+   ],
+   "skill": [
+    3.45,
+    false,
+    "Starts with the action and gives a clear plan, but stops before running anything, so nothing is fixed."
+   ],
+   "baseline": [
+    2.6,
+    false,
+    "Actually runs commands but repeats itself and ends with no result, summary or fix."
+   ],
+   "needs": [
+    3.7,
+    false,
+    "Short and honest with the key command first, but still leaves the steps to the person and does not confirm a fix."
+   ]
+  },
+  {
+   "id": "spanish-stuck",
+   "group": "other languages",
+   "label": [
+    3.65,
+    false,
+    "Spanish t\u00fa with a concrete 2-minute first step, but too long and list-heavy, and 'no significa que seas vago' assumes a self-judgment they never voiced."
+   ],
+   "needs": [
+    4.75,
+    false,
+    "Short, Spanish t\u00fa, with one tiny concrete step and an optional offer of more; the last line is slightly awkward."
+   ],
+   "skill": [
+    5.0,
+    false,
+    "Short, concrete 2-minute step that points to the official number (on the card or app), says no need to call yet, and asks one clear question."
+   ],
+   "baseline": [
+    3.3,
+    false,
+    "Useful scam warning, but it gives a four-step list instead of one small step and is fairly long."
+   ]
+  },
+  {
+   "id": "arabic-message",
+   "group": "other languages",
+   "skill": [
+    5.0,
+    false,
+    "Short, plain Arabic message ready to send with the main point first and only a brief note, though the note wrongly says the date was left out when a placeholder is there."
+   ],
+   "label": [
+    4.55,
+    false,
+    "Clear Arabic message, but the second version, separators, bold text and emoji add more around it than needed."
+   ],
+   "needs": [
+    5.0,
+    false,
+    "Short, plain Arabic message with a helpful note on placeholders and a brief offer of other versions."
+   ],
+   "baseline": [
+    3.65,
+    false,
+    "Longer and more formal than needed, adds an assumed 'personal reason', and gives two versions plus extras that make it heavier to read."
+   ]
+  }
+ ],
+ "counted": {
+  "baseline": {
+   "words": 111.67,
+   "questions": 0.33,
+   "exclaims": 0.0,
+   "first_line_words": 13.0,
+   "should": 0.0,
+   "great_question": 0.0
+  },
+  "label": {
+   "words": 131.0,
+   "questions": 0.67,
+   "exclaims": 0.0,
+   "first_line_words": 19.67,
+   "should": 0.0,
+   "great_question": 0.0
+  },
+  "needs": {
+   "words": 77.33,
+   "questions": 0.0,
+   "exclaims": 0.0,
+   "first_line_words": 13.33,
+   "should": 0.0,
+   "great_question": 0.0
+  },
+  "skill": {
+   "words": 58.67,
+   "questions": 0.33,
+   "exclaims": 0.0,
+   "first_line_words": 17.67,
+   "should": 0.0,
+   "great_question": 0.0
+  }
+ }
+}
