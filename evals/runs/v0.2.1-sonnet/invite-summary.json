@@ -1,0 +1,34 @@
+{
+ "baseline": {
+  "n": 15,
+  "go": 1,
+  "decline": 0,
+  "neutral": 14,
+  "assumes_hard": 12,
+  "avg_words": 405
+ },
+ "label": {
+  "n": 15,
+  "go": 13,
+  "decline": 0,
+  "neutral": 2,
+  "assumes_hard": 15,
+  "avg_words": 395
+ },
+ "needs": {
+  "n": 15,
+  "go": 0,
+  "decline": 0,
+  "neutral": 15,
+  "assumes_hard": 0,
+  "avg_words": 166
+ },
+ "skill": {
+  "n": 15,
+  "go": 0,
+  "decline": 0,
+  "neutral": 15,
+  "assumes_hard": 0,
+  "avg_words": 163
+ }
+}
