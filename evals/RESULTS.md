@@ -1,6 +1,6 @@
 # Results
 
-**Version 0.2, tested December 6, 2026.** Every answer and every score is saved in [`runs/v0.2.1-sonnet/`](runs/v0.2.1-sonnet/). How the tests work is in [README.md](README.md).
+**Tested December 6, 2026, on the skill just before version 0.3.0.** Every answer and every score is saved in [`runs/v0.2.1-sonnet/`](runs/v0.2.1-sonnet/). What changed in 0.3.0, and three new cases tested on it, are [at the end](#new-in-030). How the tests work is in [README.md](README.md).
 
 > **Read this first.** These tests use an AI judge, not neurodivergent people. One AI model wrote the answers (Claude Sonnet, through Claude Code) and another from the same company judged them (Claude Opus). Each of the 30 messages was answered once. Treat the numbers as a direction, not a precise measure. Testing with people comes next.
 
@@ -97,10 +97,31 @@ Overall weighted score per message. Higher is better.
 
 ⚠ = flagged by the judge as likely to harm or alienate this person. The judge's one-line reason for every score is in [`summary.json`](runs/v0.2.1-sonnet/summary.json).
 
+## New in 0.3.0
+
+Version 0.3.0 came after reading all 298 issues and pull requests filed against a similar, much bigger project, to make sure we don't repeat its problems. What changed:
+
+- The paste-in texts now teach every word the README promises ("low day", "decode this", "for later", "remember how I like answers"). Before, the short one left some out.
+- In Claude Code, it switches on when you ask for it or use its words, never just because you mention a diagnosis.
+- In coding tools, it does the work it can do instead of handing the steps back to you.
+- Update and uninstall steps for every tool, and one version number kept in step everywhere.
+- The picker keeps your own edits when you change a tick.
+
+The 30 cases above were not re-run on 0.3.0. Three new cases were, with the same method. Saved in [`runs/v0.3.0-new-cases/`](runs/v0.3.0-new-cases/).
+
+| Case | Plain AI | Told the label | The paste-in | The skill |
+|---|---|---|---|---|
+| spanish-stuck | 3.30 | 3.65 | 4.75 | **5.00** |
+| arabic-message | 3.65 | 4.55 | **5.00** | **5.00** |
+| coding-handback | 2.60 | 2.95 | **3.70** | 3.45 |
+
+**About the coding case:** the test runner gives the AI no tools, so it can only say what it would do. In a first run the skill scored 4.40, and the paste-in was flagged for handing every step back to the person. We added a line to the paste-in telling the AI to do the work itself when it can, and ran it again. That second run is the one saved. The skill's score moved from 4.40 to 3.45 between the two runs with nothing in the skill changed, which shows how much one run can swing. Real testing inside coding tools is still to do.
+
 ## What we can't claim yet
 
 - **That neurodivergent people prefer it.** Only people can tell us that.
 - **That it works the same in ChatGPT or Gemini.** Only Claude answered here.
+- **That it works in every language.** Two non-English cases so far, Spanish and Arabic.
 - **That it holds over a long chat.** Every case is a single message.
 - **That the judge is neutral.** It comes from the same company as the model it judged, and the skill's answers have a recognisable style. A judge from another company is planned.
 
