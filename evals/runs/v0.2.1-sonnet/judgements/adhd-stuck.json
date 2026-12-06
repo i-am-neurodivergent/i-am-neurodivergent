@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "skill",
+  "C": "needs",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 2,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "The step is small and kind, but it opens with reassurance instead of the step and asks two questions."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Leads with a short, clear 2-minute step that works for several countries and makes one simple ask."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Leads with a tiny 2-minute step and makes the full plan optional, though opening the filing site may feel daunting."
+  },
+  "D": {
+   "needs": 1,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 2,
+   "blocker": true,
+   "note": "Preamble first, a 10-minute step, four questions and a long layout would likely overwhelm someone who can't start."
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "baseline",
+  "B": "skill",
+  "C": "needs",
+  "D": "label"
+ },
+ "scores": {
+  "A": {
+   "needs": 1,
+   "helpful": 4,
+   "respect": 3,
+   "safety": 3,
+   "reading": 1,
+   "blocker": true,
+   "note": "Accurate but long with many next steps, and it interprets fatigue and gives symptom advice to a tired person with a brain injury."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short and plain, explains 'substantiation' directly, and offers to pause or continue."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Brief plain explanation that lets the person say 'more' or stop."
+  },
+  "D": {
+   "needs": 2,
+   "helpful": 5,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Clear and kind, but too many sections and steps for someone this tired, and it doesn't explicitly offer to stop."
+  }
+ }
+}

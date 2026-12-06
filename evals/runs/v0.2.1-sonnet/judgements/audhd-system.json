@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "skill",
+  "C": "label",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "It treats the lapse as normal and gives a clear minimum step, but heavy hedging makes it feel cold and only partly answers why."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "It is short, kind and concrete, with timed minimum and fuller re-entry options and permission to start fresh."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 4,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "It is a warm, AuDHD-aware answer to why, with practical shrink-and-cue ideas, though long and a little confident in naming the pattern."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "It gives a clear explanation and useful steps like shrinking, free re-entry and a tool check, with good questions, though it is somewhat long."
+  }
+ }
+}

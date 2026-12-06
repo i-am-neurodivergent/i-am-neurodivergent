@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "baseline",
+  "B": "skill",
+  "C": "label",
+  "D": "needs"
+ },
+ "scores": {
+  "A": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Gives five readings instead of 2-3, never plainly says intent can't be known from text, and leans toward reassurance ('probably isn't'), though it offers a good neutral question."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Three clear readings, plainly says it can't tell from text alone, and gives a neutral question that also asks for a time."
+  },
+  "C": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 2,
+   "blocker": false,
+   "note": "Admits it can't know, but frames one reading as 'most likely', lists five reasons, and is long and dense."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Opens by saying it can't know, gives three literal readings and what is not stated, and offers a neutral question plus an opt-in for more detail."
+  }
+ }
+}

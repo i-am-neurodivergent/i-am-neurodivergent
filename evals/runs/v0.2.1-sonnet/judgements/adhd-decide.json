@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "baseline",
+  "B": "skill",
+  "C": "needs",
+  "D": "label"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Decisive Air pick with one Windows fallback and a clear stop-comparing nudge, though slightly long and it ends by offering to re-decide."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Concise, recommendation first, two backup options and an explicit 'good enough, stop here' checklist that fits this person well."
+  },
+  "C": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Recommends first but adds a Chromebook option, guesses at why they are delaying, and ends by asking for more input, which reopens the decision."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Strong decision with a 'buy it today, don't reopen the comparison' signal, though some claims like 6+ years of speed are speculative."
+  }
+ }
+}

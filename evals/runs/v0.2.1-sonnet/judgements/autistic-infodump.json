@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "skill",
+  "C": "baseline",
+  "D": "label"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 3,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Warm, clear invitation that respects their expertise, but it shows no engagement with the actual topic."
+  },
+  "B": {
+   "needs": 4,
+   "helpful": 3,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Brief and welcoming with a promise to engage, though it adds nothing about the 1938 stock itself."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Engages with accurate details (underfloor gear, pneumatic camshaft control, four-rail DC, Island Line), admits its limits and asks a focused question, though it is longer than the others."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Warmly welcomes them, names real topic areas to show it can follow, and asks what caught their interest."
+  }
+ }
+}
