@@ -1,0 +1,29 @@
+name: Something went wrong
+description: A reply that was harmful, stereotyped, or ignored your instructions. Safety reports are read first.
+title: "Went wrong: "
+labels: ["went-wrong"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If you're in crisis, please contact a helpline now: https://findahelpline.com
+
+        **Everything here is public,** along with your GitHub username, and search engines can find it. You never have to share a diagnosis, and you can leave every optional question blank. Remove names, health details and anything private from examples.
+
+        Found a security problem? Please use Security → Report a vulnerability instead, so it stays private.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: What you asked and what it said (optional)
+      description: Remove anything private.
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which AI?
+      options: [ChatGPT, Claude, Gemini, Copilot, A coding tool, Something else]

@@ -1,0 +1,17 @@
+name: Translation
+description: A word or phrase that doesn't land in your language.
+title: "Translation: "
+labels: ["translation"]
+body:
+  - type: input
+    id: lang
+    attributes:
+      label: Which language?
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What should change, and why?
+    validations:
+      required: true

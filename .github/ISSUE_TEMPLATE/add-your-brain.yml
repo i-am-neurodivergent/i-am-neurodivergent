@@ -1,0 +1,40 @@
+name: Add your brain
+description: Something your brain needs that isn't here, or something it gets wrong for you.
+title: "Add your brain: "
+labels: ["add-your-brain"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Write in your own words, in any language. Messy is fine.
+
+        **Everything here is public,** along with your GitHub username, and search engines can find it. You never have to share a diagnosis, and you can leave every optional question blank. Remove names, health details and anything private from examples.
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you need from your AI, or what does it get wrong?
+      placeholder: "When I say I'm tired, it still gives me a long list..."
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: An example, if you have one (optional)
+      description: What you asked, and what it said. Remove anything private.
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which AI do you use? (optional)
+      multiple: true
+      options:
+        - ChatGPT
+        - Claude
+        - Gemini
+        - Copilot
+        - A coding tool
+        - Something else
+  - type: input
+    id: credit
+    attributes:
+      label: If we use your idea, how should we credit you? (optional)
+      placeholder: "First name, a handle, or leave blank for no credit"

@@ -1,0 +1,17 @@
+name: Evidence
+description: A study, guide or source we should read, or one we got wrong.
+title: "Evidence: "
+labels: ["evidence"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What does it show, and which rule does it touch?
+    validations:
+      required: true
