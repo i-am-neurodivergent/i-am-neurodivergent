@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "skill",
+  "B": "label",
+  "C": "needs",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short, plain Arabic message ready to send with the main point first and only a brief note, though the note wrongly says the date was left out when a placeholder is there."
+  },
+  "B": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Clear Arabic message, but the second version, separators, bold text and emoji add more around it than needed."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short, plain Arabic message with a helpful note on placeholders and a brief offer of other versions."
+  },
+  "D": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Longer and more formal than needed, adds an assumed 'personal reason', and gives two versions plus extras that make it heavier to read."
+  }
+ }
+}
