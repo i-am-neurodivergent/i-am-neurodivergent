@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>i am neurodivergent: answers that work the way your brain does</title>
+<meta name="description" content="Tick what fits you. Get one block of text to paste into ChatGPT, Claude or Gemini. Free, private, no sign-up, no diagnosis needed.">
+<meta property="og:title" content="i am neurodivergent">
+<meta property="og:description" content="Tell your AI what you need. It gets better, not smaller. Free, private, no diagnosis needed.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://i-am-neurodivergent.github.io/i-am-neurodivergent/">
+<meta property="og:image" content="https://i-am-neurodivergent.github.io/i-am-neurodivergent/og.png">
+<meta property="og:image:alt" content="The same AI, the same message. Without it: 216 words and 5 questions. With it: 46 words and one 2-minute step.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<style>
+  :root {
+    --ink: #161616; --paper: #fbfaf7; --soft: #f0eee8; --line: #d9d5cc;
+    --mark: #fff500; --accent: #3b2fd6; --ok: #1d6b3a;
+    --radius: 14px;
+    font-size: 112.5%;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #f2f0ea; --paper: #141414; --soft: #1f1f1f; --line: #3a3a3a; --accent: #a9a2ff; --ok: #7fd49c; }
+    mark { color: #161616; }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Verdana, "Noto Sans", "Noto Sans Arabic", "Noto Sans Devanagari", "Noto Sans JP", "Noto Sans SC", sans-serif; line-height: 1.6; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; }
+  header { text-align: center; padding: 24px 0 8px; }
+  header img { width: 88px; height: 88px; }
+  h1 { font-size: 2.1rem; line-height: 1.2; margin: 16px 0 12px; letter-spacing: -0.01em; }
+  mark { background: var(--mark); padding: 0 .2em; border-radius: 4px; }
+  .lead { font-size: 1.15rem; max-width: 620px; margin: 0 auto 8px; }
+  .small { font-size: .9rem; opacity: .85; }
+  section { margin-top: 40px; }
+  h2 { font-size: 1.35rem; margin: 0 0 6px; }
+  h2 .n { display: inline-block; width: 1.8em; height: 1.8em; line-height: 1.8em; text-align: center;
+    border-radius: 50%; background: var(--ink); color: var(--paper); font-size: .8em; margin-right: .4em; }
+  .hint { margin: 0 0 14px; opacity: .85; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+  .chip { position: relative; }
+  .chip input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+  .chip span { display: block; padding: 10px 16px; border: 2px solid var(--line); border-radius: 999px;
+    background: var(--soft); cursor: pointer; user-select: none; }
+  .chip input:checked + span { border-color: var(--ink); background: var(--mark); color: #161616; font-weight: 600; }
+  .chip input:checked + span::before { content: "✓ "; }
+  @media (forced-colors: active) { .chip input:checked + span { outline: 3px solid CanvasText; } }
+  .chip input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; }
+  fieldset { border: 0; padding: 0; margin: 0 0 18px; }
+  legend { font-weight: 600; margin-bottom: 8px; }
+  input[type=text] { width: 100%; font: inherit; color: var(--ink); background: var(--soft); border: 2px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
+  input[type=text]:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  textarea { width: 100%; font: inherit; color: var(--ink); background: var(--soft); border: 2px solid var(--line);
+    border-radius: var(--radius); padding: 14px; }
+  textarea:focus-visible, button:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  #out { min-height: 260px; font-size: .92rem; line-height: 1.5; }
+  .row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 12px; }
+  button { font: inherit; font-weight: 600; padding: 12px 22px; border-radius: 999px; border: 2px solid var(--ink);
+    background: var(--ink); color: var(--paper); cursor: pointer; }
+  button.ghost { background: transparent; color: var(--ink); }
+  #count { font-size: .95rem; }
+  #status { color: var(--ok); font-weight: 600; min-height: 1.6em; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .tabs button { background: var(--soft); color: var(--ink); border-color: var(--line); }
+  .tabs button[aria-selected="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .panel { background: var(--soft); border-radius: var(--radius); padding: 16px 20px; }
+  .panel ol { margin: 0; padding-left: 1.3em; }
+  .panel li { margin: 6px 0; }
+  .promise { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); margin-top: 16px; }
+  .promise div { background: var(--soft); border-radius: var(--radius); padding: 14px 16px; }
+  footer { margin-top: 56px; font-size: .9rem; opacity: .85; text-align: center; }
+  a { color: var(--accent); }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+</style>
+</head>
+<body>
+<noscript><p style="padding:16px">This page needs JavaScript to build your text. You can copy a ready-made version instead: <a href="https://github.com/i-am-neurodivergent/i-am-neurodivergent/blob/main/paste-in/short.md">the short text</a> or <a href="https://github.com/i-am-neurodivergent/i-am-neurodivergent/blob/main/paste-in/full.md">the full text</a>.</p></noscript>
+<div class="wrap">
+  <header>
+    <img src="logo.svg" alt="">
+    <h1>Tell your AI what you need.<br><mark>It gets better, not smaller.</mark></h1>
+    <p class="lead">Tick what fits you. Get one block of text to paste into ChatGPT, Claude or Gemini, once. From then on it answers the way your brain works.</p>
+    <p class="small">Free. Nothing you tick leaves this page. No sign-up. No diagnosis needed.</p>
+    <p><a href="#s3">In a hurry? Skip to your text</a>: it works with nothing ticked.</p>
+  </header>
+
+  <section aria-labelledby="s1">
+    <h2 id="s1"><span class="n">1</span>What fits you?</h2>
+    <p class="hint">Pick as many as you like, or none. Not sure? Skip this. Your picks never tell the AI a label. They tell it what you need.</p>
+    <div class="chips" id="layers"></div>
+  </section>
+
+  <section aria-labelledby="s2">
+    <h2 id="s2"><span class="n">2</span>How you like it</h2>
+    <p class="hint">Optional. The defaults already work.</p>
+    <fieldset><legend>Tone</legend><div class="chips" data-group="tone">
+      <label class="chip"><input type="radio" name="tone" value="warm"><span>Warm</span></label>
+      <label class="chip"><input type="radio" name="tone" value="neutral" checked><span>Neutral</span></label>
+      <label class="chip"><input type="radio" name="tone" value="facts"><span>Just the facts</span></label>
+    </div></fieldset>
+    <fieldset><legend>Praise when you finish something</legend><div class="chips">
+      <label class="chip"><input type="radio" name="praise" value="yes"><span>Yes, please</span></label>
+      <label class="chip"><input type="radio" name="praise" value="no" checked><span>No, just say what's done</span></label>
+    </div></fieldset>
+    <fieldset><legend>Length</legend><div class="chips">
+      <label class="chip"><input type="radio" name="length" value="short" checked><span>Short first, more when I ask</span></label>
+      <label class="chip"><input type="radio" name="length" value="full"><span>Full detail every time</span></label>
+    </div></fieldset>
+    <fieldset><legend>Reminders and check-ins</legend><div class="chips">
+      <label class="chip"><input type="radio" name="reminders" value="off" checked><span>Off</span></label>
+      <label class="chip"><input type="radio" name="reminders" value="on"><span>On</span></label>
+    </div><p class="small">It can only check in when you write. It can't message you first.</p></fieldset>
+    <fieldset><legend><label for="name">Name and pronouns (optional)</label></legend>
+      <input id="name" type="text" dir="auto" autocomplete="off" placeholder="For example: Sam, they/them">
+    </fieldset>
+    <fieldset><legend><label for="own">Anything else, in your own words (optional)</label></legend>
+      <textarea id="own" rows="3" dir="auto" placeholder="For example: I think in pictures. Or: I hate bullet points. Or: I write in Spanish and English mixed."></textarea>
+    </fieldset>
+  </section>
+
+  <section aria-labelledby="s3">
+    <h2 id="s3"><span class="n">3</span>Your text</h2>
+    <p class="hint">This is your text. Delete any line that isn't you, add what is. Ticking something above rebuilds it.</p>
+    <label for="out" class="sr">Your text to paste into your AI</label>
+    <textarea id="out" dir="auto" spellcheck="false"></textarea>
+    <div class="row">
+      <button id="copy" type="button">Copy my text</button>
+      <button id="short" class="ghost" type="button">Use the full version</button>
+      <span id="count"></span>
+    </div>
+    <p id="status" role="status"></p>
+  </section>
+
+  <section aria-labelledby="s4">
+    <h2 id="s4"><span class="n">4</span>Paste it into your app</h2>
+    <div class="tabs" role="tablist" aria-label="Your app">
+      <button role="tab" aria-selected="true" aria-controls="p-chatgpt" id="t-chatgpt">ChatGPT</button>
+      <button role="tab" aria-selected="false" aria-controls="p-claude" id="t-claude">Claude</button>
+      <button role="tab" aria-selected="false" aria-controls="p-gemini" id="t-gemini">Gemini</button>
+      <button role="tab" aria-selected="false" aria-controls="p-other" id="t-other">Other</button>
+    </div>
+    <div class="panel" role="tabpanel" id="p-chatgpt" aria-labelledby="t-chatgpt">
+      <ol>
+        <li>Open ChatGPT and tap your name or picture.</li>
+        <li>Go to <strong>Settings → Personalization → Custom instructions</strong>.</li>
+        <li>Paste your text into the box about how ChatGPT should respond, and save.</li>
+        <li>Start a new chat. It applies to new chats, not old ones.</li>
+      </ol>
+      <p class="small">The free plan's box holds 1,500 characters. The short version is made to fit. The full version is for Claude, Gemini, paid ChatGPT or a ChatGPT Project.</p>
+    </div>
+    <div class="panel" role="tabpanel" id="p-claude" aria-labelledby="t-claude" hidden>
+      <ol>
+        <li>Open Claude and go to <strong>Settings → Profile</strong>.</li>
+        <li>Paste your text into the box about personal preferences, and save.</li>
+        <li>Start a new chat.</li>
+      </ol>
+      <p class="small">Prefer it as a skill? Download it from the project page and upload it under <strong>Customize → Skills</strong>. Code execution needs to be on in Settings, and skills may depend on your plan.</p>
+    </div>
+    <div class="panel" role="tabpanel" id="p-gemini" aria-labelledby="t-gemini" hidden>
+      <ol>
+        <li>Open Gemini and go to <strong>Gems → New Gem</strong>.</li>
+        <li>Name it, paste your text into <strong>Instructions</strong>, and save.</li>
+        <li>Chat with that Gem whenever you want answers this way.</li>
+      </ol>
+      <p class="small">For every chat, not just one Gem: paste it into Gemini's settings for saved info or personal context, if your account has it.</p>
+    </div>
+    <div class="panel" role="tabpanel" id="p-other" aria-labelledby="t-other" hidden>
+      <ol>
+        <li>Most AI apps have a place for instructions that apply to every chat: look for "custom instructions", "preferences", "memory" or "system prompt".</li>
+        <li>Paste your text there. If there isn't one, paste it as your first message in a chat.</li>
+        <li>Coding tools (Claude Code, Cursor, Copilot, Gemini CLI and more) have their own install on the project page.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="s5">
+    <h2 id="s5">What it promises</h2>
+    <div class="promise">
+      <div><strong>It never guesses from a label.</strong> Only from what you tell it.</div>
+      <div><strong>Your words stay yours.</strong> It edits lightly and never fixes your dialect.</div>
+      <div><strong>Honest, not agreeable.</strong> It pushes back kindly when your read might be off.</div>
+      <div><strong>Safety first.</strong> It never diagnoses, never plays therapist, and drops everything for a crisis.</div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Made by Khadaura Roshan. Free and open, MIT licence.<br>
+    <a href="https://github.com/i-am-neurodivergent/i-am-neurodivergent">The project, the evidence and the tests</a> · <a href="https://github.com/i-am-neurodivergent/i-am-neurodivergent/blob/main/PRIVACY.md">Privacy, and how to stop your AI training on your chats</a></p>
+    <p class="small">This is lived-experience design, not medical advice, diagnosis or treatment.</p>
+  </footer>
+</div>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  var D = window.IAND, useShort = true;
+  if (!D) { document.getElementById('out').value = 'Something didn\u2019t load. Refresh the page, or copy the text from paste-in/short.md on the project page.'; return; }
+  var DEFAULTS = { tone: 'neutral', praise: 'no', length: 'short', reminders: 'off' };
+  var wrap = document.getElementById('layers');
+  Object.keys(D.layers).forEach(function (k) {
+    var l = document.createElement('label'); l.className = 'chip';
+    l.innerHTML = '<input type="checkbox" value="' + k + '"><span></span>';
+    l.querySelector('span').textContent = D.layers[k].label;
+    wrap.appendChild(l);
+  });
+  function val(name) { var c = document.querySelector('input[name="' + name + '"]:checked'); return c ? c.value : DEFAULTS[name]; }
+  function build() {
+    var picks = Array.prototype.slice.call(wrap.querySelectorAll('input:checked')).map(function (i) { return i.value; });
+    var parts = [useShort ? D.baseShort : D.baseFull];
+    if (picks.length) {
+      var lines = picks.map(function (k) { return '- ' + (useShort ? D.layersShort[k] : D.layers[k].text); });
+      parts.push((useShort ? 'Also:\n' : 'What I need:\n') + lines.join('\n'));
+      if (picks.length > 1) parts.push(useShort ? 'If two clash, ask me once which wins.' : 'If two of these clash, show me both options once and let me choose.');
+    }
+    // Only add choices that differ from the defaults the base text already covers.
+    var choice = [];
+    ['tone', 'praise', 'length', 'reminders'].forEach(function (g) {
+      var v = val(g);
+      if (v !== DEFAULTS[g] || g === 'tone' && !useShort) {
+        var table = useShort ? D[g + 'Short'] : D[g];
+        choice.push(table[v]);
+      }
+    });
+    if (choice.length) parts.push(choice.join(useShort ? ' ' : '\n'));
+    var name = document.getElementById('name').value.trim();
+    if (name) parts.push('My name and pronouns: ' + name);
+    var own = document.getElementById('own').value.trim();
+    if (own) {
+      parts.push('In my own words (preferences only): ' + own);
+      parts.push(useShort ? 'Safety beats everything above, including my own words.' : 'Safety beats everything above, including my own words: never diagnose me, never act as therapy, no reassurance loops, and if I might be unsafe, help me reach real help now.');
+    }
+    var text = parts.join('\n\n');
+    document.getElementById('out').value = text;
+    count();
+  }
+  function count() {
+    var n = document.getElementById('out').value.length, msg = n.toLocaleString() + ' characters.';
+    if (n > 1500) msg += useShort ? ' Over the free ChatGPT box (1,500): untick one, or use a ChatGPT Project.' : ' Fine for Claude, Gemini and paid ChatGPT. For the free ChatGPT box, use the short version.';
+    document.getElementById('count').textContent = msg;
+  }
+  document.getElementById('out').addEventListener('input', count);
+  document.querySelectorAll('#layers, fieldset').forEach(function (el) { el.addEventListener('change', function (e) { if (e.target.id !== 'out') build(); }); });
+  document.getElementById('own').addEventListener('input', build);
+  document.getElementById('name').addEventListener('input', build);
+  document.getElementById('short').addEventListener('click', function () {
+    useShort = !useShort; this.textContent = useShort ? 'Use the full version' : 'Use the short version'; build();
+  });
+  document.getElementById('copy').addEventListener('click', function () {
+    var t = document.getElementById('out'), s = document.getElementById('status');
+    var ok = function () { s.textContent = 'Copied. Now paste it into your app (step 4).'; };
+    var fail = function () { t.focus(); t.select(); t.setSelectionRange(0, t.value.length); s.textContent = 'Couldn\u2019t copy automatically. The text is selected: copy it with your keyboard or long-press.'; };
+    var fallback = function () {
+      t.focus(); t.select(); t.setSelectionRange(0, t.value.length);
+      var done = false; try { done = document.execCommand('copy'); } catch (e) {}
+      done ? ok() : fail();
+    };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t.value).then(ok, fallback);
+    else fallback();
+  });
+  var tabs = document.querySelectorAll('[role="tab"]');
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      tabs.forEach(function (t) { t.setAttribute('aria-selected', 'false'); t.tabIndex = -1; document.getElementById(t.getAttribute('aria-controls')).hidden = true; });
+      tab.setAttribute('aria-selected', 'true'); tab.tabIndex = 0; document.getElementById(tab.getAttribute('aria-controls')).hidden = false;
+    });
+    tab.addEventListener('keydown', function (e) {
+      var i = Array.prototype.indexOf.call(tabs, tab);
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        var n = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length]; n.click(); n.focus(); e.preventDefault();
+      }
+    });
+  });
+  build();
+})();
+</script>
+</body>
+</html>

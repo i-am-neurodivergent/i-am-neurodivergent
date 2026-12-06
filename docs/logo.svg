@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="i am neurodivergent">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e5484d"/>
+      <stop offset=".2" stop-color="#f59e0b"/>
+      <stop offset=".4" stop-color="#eab308"/>
+      <stop offset=".6" stop-color="#22a35a"/>
+      <stop offset=".8" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="56" fill="#161616"/>
+  <path d="M120 120 C 98 88, 52 84, 46 120 C 52 156, 98 152, 120 120 C 142 88, 188 84, 194 120 C 188 156, 142 152, 120 120 Z"
+        fill="none" stroke="url(#g)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="120" y="208" text-anchor="middle" font-family="-apple-system, Segoe UI, Verdana, sans-serif" font-size="24" font-weight="700" fill="#fbfaf7" letter-spacing="1">i am</text>
+</svg>
