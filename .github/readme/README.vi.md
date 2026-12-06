@@ -7,8 +7,8 @@
 <h1 align="center">i am neurodivergent</h1>
 
 <p align="center">
-  <strong>Hãy nói với AI của bạn điều bạn cần. Nó trở nên tốt hơn, chứ không bị thu hẹp lại.</strong><br>
-  Câu trả lời hợp với cách bộ não bạn hoạt động, trong ChatGPT, Claude, Gemini và các công cụ lập trình.<br>
+  <strong>Hãy nói với AI của bạn điều bạn cần. Nó điều chỉnh theo đúng tình trạng của bạn lúc này.</strong><br>
+  Câu trả lời hợp với cách bộ não bạn hoạt động, trong Claude, ChatGPT, Gemini và các công cụ lập trình.<br>
   Dành cho bộ não ADHD, tự kỷ, AuDHD, PDA, khó đọc, khó phối hợp vận động và nhiều kiểu khác nữa. Không cần chẩn đoán. Miễn phí.
 </p>
 
@@ -44,7 +44,7 @@ Vì vậy, phần lớn chúng ta lại làm điều mình vẫn làm ở mọi 
 
 ## Cách dùng
 
-- **Ứng dụng chat (ChatGPT, Claude, Gemini):** [trang chọn](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). Đánh dấu, sao chép, dán một lần. Không có lựa chọn nào của bạn rời khỏi trang đó.
+- **Ứng dụng chat (Claude, ChatGPT, Gemini):** [trang chọn](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). Đánh dấu, sao chép, dán một lần. Không có lựa chọn nào của bạn rời khỏi trang đó.
 - **Công cụ lập trình (Claude Code, Cursor, Copilot, Gemini CLI, Codex):** dán đoạn này vào agent của bạn:
 
   ```text

@@ -7,8 +7,8 @@
 <h1 align="center">i am neurodivergent</h1>
 
 <p align="center">
-  <strong>必要なことをAIに伝えてください。AIは小さくなるのではなく、よりよくなります。</strong><br>
-  ChatGPT、Claude、Gemini、コーディングツールで、あなたの脳の働き方に合った答えが返ってきます。<br>
+  <strong>必要なことをAIに伝えてください。AIが、今のあなたに合わせます。</strong><br>
+  Claude、ChatGPT、Gemini、コーディングツールで、あなたの脳の働き方に合った答えが返ってきます。<br>
   ADHD、自閉スペクトラム、AuDHD、PDA、ディスレクシア、ディスプラクシアなど、さまざまな脳のためのものです。診断は要りません。無料です。
 </p>
 
@@ -44,7 +44,7 @@ AIに「ニューロダイバージェントです」と伝えると、かえっ
 
 ## 入手方法
 
-- **チャットアプリ（ChatGPT、Claude、Gemini）：** [選択ページ](https://i-am-neurodivergent.github.io/i-am-neurodivergent/)。チェックして、コピーして、一度貼り付けるだけです。チェックした内容がページの外に出ることはありません。
+- **チャットアプリ（Claude、ChatGPT、Gemini）：** [選択ページ](https://i-am-neurodivergent.github.io/i-am-neurodivergent/)。チェックして、コピーして、一度貼り付けるだけです。チェックした内容がページの外に出ることはありません。
 - **コーディングツール（Claude Code、Cursor、Copilot、Gemini CLI、Codex）：** 次の文をエージェントに貼り付けてください。
 
   ```text

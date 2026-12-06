@@ -7,8 +7,8 @@
 <h1 align="center">i am neurodivergent</h1>
 
 <p align="center">
-  <strong>Beri tahu AI-mu apa yang kamu butuhkan. AI-mu jadi lebih baik, bukan berkurang.</strong><br>
-  Jawaban yang cocok dengan cara kerja otakmu, di ChatGPT, Claude, Gemini, dan alat coding.<br>
+  <strong>Beri tahu AI-mu apa yang kamu butuhkan. AI-mu menyesuaikan diri dengan kondisimu saat ini.</strong><br>
+  Jawaban yang cocok dengan cara kerja otakmu, di Claude, ChatGPT, Gemini, dan alat coding.<br>
   Untuk otak ADHD, autis, AuDHD, PDA, disleksia, dispraksia, dan banyak lagi. Tidak perlu diagnosis. Gratis.
 </p>
 
@@ -44,7 +44,7 @@ Jadi kebanyakan dari kita akhirnya melakukan hal yang sama seperti di tempat lai
 
 ## Cara mendapatkannya
 
-- **Aplikasi chat (ChatGPT, Claude, Gemini):** [halaman pemilih](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). Centang, salin, tempel sekali. Apa pun yang kamu centang tidak keluar dari halaman itu.
+- **Aplikasi chat (Claude, ChatGPT, Gemini):** [halaman pemilih](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). Centang, salin, tempel sekali. Apa pun yang kamu centang tidak keluar dari halaman itu.
 - **Alat coding (Claude Code, Cursor, Copilot, Gemini CLI, Codex):** tempel ini ke agent-mu:
 
   ```text

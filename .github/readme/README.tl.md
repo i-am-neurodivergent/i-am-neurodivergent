@@ -7,8 +7,8 @@
 <h1 align="center">i am neurodivergent</h1>
 
 <p align="center">
-  <strong>Sabihin sa AI mo kung ano ang kailangan mo. Mas gumaganda ito, hindi nababawasan.</strong><br>
-  Mga sagot na tugma sa paraan ng pagtakbo ng utak mo, sa ChatGPT, Claude, Gemini at mga coding tool.<br>
+  <strong>Sabihin sa AI mo kung ano ang kailangan mo. Sasabayan ka nito kung nasaan ka man.</strong><br>
+  Mga sagot na tugma sa paraan ng pagtakbo ng utak mo, sa Claude, ChatGPT, Gemini at mga coding tool.<br>
   Para sa mga utak na ADHD, autistic, AuDHD, PDA, dyslexic, dyspraxic at marami pang iba. Hindi kailangan ng diagnosis. Libre.
 </p>
 
@@ -44,7 +44,7 @@ Kaya karamihan sa atin ay nauuwi sa ginagawa natin kahit saan. Nagma-mask tayo. 
 
 ## Paano makuha
 
-- **Mga chat app (ChatGPT, Claude, Gemini):** [ang picker](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). Mag-tsek, kopyahin, i-paste nang isang beses. Hindi lumalabas sa page ang kahit anong tsinek mo.
+- **Mga chat app (Claude, ChatGPT, Gemini):** [ang picker](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). Mag-tsek, kopyahin, i-paste nang isang beses. Hindi lumalabas sa page ang kahit anong tsinek mo.
 - **Mga coding tool (Claude Code, Cursor, Copilot, Gemini CLI, Codex):** i-paste ito sa agent mo:
 
   ```text

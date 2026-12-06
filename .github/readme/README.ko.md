@@ -7,8 +7,8 @@
 <h1 align="center">i am neurodivergent</h1>
 
 <p align="center">
-  <strong>AI에게 필요한 걸 말해 주세요. AI는 작아지는 게 아니라 더 좋아져요.</strong><br>
-  ChatGPT, Claude, Gemini, 코딩 도구에서 내 뇌가 작동하는 방식에 맞는 답을 받을 수 있어요.<br>
+  <strong>AI에게 필요한 걸 말해 주세요. AI가 지금의 나에게 맞춰 줘요.</strong><br>
+  Claude, ChatGPT, Gemini, 코딩 도구에서 내 뇌가 작동하는 방식에 맞는 답을 받을 수 있어요.<br>
   ADHD, 자폐, AuDHD, PDA, 난독, 발달성 협응장애 등 다양한 뇌를 위해 만들었어요. 진단은 필요 없어요. 무료예요.
 </p>
 
@@ -44,7 +44,7 @@ AI에게 신경다양인이라고 말하면, 오히려 나에게 더 안 좋아�
 
 ## 시작하기
 
-- **채팅 앱(ChatGPT, Claude, Gemini):** [선택 페이지](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). 체크하고, 복사하고, 한 번 붙여 넣으면 돼요. 체크한 내용은 이 페이지 밖으로 나가지 않아요.
+- **채팅 앱(Claude, ChatGPT, Gemini):** [선택 페이지](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). 체크하고, 복사하고, 한 번 붙여 넣으면 돼요. 체크한 내용은 이 페이지 밖으로 나가지 않아요.
 - **코딩 도구(Claude Code, Cursor, Copilot, Gemini CLI, Codex):** 에이전트에 아래 내용을 붙여 넣어 주세요.
 
   ```text
