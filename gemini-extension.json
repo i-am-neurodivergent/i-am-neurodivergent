@@ -1,0 +1,6 @@
+{
+  "name": "i-am-neurodivergent",
+  "version": "0.1.0",
+  "description": "Neurodivergent-friendly answers for Gemini CLI: answer first, plain words, honest not agreeable, your words kept.",
+  "contextFileName": "GEMINI.md"
+}
