@@ -9,8 +9,8 @@
 <h1 align="center">i am neurodivergent</h1>
 
 <p align="center">
-  <strong>أخبر الذكاء الاصطناعي بما تحتاجه. يصبح أفضل، لا أضعف.</strong><br>
-  إجابات تعمل بالطريقة التي يعمل بها دماغك، في ChatGPT وClaude وGemini وأدوات البرمجة.<br>
+  <strong>أخبر الذكاء الاصطناعي بما تحتاجه. يتعامل معك كما أنت.</strong><br>
+  إجابات تعمل بالطريقة التي يعمل بها دماغك، في Claude وChatGPT وGemini وأدوات البرمجة.<br>
   لمن لديهم ADHD أو توحّد أو AuDHD أو PDA أو عُسر قراءة أو عُسر تناسق حركي، ولأدمغة أخرى كثيرة. لا تحتاج إلى تشخيص. مجاني.
 </p>
 
@@ -46,7 +46,7 @@
 
 ## احصل عليه
 
-- **تطبيقات المحادثة (ChatGPT وClaude وGemini):** [صفحة الاختيار](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). ضع العلامات، ثم انسخ، ثم الصق مرة واحدة. لا شيء مما تختاره يخرج من الصفحة.
+- **تطبيقات المحادثة (Claude وChatGPT وGemini):** [صفحة الاختيار](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). ضع العلامات، ثم انسخ، ثم الصق مرة واحدة. لا شيء مما تختاره يخرج من الصفحة.
 - **أدوات البرمجة (Claude Code وCursor وCopilot وGemini CLI وCodex):** الصق هذا في الوكيل الذي تستخدمه:
 
   <div dir="ltr">

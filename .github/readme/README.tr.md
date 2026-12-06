@@ -7,8 +7,8 @@
 <h1 align="center">i am neurodivergent</h1>
 
 <p align="center">
-  <strong>Yapay zekâna neye ihtiyacın olduğunu söyle. Daha iyi olur, daha zayıf olmaz.</strong><br>
-  Beyninin çalıştığı şekilde işleyen yanıtlar: ChatGPT, Claude, Gemini ve kodlama araçlarında.<br>
+  <strong>Yapay zekâna neye ihtiyacın olduğunu söyle. Seni olduğun gibi karşılar.</strong><br>
+  Beyninin çalıştığı şekilde işleyen yanıtlar: Claude, ChatGPT, Gemini ve kodlama araçlarında.<br>
   DEHB'li (ADHD), otistik, AuDHD'li, PDA'lı, disleksik, dispraksik ve daha pek çok beyin için. Tanı gerekmez. Ücretsiz.
 </p>
 
@@ -28,7 +28,7 @@
 
 Yapay zekâna nöroaykırı olduğunu söylemek, durumu senin için daha kötü hâle getirebilir.
 
-2026'da yapılan ve altı yapay zekâ modelinden 345.000 yanıtı inceleyen bir çalışmada, "otistiğim" demek daha temkinli ve daha çok kalıp yargıya dayanan tavsiyeler getirdi. Modellerden birinin, insanlara bir sosyal daveti reddetmelerini söyleme oranı 74% oldu. Bunu söylemeyen insanlarda bu oran 16% idi ([Wohn et al., CHI 2026](https://arxiv.org/html/2601.12690)).
+2026'da yapılan ve altı yapay zekâ modelinden 345.000 yanıtı inceleyen bir çalışmada, "otistiğim" demek daha temkinli ve daha çok kalıp yargıya dayanan tavsiyeler getirdi. Modellerden birinin, insanlara bir sosyal daveti reddetmelerini söyleme oranı %74 oldu. Bunu söylemeyen insanlarda bu oran %16 idi ([Wohn et al., CHI 2026](https://arxiv.org/html/2601.12690)).
 
 2026'daki ikinci bir çalışma, etiketi tek başına söylemenin yapay zekânın insanları maskelemeye itmesini durdurmadığını buldu. Gerçekte neye ihtiyacın olduğunu açıkça yazmak ise bunu durdurdu ([Gupta & Buryi, 2026](https://arxiv.org/abs/2605.00113)).
 
@@ -44,7 +44,7 @@ Bu yüzden çoğumuz sonunda her yerde yaptığımız şeyi yapıyoruz. Maskelem
 
 ## Edin
 
-- **Sohbet uygulamaları (ChatGPT, Claude, Gemini):** [seçim sayfası](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). İşaretle, kopyala, bir kez yapıştır. İşaretlediğin hiçbir şey sayfadan dışarı çıkmaz.
+- **Sohbet uygulamaları (Claude, ChatGPT, Gemini):** [seçim sayfası](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). İşaretle, kopyala, bir kez yapıştır. İşaretlediğin hiçbir şey sayfadan dışarı çıkmaz.
 - **Kodlama araçları (Claude Code, Cursor, Copilot, Gemini CLI, Codex):** bunu ajanına yapıştır:
 
   ```text
@@ -139,7 +139,7 @@ Sana uyanların hepsini seç. Birçok insanda birden fazlası vardır. İki ihti
 ## Neden güvenebilirsin
 
 - **Her kuralın bir kaynağı var.** Araştırma makaleleri ve her topluluğun kendi kuruluşlarının yönergeleri: [evidence/](../../evidence/README.md).
-- **Test edildi ve her yanıt yayımlandı,** yetersiz kaldığı yerler de dahil: [evals/RESULTS.md](../../evals/RESULTS.md). Şimdiye kadarki testlerde değerlendirici olarak bir yapay zekâ kullanıldı. Sırada nöroaykırı insanlarla test var.
+- **Test edildi ve her yanıt yayımlandı,** yetersiz kaldığı yerler de dâhil: [evals/RESULTS.md](../../evals/RESULTS.md). Şimdiye kadarki testlerde değerlendirici olarak bir yapay zekâ kullanıldı. Sırada nöroaykırı insanlarla test var.
 - **Güvenlik, üsluptan önce gelir.** Asla tanı koymaz, asla terapist rolüne girmez, asla bir güvence döngüsünü beslemez ve bir kriz anında her şeyi bırakır: [SAFETY.md](../../SAFETY.md).
 - **Gizliliğin.** Hesap yok, çerez yok, analiz aracı yok. Yapay zekâ uygulamanın sohbetlerinle eğitilmesini durdurmak için de açık adımlar var: [PRIVACY.md](../../PRIVACY.md).
 

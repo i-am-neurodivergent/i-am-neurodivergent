@@ -7,8 +7,8 @@
 <h1 align="center">i am neurodivergent</h1>
 
 <p align="center">
-  <strong>告诉你的 AI 你需要什么。它会变得更好，而不是变小。</strong><br>
-  在 ChatGPT、Claude、Gemini 和编程工具里，得到符合你大脑运作方式的回答。<br>
+  <strong>告诉你的 AI 你需要什么。它会配合现在的你。</strong><br>
+  在 Claude、ChatGPT、Gemini 和编程工具里，得到符合你大脑运作方式的回答。<br>
   适用于 ADHD、自闭、AuDHD、PDA、阅读障碍、运动协调障碍等许多种大脑。不需要诊断。免费。
 </p>
 
@@ -44,7 +44,7 @@
 
 ## 获取
 
-- **聊天应用（ChatGPT、Claude、Gemini）：** [选择页面](https://i-am-neurodivergent.github.io/i-am-neurodivergent/)。勾选，复制，粘贴一次就好。你勾选的内容不会离开这个页面。
+- **聊天应用（Claude、ChatGPT、Gemini）：** [选择页面](https://i-am-neurodivergent.github.io/i-am-neurodivergent/)。勾选，复制，粘贴一次就好。你勾选的内容不会离开这个页面。
 - **编程工具（Claude Code、Cursor、Copilot、Gemini CLI、Codex）：** 把下面这段话粘贴给你的智能体（agent）：
 
   ```text
