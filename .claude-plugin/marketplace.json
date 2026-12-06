@@ -1,0 +1,16 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "i-am-neurodivergent",
+  "description": "Answers that work the way your brain does. Never guesses from a label.",
+  "owner": {
+    "name": "Khadaura Roshan"
+  },
+  "plugins": [
+    {
+      "name": "i-am-neurodivergent",
+      "description": "Neurodivergent-friendly answers for Claude Code: answer first, plain words, honest not agreeable, your words kept.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
