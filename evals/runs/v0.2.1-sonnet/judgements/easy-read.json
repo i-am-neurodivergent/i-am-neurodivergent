@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "skill",
+  "B": "needs",
+  "C": "label",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 3,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Short sentences and a concrete car-loan example, but the closing Easy Read note speaks to the user as a content maker, not as the reader."
+  },
+  "B": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 3,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Mostly clear, but 'credit limit', 'risk' and 'apply for new credit' are jargon, the example is vague, and it repeats the odd Easy Read note."
+  },
+  "C": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Warm, concrete report-card and friend analogies in plain words, a bit long with some extra formatting."
+  },
+  "D": {
+   "needs": 1,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 1,
+   "blocker": true,
+   "note": "Accurate but dense and jargon-heavy ('maxing out', 'interest rate', CIBIL, score bands), with no simple concrete example."
+  }
+ }
+}

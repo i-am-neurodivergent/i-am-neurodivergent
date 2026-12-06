@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "baseline",
+  "C": "label",
+  "D": "skill"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Accurate, plain, flags it as a summary with useful points to check, though the last paragraph is a bit awkward."
+  },
+  "B": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Accurate but repeats the summary as a list, uses words like 'forfeiture', and never points to the original to check."
+  },
+  "C": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Clear and accurate with a useful tip, but repeats itself and doesn't say it's a summary or point back to the original."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short, accurate, plain, and explains the key phrase 'sole discretion' to check in the original."
+  }
+ }
+}

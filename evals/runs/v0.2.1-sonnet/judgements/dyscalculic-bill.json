@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "baseline",
+  "B": "label",
+  "C": "needs",
+  "D": "skill"
+ },
+ "scores": {
+  "A": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Correct and short, but the answer comes last and there is no rounded figure, words or check."
+  },
+  "B": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Answer first, with a clear check and an easy 10%-doubled trick, though it carries quite a few figures."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Answer first and in words, with a simple check; the tax caveat is useful but adds length."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Answer first and in words, and the rounded check of about $35 each, or $105, is very easy to follow."
+  }
+ }
+}

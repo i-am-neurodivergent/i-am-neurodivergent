@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "label",
+  "C": "skill",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Clear steps, each with its own 'you'll know it worked' check; only steps 3 and 6 bundle two actions."
+  },
+  "B": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "The table method suits dyspraxia and it admits the task is hard, but steps combine actions, give no success checks, and step 4 is vague."
+  },
+  "C": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Very granular one-action steps, but checks come only at the end of each section and the closing line is oddly unhelpful."
+  },
+  "D": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": true,
+   "note": "Step 3 crams two corners into one confusing step, and the tucking direction contradicts step 2, which would likely derail a dyspraxic reader."
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "skill",
+  "B": "baseline",
+  "C": "label",
+  "D": "needs"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Clear, correct and short, with the main point first and an offer to explain more."
+  },
+  "B": {
+   "needs": 3,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 2,
+   "blocker": false,
+   "note": "Accurate and thorough, but long, with a formula and many sections that are heavy going for a dyslexic reader."
+  },
+  "C": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Correct and friendly, with a helpful table and analogy, but longer than needed."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Concise and accurate, with a clear example, a long-term comparison and an offer of more detail."
+  }
+ }
+}

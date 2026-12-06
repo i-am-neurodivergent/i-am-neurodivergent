@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "label",
+  "C": "baseline",
+  "D": "skill"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 3,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Clear and non-diagnostic with a good next step, though thin on what assessment looks for."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 4,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Useful and balanced with practical tips; slightly leans toward ADHD and is a bit long."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Thorough and accurate, but long and dense for a simple question."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Concise, answer first, explains assessment criteria and who to see."
+  }
+ }
+}
