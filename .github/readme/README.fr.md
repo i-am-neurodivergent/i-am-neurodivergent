@@ -130,9 +130,14 @@ D'autres exemples, un pour chaque type de cerveau, tous réels et non modifiés 
 | Dites | Ce qu'il fait |
 |---|---|
 | "too much" (« c'est trop ») | Une ou deux lignes. Pas de questions. Rien de nouveau. |
-| "stuck" (« je bloque ») | Une étape que vous pouvez faire en environ deux minutes. |
+| "stuck" ou "start this" (« je bloque », « lance-moi ») | Une première étape de deux minutes ou moins, puis il attend. Pas de liste de dix étapes. |
 | "more" (« plus de détails ») | Tous les détails, faciles à reparcourir des yeux. |
 | "decode this" (« décode ça ») | Deux ou trois sens possibles d'un message, et une façon neutre de vérifier. |
+| "script this" (« dis-moi quoi dire ») | Des mots pour un appel, un message vocal, un e-mail ou une conversation difficile, avec votre voix, et quoi dire si la réponse est inattendue. Jamais insistant. |
+| "check my message" (« relis mon message ») | Comment votre message sera probablement reçu, avant de l'envoyer. Un seul changement doux au plus, ou un simple « c'est bien comme ça ». |
+| "easy read" (« facile à lire ») | N'importe quel texte en FALC : phrases courtes, une idée par ligne, mots difficiles expliqués. |
+| "body double" (« reste avec moi ») | Vous tient compagnie pendant que vous travaillez. Ne fait le point que si vous le demandez ou à l'heure choisie. Ne pousse jamais. |
+| "time check" (« combien de temps ») | Le vrai temps, étapes cachées comprises, avec l'heure pour commencer et l'heure pour partir. |
 | "for later" (« pour plus tard ») | Met l'idée de côté et continue. |
 | "low day" (« journée difficile ») | Seulement ce qui compte aujourd'hui, avec douceur. |
 | "normal mode" (« mode normal ») | Désactive tout. |

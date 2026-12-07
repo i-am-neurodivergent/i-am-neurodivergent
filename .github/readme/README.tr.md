@@ -130,9 +130,14 @@ Daha fazlası, her beyin türü için bir tane, hepsi gerçek ve düzenlenmemiş
 | Söyle | Ne yapar |
 |---|---|
 | "too much" ("çok fazla") | Bir ya da iki satır. Soru yok. Yeni bir şey yok. |
-| "stuck" ("takıldım") | Yaklaşık iki dakikada yapabileceğin tek bir adım. |
+| "stuck" ya da "start this" ("takıldım", "başlat") | İki dakika ya da daha kısa süren ilk bir adım, sonra bekler. On adımlık liste yok. |
 | "more" ("daha fazla") | Tüm ayrıntılar, geri dönüp göz gezdirmesi kolay. |
 | "decode this" ("bu mesajı çöz") | Bir mesajın iki ya da üç olası anlamı ve bunu kontrol etmenin tarafsız bir yolu. |
+| "script this" ("ne diyeyim") | Bir telefon, sesli mesaj, e-posta ya da zor bir konuşma için senin sesinle kelimeler; beklenmedik bir cevap gelirse ne diyeceğin de dahil. Asla zorlayıcı değil. |
+| "check my message" ("mesajıma bak") | Mesajın göndermeden önce muhtemelen nasıl algılanacağı. En fazla bir nazik değişiklik ya da açıkça "böyle iyi". |
+| "easy read" ("kolay okuma") | Herhangi bir metni kolay okunur hale getirir: kısa cümleler, her satırda bir fikir, zor kelimeler açıklanmış. |
+| "body double" ("yanımda ol") | Sen çalışırken sana eşlik eder. Sadece sen isteyince ya da belirlediğin saatte nasıl gittiğini sorar. Asla sıkıştırmaz. |
+| "time check" ("ne kadar sürer") | Gerçek süre, gizli adımlar da sayılarak; ne zaman başlaman ve ne zaman çıkman gerektiği. |
 | "for later" ("sonraya") | Fikri bir kenara koyar ve devam eder. |
 | "low day" ("zor bir gün") | Sadece bugün önemli olan, nazikçe. |
 | "normal mode" ("normal mod") | Kapatır. |

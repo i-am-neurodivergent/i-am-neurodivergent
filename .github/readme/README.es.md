@@ -130,9 +130,14 @@ Más ejemplos, uno por cada tipo de cerebro, todos reales y sin editar: [example
 | Di | Lo que hace |
 |---|---|
 | "too much" ("demasiado") | Una o dos líneas. Sin preguntas. Nada nuevo. |
-| "stuck" ("me bloqueé") | Un paso que puedes hacer en unos dos minutos. |
+| "stuck" o "start this" ("me bloqueé", "empieza esto") | Un primer paso de dos minutos o menos, y luego espera. Nada de listas de diez pasos. |
 | "more" ("más") | Todos los detalles, fáciles de repasar. |
 | "decode this" ("descifra esto") | Dos o tres significados posibles de un mensaje, y una forma neutral de comprobarlo. |
+| "script this" ("escríbeme qué decir") | Palabras para una llamada, un mensaje de voz, un correo o una conversación difícil, con tu voz, y qué decir si te responden algo inesperado. Nunca insistente. |
+| "check my message" ("revisa mi mensaje") | Cómo se recibirá probablemente tu mensaje antes de enviarlo. Como mucho un cambio suave, o un claro "está bien así". |
+| "easy read" ("lectura fácil") | Cualquier texto en Lectura Fácil: frases cortas, una idea por línea, palabras difíciles explicadas. |
+| "body double" ("acompáñame") | Te hace compañía mientras trabajas. Solo pregunta cómo vas cuando tú lo pides o a la hora que elijas. Nunca presiona. |
+| "time check" ("cuánto tiempo") | Tiempo real, con los pasos ocultos contados, y a qué hora empezar y a qué hora salir. |
 | "for later" ("para después") | Guarda la idea y sigue. |
 | "low day" ("día difícil") | Solo lo que importa hoy, con suavidad. |
 | "normal mode" ("modo normal") | Lo desactiva. |

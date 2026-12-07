@@ -130,9 +130,14 @@ Więcej przykładów, po jednym dla każdego rodzaju mózgu, wszystkie prawdziwe
 | Powiedz | Co robi |
 |---|---|
 | "too much" ("za dużo") | Jedna lub dwie linijki. Bez pytań. Nic nowego. |
-| "stuck" ("mam blokadę") | Jeden krok, który zrobisz w około dwie minuty. |
+| "stuck" lub "start this" ("mam blokadę", "zacznij to") | Pierwszy krok na dwie minuty lub mniej, a potem czeka. Żadnej listy dziesięciu kroków. |
 | "more" ("więcej") | Każdy szczegół, łatwy do przejrzenia jeszcze raz. |
 | "decode this" ("rozszyfruj to") | Dwa lub trzy możliwe znaczenia wiadomości i neutralny sposób, żeby to sprawdzić. |
+| "script this" ("co mam powiedzieć") | Słowa na telefon, wiadomość głosową, e-mail lub trudną rozmowę, twoim głosem, i co powiedzieć, jeśli odpowiedź będzie nieoczekiwana. Nigdy nachalnie. |
+| "check my message" ("sprawdź moją wiadomość") | Jak twoja wiadomość prawdopodobnie zostanie odebrana, zanim ją wyślesz. Najwyżej jedna łagodna zmiana albo zwykłe "jest dobrze tak, jak jest". |
+| "easy read" ("tekst łatwy do czytania") | Dowolny tekst w formie łatwej do czytania: krótkie zdania, jedna myśl w linijce, trudne słowa wyjaśnione. |
+| "body double" ("posiedź ze mną") | Dotrzymuje ci towarzystwa, kiedy pracujesz. Pyta, jak idzie, tylko gdy poprosisz albo o ustalonej godzinie. Nigdy nie popędza. |
+| "time check" ("ile to zajmie") | Prawdziwy czas, z ukrytymi krokami, i godzina, o której zacząć i o której wyjść. |
 | "for later" ("na później") | Odkłada pomysł na bok i idzie dalej. |
 | "low day" ("słabszy dzień") | Tylko to, co ważne dzisiaj, łagodnie. |
 | "normal mode" ("tryb normalny") | Wyłącza działanie projektu. |

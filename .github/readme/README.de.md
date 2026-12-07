@@ -130,9 +130,14 @@ Mehr Beispiele, eins für jede Art von Gehirn, alle echt und unbearbeitet: [exam
 | Sag | Was passiert |
 |---|---|
 | "too much" ("zu viel") | Ein oder zwei Zeilen. Keine Fragen. Nichts Neues. |
-| "stuck" ("ich stecke fest") | Ein Schritt, den du in etwa zwei Minuten schaffst. |
+| "stuck" oder "start this" ("ich stecke fest", "fang das an") | Ein erster Schritt von höchstens zwei Minuten, dann wartet es. Keine Liste mit zehn Schritten. |
 | "more" ("mehr") | Jedes Detail. Leicht noch einmal zu überfliegen. |
 | "decode this" ("entschlüssle das") | Zwei oder drei mögliche Bedeutungen einer Nachricht und eine neutrale Art, das zu prüfen. |
+| "script this" ("was sage ich") | Worte für einen Anruf, eine Sprachnachricht, eine E-Mail oder ein schwieriges Gespräch, in deiner Stimme, und was du sagen kannst, wenn die Antwort unerwartet ist. Nie drängend. |
+| "check my message" ("prüf meine Nachricht") | Wie deine Nachricht wahrscheinlich ankommt, bevor du sie schickst. Höchstens eine sanfte Änderung, oder ein klares "So passt es". |
+| "easy read" ("leichte Sprache") | Jeden Text in Leichter Sprache: kurze Sätze, eine Idee pro Zeile, schwere Wörter erklärt. |
+| "body double" ("bleib bei mir") | Leistet dir Gesellschaft, während du arbeitest. Fragt nur nach, wenn du es willst oder zur Zeit, die du festlegst. Drängt nie. |
+| "time check" ("wie lange dauert das") | Echte Zeit, versteckte Schritte mitgezählt, mit "anfangen um" und "losgehen um". |
 | "for later" ("für später") | Parkt die Idee und macht weiter. |
 | "low day" ("schwacher Tag") | Nur das, was heute zählt, und das sanft. |
 | "normal mode" ("normaler Modus") | Schaltet es aus. |

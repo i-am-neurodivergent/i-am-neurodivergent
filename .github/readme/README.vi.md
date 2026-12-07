@@ -130,9 +130,14 @@ Thêm ví dụ, mỗi kiểu bộ não một ví dụ, tất cả đều là th�
 | Bạn nói | Nó sẽ |
 |---|---|
 | "too much" ("nhiều quá") | Một hoặc hai dòng. Không câu hỏi. Không thêm gì mới. |
-| "stuck" ("bí quá") | Một bước bạn có thể làm trong khoảng hai phút. |
+| "stuck" hoặc "start this" ("bí quá", "bắt đầu giúp") | Một bước đầu tiên mất hai phút hoặc ít hơn, rồi chờ. Không có danh sách mười bước. |
 | "more" ("thêm nữa") | Mọi chi tiết, dễ đọc lướt lại. |
 | "decode this" ("giải mã giúp") | Hai hoặc ba cách hiểu có thể có của một tin nhắn, và một cách trung lập để kiểm tra lại. |
+| "script this" ("nói gì đây") | Lời nói cho một cuộc gọi, tin nhắn thoại, email hay một cuộc nói chuyện khó, bằng giọng của bạn, kèm cách đáp nếu họ trả lời bất ngờ. Không bao giờ ép buộc. |
+| "check my message" ("xem giúp tin nhắn") | Tin nhắn của bạn có thể sẽ được hiểu thế nào, trước khi bạn gửi. Nhiều nhất một thay đổi nhẹ nhàng, hoặc một câu rõ ràng "như vậy là ổn". |
+| "easy read" ("dễ đọc") | Bất kỳ văn bản nào ở dạng dễ đọc: câu ngắn, mỗi dòng một ý, từ khó được giải thích. |
+| "body double" ("ngồi cùng mình") | Ở bên bạn khi bạn làm việc. Chỉ hỏi thăm khi bạn muốn hoặc vào giờ bạn đặt. Không bao giờ thúc ép. |
+| "time check" ("mất bao lâu") | Thời gian thật, tính cả những bước ẩn, với giờ cần bắt đầu và giờ cần rời đi. |
 | "for later" ("để sau") | Cất ý tưởng lại và tiếp tục. |
 | "low day" ("hôm nay mệt") | Chỉ những gì quan trọng hôm nay, một cách nhẹ nhàng. |
 | "normal mode" ("chế độ bình thường") | Tắt nó đi. |

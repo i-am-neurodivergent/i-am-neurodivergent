@@ -130,9 +130,14 @@ Marami pa, isa para sa bawat uri ng utak, lahat totoo at hindi in-edit: [example
 | Sabihin | Ang ginagawa nito |
 |---|---|
 | "too much" ("sobra na") | Isa o dalawang linya. Walang tanong. Walang bago. |
-| "stuck" ("hindi ako makausad") | Isang hakbang na kaya mong gawin sa mga dalawang minuto. |
+| "stuck" o "start this" ("hindi ako makausad", "simulan natin") | Isang unang hakbang na dalawang minuto o mas maikli, saka maghihintay. Walang listahan ng sampung hakbang. |
 | "more" ("dagdagan mo") | Lahat ng detalye, madaling balikan nang mabilisan. |
 | "decode this" ("ano ang ibig sabihin nito") | Dalawa o tatlong posibleng kahulugan ng isang mensahe, at isang neutral na paraan para kumpirmahin. |
+| "script this" ("ano ang sasabihin ko") | Mga salita para sa tawag, voicemail, email o mahirap na usapan, sa sarili mong boses, at kung ano ang sasabihin kung hindi inaasahan ang sagot. Hindi kailanman mapilit. |
+| "check my message" ("tingnan ang mensahe ko") | Kung paano malamang tatanggapin ang mensahe mo bago mo ipadala. Isang banayad na pagbabago lang, o malinaw na "ayos na ito". |
+| "easy read" ("madaling basahin") | Kahit anong teksto sa madaling basahin na anyo: maiikling pangungusap, isang ideya bawat linya, ipinaliliwanag ang mahihirap na salita. |
+| "body double" ("samahan mo ako") | Sinasamahan ka habang nagtatrabaho ka. Kumukumusta lang kapag hiniling mo o sa oras na itinakda mo. Hindi kailanman nagmamadali sa iyo. |
+| "time check" ("gaano katagal") | Totoong oras, kasama ang mga nakatagong hakbang, at kung anong oras magsisimula at aalis. |
 | "for later" ("para mamaya") | Itinatabi ang idea at nagpapatuloy. |
 | "low day" ("mahirap ang araw ko") | Ang mahalaga lang ngayong araw, nang malumanay. |
 | "normal mode" ("balik sa normal") | Pinapatay ito. |

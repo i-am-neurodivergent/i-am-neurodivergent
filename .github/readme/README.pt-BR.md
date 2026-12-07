@@ -130,9 +130,14 @@ Mais exemplos, um para cada tipo de cérebro, todos reais e sem edição: [examp
 | Diga | O que ele faz |
 |---|---|
 | "too much" ("demais") | Uma ou duas linhas. Sem perguntas. Nada novo. |
-| "stuck" ("travei") | Um passo que você consegue fazer em uns dois minutos. |
+| "stuck" ou "start this" ("travei", "começa isso") | Um primeiro passo de dois minutos ou menos, e depois espera. Nada de listas de dez passos. |
 | "more" ("mais") | Todos os detalhes, fáceis de rever. |
 | "decode this" ("decodifica isso") | Dois ou três significados possíveis de uma mensagem, e um jeito neutro de confirmar. |
+| "script this" ("me diz o que falar") | Palavras para uma ligação, mensagem de voz, e-mail ou conversa difícil, com a sua voz, e o que dizer se responderem algo inesperado. Nunca insistente. |
+| "check my message" ("confere minha mensagem") | Como sua mensagem provavelmente vai ser recebida antes de você enviar. No máximo uma mudança gentil, ou um simples "está bom assim". |
+| "easy read" ("leitura fácil") | Qualquer texto em Leitura Fácil: frases curtas, uma ideia por linha, palavras difíceis explicadas. |
+| "body double" ("fica comigo") | Faz companhia enquanto você trabalha. Só pergunta como está indo quando você pede ou no horário que você escolher. Nunca pressiona. |
+| "time check" ("quanto tempo") | Tempo real, com os passos escondidos contados, e o horário para começar e para sair. |
 | "for later" ("para depois") | Guarda a ideia e segue em frente. |
 | "low day" ("dia difícil") | Só o que importa hoje, com cuidado. |
 | "normal mode" ("modo normal") | Desliga tudo isso. |

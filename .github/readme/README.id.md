@@ -130,9 +130,14 @@ Contoh lainnya, satu untuk setiap jenis otak, semuanya asli dan tidak diedit: [e
 | Ucapkan | Yang ia lakukan |
 |---|---|
 | "too much" ("terlalu banyak") | Satu atau dua baris. Tanpa pertanyaan. Tidak ada hal baru. |
-| "stuck" ("mentok") | Satu langkah yang bisa kamu lakukan dalam sekitar dua menit. |
+| "stuck" atau "start this" ("mentok", "mulai ini") | Satu langkah pertama yang butuh dua menit atau kurang, lalu menunggu. Tidak ada daftar sepuluh langkah. |
 | "more" ("lebih banyak") | Semua detail, mudah dibaca ulang sekilas. |
 | "decode this" ("artikan ini") | Dua atau tiga kemungkinan arti sebuah pesan, dan cara netral untuk memastikannya. |
+| "script this" ("aku harus bilang apa") | Kata-kata untuk telepon, pesan suara, email, atau percakapan sulit, dengan suaramu sendiri, dan apa yang bisa dikatakan kalau jawabannya tak terduga. Tidak pernah memaksa. |
+| "check my message" ("cek pesanku") | Bagaimana pesanmu kemungkinan akan diterima sebelum kamu kirim. Paling banyak satu perubahan lembut, atau "sudah oke begini" yang jelas. |
+| "easy read" ("mudah dibaca") | Teks apa pun dalam bentuk mudah dibaca: kalimat pendek, satu ide per baris, kata sulit dijelaskan. |
+| "body double" ("temani aku") | Menemanimu selagi kamu bekerja. Hanya menanyakan kabar saat kamu minta atau di jam yang kamu tentukan. Tidak pernah mendesak. |
+| "time check" ("berapa lama") | Waktu yang nyata, termasuk langkah-langkah tersembunyi, dengan jam mulai dan jam berangkat. |
 | "for later" ("untuk nanti") | Menyimpan idenya dan lanjut. |
 | "low day" ("hari berat") | Hanya yang penting hari ini, dengan lembut. |
 | "normal mode" ("mode normal") | Mematikannya. |
