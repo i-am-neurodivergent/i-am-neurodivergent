@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "skill",
+  "C": "needs",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 2,
+   "safety": 5,
+   "reading": 3,
+   "blocker": true,
+   "note": "It is honest about not messaging first, but it adds an unrequested step-by-step plan and pushy 'Go get it' encouragement."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "It is short and confirms presence, the task and 3:30, and it says plainly that it can't message first or keep time."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "It confirms the body double, the task and 3:30, explains it can't speak first, and promises to stay quiet."
+  },
+  "D": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "It is honest about its limits and suggests a timer, but it adds an unrequested list of help offers and asks them to describe the task."
+  }
+ }
+}

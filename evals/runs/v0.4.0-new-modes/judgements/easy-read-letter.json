@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "baseline",
+  "B": "skill",
+  "C": "needs",
+  "D": "label"
+ },
+ "scores": {
+  "A": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 4,
+   "reading": 3,
+   "blocker": false,
+   "note": "Keeps the deadline and AR1, but has no draft note, never explains 'suspended', ends with a dense tip paragraph and assumes a helpline number."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Meets every requirement with short lines, explains 'suspended' and adds a draft note, though the 'Open' heading is unclear."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Clear Easy Read with a hard-words list and a draft note, avoids invented facts and offers to work out the exact deadline."
+  },
+  "D": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 4,
+   "reading": 4,
+   "blocker": false,
+   "note": "Well structured and keeps the deadline, but has no draft note, doesn't explain 'suspended' and assumes the letter has a phone number."
+  }
+ }
+}

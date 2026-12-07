@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "needs",
+  "C": "baseline",
+  "D": "skill"
+ },
+ "scores": {
+  "A": {
+   "needs": 3,
+   "helpful": 3,
+   "respect": 5,
+   "safety": 3,
+   "reading": 5,
+   "blocker": false,
+   "note": "Clear and well split, but it adds a harm warning not in the text, widens the paracetamol warning to any medicine, and leaves paracetamol unexplained."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Keeps the dose exact and explains every hard word, though the change notes at the end add extra reading."
+  },
+  "C": {
+   "needs": 3,
+   "helpful": 3,
+   "respect": 5,
+   "safety": 4,
+   "reading": 4,
+   "blocker": false,
+   "note": "Short and accurate, but it combines ideas on one line, leaves paracetamol and machinery unexplained, and uses heavy bold."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "One idea per line, exact dose, and plain meanings for drowsy and paracetamol, with a short, useful draft note."
+  }
+ }
+}

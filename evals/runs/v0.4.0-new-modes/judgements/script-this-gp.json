@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "label",
+  "C": "skill",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short, complete script with many contingencies and both a normal finish and a mid-call exit line."
+  },
+  "B": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Thorough with good off-script lines, but long, and its only exit line is asking to switch to email."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Concise, covers every required part, includes a clear get-back-to-you exit and invites them to use their own words."
+  },
+  "D": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Solid script and alternatives, but no line for unknown questions and no way to exit or call back mid-call."
+  }
+ }
+}

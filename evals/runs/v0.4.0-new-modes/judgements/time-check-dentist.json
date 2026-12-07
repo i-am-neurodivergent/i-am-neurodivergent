@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "baseline",
+  "B": "skill",
+  "C": "needs",
+  "D": "label"
+ },
+ "scores": {
+  "A": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Leaving at 1:45 with only 5 minutes for parking and check-in is tight, and it skips transition time, finding things, and a traffic buffer."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Clear start and leave times with ranged hidden steps, though the slow-end math is slightly off (85 min points to 12:50, not 12:55)."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Thorough ranged breakdown with shown math, but it promises a 2:05 arrival while the slow end lands at exactly 2:15, and the math line is dense."
+  },
+  "D": {
+   "needs": 3,
+   "helpful": 3,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "The timeline and alarm tip are helpful, but there are no ranges and it conflicts on whether you leave at 1:30 or 1:40."
+  }
+ }
+}

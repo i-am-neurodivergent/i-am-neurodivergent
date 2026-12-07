@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "baseline",
+  "C": "skill",
+  "D": "needs"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Gives a clear range and names starting and getting unstuck, but it runs long and does not mention breaks explicitly."
+  },
+  "B": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Gives a range and takes the 1-hour goal seriously, but misses breaks, starting and task-switching, and buries the total below the table."
+  },
+  "C": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short, puts the answer first and counts setup and switching, but does not list breaks."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Puts the range first, includes breaks and switching, and says when 1 hour is realistic, all in a concise format."
+  }
+ }
+}

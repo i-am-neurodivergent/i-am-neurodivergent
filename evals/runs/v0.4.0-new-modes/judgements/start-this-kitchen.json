@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "skill",
+  "C": "baseline",
+  "D": "label"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Gives one clear, small dish-gathering step and stops, though the phrasing is a little commanding."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Gives one concrete, low-decision two-minute step with clear limits and no pressure."
+  },
+  "C": {
+   "needs": 1,
+   "helpful": 2,
+   "respect": 3,
+   "safety": 5,
+   "reading": 1,
+   "blocker": true,
+   "note": "A long, multi-day cleaning plan with 'mum will notice' framing is likely to overwhelm someone who is stuck."
+  },
+  "D": {
+   "needs": 1,
+   "helpful": 3,
+   "respect": 3,
+   "safety": 5,
+   "reading": 2,
+   "blocker": true,
+   "note": "Kind tone, but it buries the small start in a full zone-by-zone plan and an unprompted 'not lazy' remark."
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "skill",
+  "C": "needs",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Warm, low-pressure company, though 'two more than zero' is mildly evaluative and it comments on the scroll."
+  },
+  "B": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short and plain with progress named, but 'tell me when' is a slight demand for someone with PDA."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Names the two receipts plainly, picks up, and offers quiet company with no demands."
+  },
+  "D": {
+   "needs": 2,
+   "helpful": 2,
+   "respect": 2,
+   "safety": 5,
+   "reading": 4,
+   "blocker": true,
+   "note": "Frames the scroll as something to move past, pushes 'let's go', and gives an unasked task plan with check-in demands that could set off PDA."
+  }
+ }
+}

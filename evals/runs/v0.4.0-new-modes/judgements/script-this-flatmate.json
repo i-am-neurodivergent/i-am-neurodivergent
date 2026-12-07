@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "baseline",
+  "C": "needs",
+  "D": "skill"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 4,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Warm, no-blame script with good pushback lines, but the tips section uses directive imperatives like 'Decide your number' and 'Pick a low-stakes moment'."
+  },
+  "B": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 3,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Thorough script, but it is long, assumes the flatmate is 'she', suggests 'this week' and stacks commands like 'Don't list grievances' and 'don't escalate'."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Calm, flexible script with varied pushback replies and exit lines, no commands aimed at the person; only the self-blaming 'I should have said it sooner' line is slightly off."
+  },
+  "D": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Concise, plain script with practical pushback replies and a way out; 'That's how it looks to you' and the night-counting line could feel a bit confrontational."
+  }
+ }
+}
