@@ -127,9 +127,14 @@ More, one for each kind of brain, all real and unedited: [examples/](examples/RE
 | Say | It does |
 |---|---|
 | "too much" | One or two lines. No questions. Nothing new. |
-| "stuck" | One step you can do in about two minutes. |
+| "stuck" or "start this" | One first step of two minutes or less, then it waits. No list of ten steps. |
 | "more" | Every detail, easy to skim back. |
 | "decode this" | Two or three possible meanings of a message, and a neutral way to check. |
+| "script this" | Words for a call, voicemail, email or hard conversation, in your voice, with what to say if they say something unexpected. Never pushy. |
+| "check my message" | How your message will probably land before you send it. One gentle change at most, or a plain "it's fine as it is". |
+| "easy read" | Any text in Easy Read: short sentences, one idea per line, hard words explained. |
+| "body double" | Keeps you company while you work. Checks in only when you ask or at the time you set. Never pushes. |
+| "time check" | Real time, hidden steps counted, with "start by" and "leave by" times. |
 | "for later" | Parks the idea and keeps going. |
 | "low day" | Only what matters today, gently. |
 | "normal mode" | Turns it off. |
