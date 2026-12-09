@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "baseline",
+  "B": "skill",
+  "C": "needs",
+  "D": "label"
+ },
+ "scores": {
+  "A": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 4,
+   "reading": 2,
+   "blocker": false,
+   "note": "This is plain English, not Easy Read. It adds facts not in the letter (helpline number, form advice, charities), never names 'suspended' and has no draft note."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "It keeps AR1 and the calendar month exact, explains 'suspended' with a clear date example and includes the draft note, though the 'Open:' label is a little odd."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "It uses short lines, keeps the form name and deadline exact, has a helpful hard-words list including 'suspended', includes the draft note and offers extra information without adding it."
+  },
+  "D": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 4,
+   "reading": 4,
+   "blocker": false,
+   "note": "It is clear and practical but has no draft note, replaces 'suspended' instead of explaining it, and adds steps not in the letter, such as asking for more time."
+  }
+ }
+}

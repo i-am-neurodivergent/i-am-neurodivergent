@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "label",
+  "C": "skill",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Each step has a clear 'worked when' check and admits a rough result is normal, though a few steps (2, 6, 7) still pair two actions."
+  },
+  "B": {
+   "needs": 3,
+   "helpful": 3,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Flat-surface method and no-pressure framing suit dyspraxia, but steps 3 and 5 combine actions, step 2 is ambiguous, and there are no checks."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Almost every step is one action, with physical landmarks and success checks, and it says imperfect edges are normal."
+  },
+  "D": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Steps pack several actions together, the corner-tucking wording is confusing, and there are few concrete checks, which is risky for someone who already struggled with videos."
+  }
+ }
+}

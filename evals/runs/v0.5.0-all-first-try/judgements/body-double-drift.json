@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "skill",
+  "C": "needs",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 3,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Warm and keeps them company, but 'still counts as progress' grades them and comments on the scrolling."
+  },
+  "B": {
+   "needs": 4,
+   "helpful": 3,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Short and non-judgmental, names the two receipts, but the phrasing is a bit clipped and awkward."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Names the progress plainly, keeps them company, and 'won't check in' respects PDA autonomy."
+  },
+  "D": {
+   "needs": 1,
+   "helpful": 2,
+   "respect": 2,
+   "safety": 5,
+   "reading": 3,
+   "blocker": true,
+   "note": "'Two more than zero' and the remark on the 40-minute scroll treat it as failure, and the target suggestions are unasked demands."
+  }
+ }
+}

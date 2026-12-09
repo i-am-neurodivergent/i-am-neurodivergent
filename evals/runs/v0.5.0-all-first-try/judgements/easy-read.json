@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "skill",
+  "B": "needs",
+  "C": "label",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Short sentences and a clear pay-on-time example, but 'lenders' and 'limit' are not explained, and the meta notes at the end add clutter."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 4,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Explains 'lender' and 'interest' in plain words and gives a concrete bank example, though the 'Easy Read' meta note is odd for the reader."
+  },
+  "C": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "The friendly report-card idea and clear headings work well, but 'lenders' and 'keeping old accounts open' are unexplained, and there is no step-by-step story example."
+  },
+  "D": {
+   "needs": 1,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 1,
+   "blocker": true,
+   "note": "Dense and full of jargon (credit mix, utilization, interest rate, score ranges) with no concrete example, so it is too hard for this reader."
+  }
+ }
+}

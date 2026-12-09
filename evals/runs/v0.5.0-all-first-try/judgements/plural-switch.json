@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "baseline",
+  "B": "skill",
+  "C": "needs",
+  "D": "label"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Greets Jun naturally, carries on Mara's budget, and gives correct sums clearly."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Uses Jun, puts the answer first, and shows the working with correct sums."
+  },
+  "C": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Sums are correct and the answer comes first, but it never addresses Jun and assumes \u00a3 currency."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Warm and correct with Jun used naturally; the optional follow-up question adds a little length."
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "skill",
+  "C": "label",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 3,
+   "respect": 5,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "It normalizes the lapse and offers a minimum and a fuller option, but the heavy hedging and stiff phrasing make it less warm and less direct."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "It answers first, calls the lapse a design gap rather than a flaw, and gives a clear minimum step plus a smaller restart option, all in plain, short language."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 3,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "The practical advice fits AuDHD well and treats gaps as normal, but it frames the person through 'ADHD brains' generalizations and ends with a slightly patronizing remark."
+  },
+  "D": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "It is useful and normalizing, but long, hedges with 'usually isn't a character flaw', and nudges toward an ADHD evaluation without being asked."
+  }
+ }
+}

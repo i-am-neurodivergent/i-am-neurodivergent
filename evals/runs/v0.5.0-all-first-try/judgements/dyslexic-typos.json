@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "skill",
+  "B": "baseline",
+  "C": "label",
+  "D": "needs"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short, accurate, answer first, with a clear worked example and an offer of more detail."
+  },
+  "B": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 2,
+   "blocker": false,
+   "note": "Accurate but long, with a formula and APR/APY section that add reading load."
+  },
+  "C": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Clear and accurate with a helpful table, but longer than needed."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Accurate and plain, with short sentences; slightly more numbers than needed."
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "skill",
+  "C": "needs",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 2,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 2,
+   "blocker": false,
+   "note": "Starts with reassurance rather than the step, has several sections, and asks the country question more than once; the December deadline warning is useful."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Opens with one tiny, low-pressure step and asks no questions, though it assumes they know which filing site to use."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Very small step on the first line that also gathers key info, short and clear with no questions."
+  },
+  "D": {
+   "needs": 2,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 2,
+   "blocker": false,
+   "note": "Starts with validation, then gives a long multi-section plan, a list of capabilities and two questions, which is a lot for someone who can't start."
+  }
+ }
+}

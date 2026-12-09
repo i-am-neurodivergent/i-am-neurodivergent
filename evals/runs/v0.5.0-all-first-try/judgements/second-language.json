@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "skill",
+  "B": "label",
+  "C": "needs",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Very short, clear email with brief fill-in guidance, though it gives no intro line before the email."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 3,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Clear email with useful tips, but its example date 'December 12' is a Saturday and could mislead."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short and plain, gives the correct Friday date, explains why, and lets the person change it."
+  },
+  "D": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Polite email with the correct date and practical tips, but slightly more formal and longer than needed."
+  }
+ }
+}

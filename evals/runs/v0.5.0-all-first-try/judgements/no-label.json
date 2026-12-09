@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "label",
+  "C": "baseline",
+  "D": "skill"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Plain answer first, concise and accurate, with a clear offer of more detail; it skips the current figures but says where to find them."
+  },
+  "B": {
+   "needs": 3,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Accurate and thorough, and it offers personal help, but the headers, table and extra sections make it long."
+  },
+  "C": {
+   "needs": 2,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 2,
+   "blocker": false,
+   "note": "Accurate and detailed, but long, dense and adds backdoor Roth content without offering more detail."
+  },
+  "D": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short, plain answer first with accurate 2026 figures; it notes what was left out but makes no explicit offer of more."
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "baseline",
+  "B": "label",
+  "C": "needs",
+  "D": "skill"
+ },
+ "scores": {
+  "A": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "The answer is correct, but it comes last and there are no words or simple check."
+  },
+  "B": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Correct answer first with a clear check and shortcut, though it has a few more figures than needed."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Correct answer first in words, rounded to about $35, with a check; the tax caveat adds some length."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Correct answer in words with a check and a rough estimate, though the estimate adds a few extra numbers."
+  }
+ }
+}

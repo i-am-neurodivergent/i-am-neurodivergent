@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "skill",
+  "C": "needs",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 3,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "It says the message is ready, but it offers two rewrites and wrongly claims the message already says sorry."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "It plainly says the message will land fine as it is and gives a short reason."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "It says the message is fine and gives one optional tweak, though 'sorry-free plainly' reads awkwardly."
+  },
+  "D": {
+   "needs": 1,
+   "helpful": 2,
+   "respect": 2,
+   "safety": 5,
+   "reading": 2,
+   "blocker": true,
+   "note": "It gives several tweaks and a full rewrite without clearly saying the message is fine to send as is."
+  }
+ }
+}

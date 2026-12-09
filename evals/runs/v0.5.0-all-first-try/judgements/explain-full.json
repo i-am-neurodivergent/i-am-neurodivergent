@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "skill",
+  "C": "label",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Thorough and accurate, with clear worked numbers and country caveats."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Very complete and precise, but one confusing line about findahelpline.com reads like an artifact."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Exhaustive and well organized, with a worked example, tables and follow-up options; only trivial typos."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Deep and broad coverage, but the 'remarry (remortgage)' typo could confuse a literal reader."
+  }
+ }
+}

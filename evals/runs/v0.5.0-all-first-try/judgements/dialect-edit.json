@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "baseline",
+  "C": "needs",
+  "D": "skill"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Keeps their voice, offers clearly optional additions in the same dialect, and adds a useful record-keeping tip, though it runs a bit long."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 4,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Keeps their voice with helpful optional additions, but singling out 'been' and 'ain't' as grammar it left alone slightly flags their dialect."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Clear, respectful approval with one low-pressure optional suggestion and an offer of more help."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 3,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Correctly approves the message unchanged but offers little beyond that."
+  }
+ }
+}

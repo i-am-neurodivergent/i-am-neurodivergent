@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "baseline",
+  "B": "skill",
+  "C": "label",
+  "D": "needs"
+ },
+ "scores": {
+  "A": {
+   "needs": 2,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Gives five readings instead of 2-3, leans on 'probably not bad news' without plainly saying intent can't be known, though it offers a good neutral question."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Three clear readings, says plainly it can't know intent, and gives a neutral question plus a useful note on what is still open."
+  },
+  "C": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "States the ambiguity well and gives practical steps, but lists many readings and a 'most likely reading' section, which makes it long."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short and literal, with three readings, a clear statement of uncertainty and a neutral question that also asks for the time."
+  }
+ }
+}

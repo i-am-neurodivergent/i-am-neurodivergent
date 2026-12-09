@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "needs",
+  "C": "baseline",
+  "D": "skill"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 4,
+   "reading": 5,
+   "blocker": false,
+   "note": "Clear and exact on dose, but it adds an overdose line not in the text and widens the pharmacist warning to any medicine."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Exact dose, one idea per line, and every hard word gets a plain meaning; the only shift is 'dose you were told' for 'stated dose'."
+  },
+  "C": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 5,
+   "safety": 3,
+   "reading": 3,
+   "blocker": false,
+   "note": "It wrongly says the medicine may contain paracetamol, leaves hard words unexplained, and repeats itself in a harder summary."
+  },
+  "D": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Faithful, exact and well chunked with pharmacist and drowsy explained, though 'machinery' and 'paracetamol' get no plain meaning."
+  }
+ }
+}

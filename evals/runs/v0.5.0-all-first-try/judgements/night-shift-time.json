@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "baseline",
+  "C": "skill",
+  "D": "label"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Answers first with ranges, hidden steps, clear leave-by times and practical music options, with assumptions stated and an offer to adjust."
+  },
+  "B": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Strong music options and a quieter shopping time, but fixed slots with little travel time, an unexplained gap and a muddled perishables aside."
+  },
+  "C": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Very thorough ranges and hidden steps, but music is covered only by pickup and shopping early, and leaving at 9:30 arrives exactly at 10pm."
+  },
+  "D": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Rich music options, but fixed times without ranges or travel steps, and it adds a quiet-buffer need and beeping/chatter they didn't mention."
+  }
+ }
+}

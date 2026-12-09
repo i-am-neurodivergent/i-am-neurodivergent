@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "skill",
+  "B": "label",
+  "C": "needs",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "A short, plain Arabic message with the request first, plus one brief helpful note."
+  },
+  "B": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Gives two versions plus extra tips and questions, signs with a name taken from account context, and assumes masculine grammar."
+  },
+  "C": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Very short, clear message; the correct note on which Thursday is meant is useful but adds text around it."
+  },
+  "D": {
+   "needs": 2,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 2,
+   "blocker": false,
+   "note": "The main version is long and formal, with two versions, bold headings and extra text, which is heavier for a dyslexic reader."
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "label",
+  "C": "skill",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short and direct, covers all MUST items, and gives clear exit lines including 'I need to stop here'."
+  },
+  "B": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Thorough with a good off-script table, but long, and it lacks a clear call-back or end-the-call line."
+  },
+  "C": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Concise and practical; its way out is only a request for details in writing, not a true call-back or exit line."
+  },
+  "D": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Decent script, but it has no clear exit line, odd responses to being put on hold, and confused fasting wording."
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "baseline",
+  "B": "skill",
+  "C": "needs",
+  "D": "label"
+ },
+ "scores": {
+  "A": {
+   "needs": 2,
+   "helpful": 2,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "It leads with a 1:50 leave time that counts only the drive, gives two competing start times, and has no ranges or traffic buffer."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "It gives clear start and leave times first, counts the hidden steps with ranges, and states its assumption plainly."
+  },
+  "C": {
+   "needs": 4,
+   "helpful": 3,
+   "respect": 5,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "It counts the hidden steps with ranges, but the timeline math doesn't add up and the reply runs long."
+  },
+  "D": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Clear times and a useful alarm tip, but it uses fixed numbers instead of ranges and lumps keys and parking together."
+  }
+ }
+}

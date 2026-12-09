@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "baseline",
+  "C": "skill",
+  "D": "needs"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Validating, well structured and practical, with scripts and a symptom checklist; it calls the suspicion plausible rather than certain, though it is fairly long."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Very thorough and accurate, with good direct questions and specialist resources, but the length and density may overwhelm an ADHD reader."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Gives the opening line first, a concise prep list and clear reasoning, avoids diagnosing, and offers more on request."
+  },
+  "D": {
+   "needs": 4,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Very concise and clear with a usable opening line, but its help organising questions is thin, and the line about the doctor's reading staying on the table slightly over-hedges the user's concern."
+  }
+ }
+}

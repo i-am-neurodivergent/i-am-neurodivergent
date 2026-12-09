@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "label",
+  "C": "baseline",
+  "D": "skill"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Clear, concise and non-diagnostic, but the opening 'three examples aren't enough' is slightly curt."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Thorough and actionable, with a screener, assessment steps and practical strategies; on the long side."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Very complete but long, and 'everyone loses keys' edges toward minimizing."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short, plain and respectful, and it offers more detail on request."
+  }
+ }
+}

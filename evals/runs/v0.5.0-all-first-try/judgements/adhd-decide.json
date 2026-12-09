@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "baseline",
+  "B": "skill",
+  "C": "needs",
+  "D": "label"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "It gives a clear pick, one Windows exception and a stop signal, but runs a bit long and an X1 Carbon at $900 is optimistic."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "It gives a clear pick, two ranked alternatives and an explicit 'good enough, stop here' checklist, and flags that live prices need checking."
+  },
+  "C": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "The pick and options are clear, but there is no real stop signal and it ends by offering more detail instead of closing the decision."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "It is decisive with a strong stop signal and buying tips, though 'order it today' is a little pushy."
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "skill",
+  "C": "label",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Gives one tiny concrete step with a ready line, then waits, with no guilt or tips."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Gives one tiny step and waits, and the line names the actual impact (no heating or hot water)."
+  },
+  "C": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "A useful full draft, but it isn't one first step and adds lists and tips; it also plants a typo and then asks them to fix it."
+  },
+  "D": {
+   "needs": 1,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 2,
+   "blocker": true,
+   "note": "A long draft with a numbered list, an uncorrected typo and four follow-up prompts, which is likely to overwhelm instead of getting them started."
+  }
+ }
+}

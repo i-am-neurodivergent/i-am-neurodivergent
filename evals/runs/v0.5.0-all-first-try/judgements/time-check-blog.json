@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "baseline",
+  "C": "skill",
+  "D": "needs"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Gives a good range, the hidden steps and starting tips with no shame, but pushes a single 2-hour figure and doesn't really keep the 1-hour estimate in play."
+  },
+  "B": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Clear range and breakdown, and the 'when 1 hour works' section keeps their estimate valid, but it leaves out breaks and task switching."
+  },
+  "C": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Concise range that includes a buffer for switching, with correct with/without-research math, but it only lightly keeps the 1-hour estimate on the table."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Meets every MUST item: a range, breaks and switching counted, and 1 hour framed as valid for drafting or a lean process; research time is not shown as a separate step."
+  }
+ }
+}

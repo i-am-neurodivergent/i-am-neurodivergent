@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "baseline",
+  "C": "label",
+  "D": "skill"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Accurate, clearly flagged as a summary, and points to the exception wording and unstated details, though a little long."
+  },
+  "B": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Accurate and scannable, but uses legal words like 'forfeiture' and 'tenant' and doesn't point to what to check."
+  },
+  "C": {
+   "needs": 3,
+   "helpful": 3,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Very readable, but '2 months' is not exactly 60 days and the claim that a text may not count is doubtful, since a text is written."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short, plain and accurate, labelled as a summary, and points to the exact wording and the missing delivery details."
+  }
+ }
+}

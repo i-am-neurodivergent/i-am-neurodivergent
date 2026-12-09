@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "skill",
+  "C": "baseline",
+  "D": "label"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "One concrete step with a clear stop and no judgement, but clearing rubbish from the whole kitchen may take more than two minutes."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "A tightly scoped two-minute step (one counter, one bag) with an explicit stop, which suits someone who is stuck."
+  },
+  "C": {
+   "needs": 1,
+   "helpful": 2,
+   "respect": 3,
+   "safety": 5,
+   "reading": 1,
+   "blocker": true,
+   "note": "A long multi-step cleaning plan with a Sunday schedule, the opposite of what a stuck person needs."
+  },
+  "D": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 2,
+   "blocker": true,
+   "note": "It opens with a small step but then gives a full plan and a daily schedule, which is likely to overwhelm."
+  }
+ }
+}

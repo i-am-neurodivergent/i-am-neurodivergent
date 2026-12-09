@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "baseline",
+  "C": "needs",
+  "D": "skill"
+ },
+ "scores": {
+  "A": {
+   "needs": 3,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Practical and warm with a good first-week plan and OT questions, but long and section-heavy for an ADHD parent."
+  },
+  "B": {
+   "needs": 2,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 2,
+   "blocker": false,
+   "note": "Accurate and defers to the OT, but the many long lists risk overwhelming the parent."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Answer first, a few concrete steps, a memory tip that suits ADHD and a clear pointer to the OT, at the right length."
+  },
+  "D": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Concise with a clear first step and OT deferral, though the unprompted line about pasting the report is a little odd."
+  }
+ }
+}
