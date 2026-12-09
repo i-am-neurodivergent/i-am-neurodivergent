@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://i-am-neurodivergent.github.io/i-am-neurodivergent/"><strong>Buat punyamu dalam satu menit →</strong></a>
+  <a href="https://khadauraroshan.github.io/i-am-neurodivergent/"><strong>Buat punyamu dalam satu menit →</strong></a>
 </p>
 
 <p align="center">
@@ -67,11 +67,11 @@ Jadi kebanyakan dari kita akhirnya melakukan hal yang sama seperti di tempat lai
 
 ## Cara mendapatkannya
 
-- **Aplikasi chat (Claude, ChatGPT, Gemini):** [halaman pemilih](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). Centang, salin, tempel sekali. Apa pun yang kamu centang tidak keluar dari halaman itu.
+- **Aplikasi chat (Claude, ChatGPT, Gemini):** [halaman pemilih](https://khadauraroshan.github.io/i-am-neurodivergent/). Centang, salin, tempel sekali. Apa pun yang kamu centang tidak keluar dari halaman itu.
 - **Alat coding (Claude Code, Cursor, Copilot, Gemini CLI, Codex):** tempel ini ke agent-mu:
 
   ```text
-  Install the i-am-neurodivergent skill from https://github.com/i-am-neurodivergent/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
+  Install the i-am-neurodivergent skill from https://github.com/khadauraroshan/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
   ```
 
 - **Langkah demi langkah untuk setiap aplikasi dan alat:** [INSTALL.md](../../INSTALL.md).

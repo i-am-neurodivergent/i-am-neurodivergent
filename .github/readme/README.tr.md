@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://i-am-neurodivergent.github.io/i-am-neurodivergent/"><strong>Bir dakikada kendininkini oluştur →</strong></a>
+  <a href="https://khadauraroshan.github.io/i-am-neurodivergent/"><strong>Bir dakikada kendininkini oluştur →</strong></a>
 </p>
 
 <p align="center">
@@ -67,11 +67,11 @@ Bu yüzden çoğumuz sonunda her yerde yaptığımız şeyi yapıyoruz. Maskelem
 
 ## Edin
 
-- **Sohbet uygulamaları (Claude, ChatGPT, Gemini):** [seçim sayfası](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). İşaretle, kopyala, bir kez yapıştır. İşaretlediğin hiçbir şey sayfadan dışarı çıkmaz.
+- **Sohbet uygulamaları (Claude, ChatGPT, Gemini):** [seçim sayfası](https://khadauraroshan.github.io/i-am-neurodivergent/). İşaretle, kopyala, bir kez yapıştır. İşaretlediğin hiçbir şey sayfadan dışarı çıkmaz.
 - **Kodlama araçları (Claude Code, Cursor, Copilot, Gemini CLI, Codex):** bunu ajanına yapıştır:
 
   ```text
-  Install the i-am-neurodivergent skill from https://github.com/i-am-neurodivergent/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
+  Install the i-am-neurodivergent skill from https://github.com/khadauraroshan/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
   ```
 
 - **Her uygulama ve araç için adım adım:** [INSTALL.md](../../INSTALL.md).

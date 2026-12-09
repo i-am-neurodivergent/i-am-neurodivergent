@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://i-am-neurodivergent.github.io/i-am-neurodivergent/"><strong>Tạo bản của bạn trong một phút →</strong></a>
+  <a href="https://khadauraroshan.github.io/i-am-neurodivergent/"><strong>Tạo bản của bạn trong một phút →</strong></a>
 </p>
 
 <p align="center">
@@ -67,11 +67,11 @@ Vì vậy, phần lớn chúng ta lại làm điều mình vẫn làm ở mọi 
 
 ## Cách dùng
 
-- **Ứng dụng chat (Claude, ChatGPT, Gemini):** [trang chọn](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). Đánh dấu, sao chép, dán một lần. Không có lựa chọn nào của bạn rời khỏi trang đó.
+- **Ứng dụng chat (Claude, ChatGPT, Gemini):** [trang chọn](https://khadauraroshan.github.io/i-am-neurodivergent/). Đánh dấu, sao chép, dán một lần. Không có lựa chọn nào của bạn rời khỏi trang đó.
 - **Công cụ lập trình (Claude Code, Cursor, Copilot, Gemini CLI, Codex):** dán đoạn này vào agent của bạn:
 
   ```text
-  Install the i-am-neurodivergent skill from https://github.com/i-am-neurodivergent/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
+  Install the i-am-neurodivergent skill from https://github.com/khadauraroshan/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
   ```
 
 - **Hướng dẫn từng bước cho mọi ứng dụng và công cụ:** [INSTALL.md](../../INSTALL.md).

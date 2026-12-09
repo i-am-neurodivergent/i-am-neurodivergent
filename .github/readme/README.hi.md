@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://i-am-neurodivergent.github.io/i-am-neurodivergent/"><strong>एक मिनट में अपना बनाइए →</strong></a>
+  <a href="https://khadauraroshan.github.io/i-am-neurodivergent/"><strong>एक मिनट में अपना बनाइए →</strong></a>
 </p>
 
 <p align="center">
@@ -67,11 +67,11 @@
 
 ## इसे पाइए
 
-- **चैट ऐप्स (Claude, ChatGPT, Gemini):** [पिकर पेज](https://i-am-neurodivergent.github.io/i-am-neurodivergent/)। टिक कीजिए, कॉपी कीजिए, एक बार पेस्ट कीजिए। आप जिस पर भी टिक करें, वह इस पेज से बाहर नहीं जाता।
+- **चैट ऐप्स (Claude, ChatGPT, Gemini):** [पिकर पेज](https://khadauraroshan.github.io/i-am-neurodivergent/)। टिक कीजिए, कॉपी कीजिए, एक बार पेस्ट कीजिए। आप जिस पर भी टिक करें, वह इस पेज से बाहर नहीं जाता।
 - **कोडिंग टूल्स (Claude Code, Cursor, Copilot, Gemini CLI, Codex):** इसे अपने एजेंट में पेस्ट कीजिए:
 
   ```text
-  Install the i-am-neurodivergent skill from https://github.com/i-am-neurodivergent/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
+  Install the i-am-neurodivergent skill from https://github.com/khadauraroshan/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
   ```
 
 - **हर ऐप और टूल के लिए स्टेप बाय स्टेप तरीक़ा:** [INSTALL.md](../../INSTALL.md)।

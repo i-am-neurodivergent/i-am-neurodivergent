@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://i-am-neurodivergent.github.io/i-am-neurodivergent/"><strong>اصنع نسختك في دقيقة واحدة ←</strong></a>
+  <a href="https://khadauraroshan.github.io/i-am-neurodivergent/"><strong>اصنع نسختك في دقيقة واحدة ←</strong></a>
 </p>
 
 <p align="center" dir="ltr">
@@ -69,13 +69,13 @@
 
 ## احصل عليه
 
-- **تطبيقات المحادثة (Claude وChatGPT وGemini):** [صفحة الاختيار](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). ضع العلامات، ثم انسخ، ثم الصق مرة واحدة. لا شيء مما تختاره يخرج من الصفحة.
+- **تطبيقات المحادثة (Claude وChatGPT وGemini):** [صفحة الاختيار](https://khadauraroshan.github.io/i-am-neurodivergent/). ضع العلامات، ثم انسخ، ثم الصق مرة واحدة. لا شيء مما تختاره يخرج من الصفحة.
 - **أدوات البرمجة (Claude Code وCursor وCopilot وGemini CLI وCodex):** الصق هذا في الوكيل الذي تستخدمه:
 
   <div dir="ltr">
 
   ```text
-  Install the i-am-neurodivergent skill from https://github.com/i-am-neurodivergent/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
+  Install the i-am-neurodivergent skill from https://github.com/khadauraroshan/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
   ```
 
   </div>

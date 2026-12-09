@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://i-am-neurodivergent.github.io/i-am-neurodivergent/"><strong>Make yours in one minute →</strong></a>
+  <a href="https://khadauraroshan.github.io/i-am-neurodivergent/"><strong>Make yours in one minute →</strong></a>
 </p>
 
 <p align="center">
@@ -66,11 +66,11 @@ So most of us end up doing what we do everywhere else. We mask. For a machine.
 
 ## Get it
 
-- **Chat apps (Claude, ChatGPT, Gemini):** [the picker](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). Tick, copy, paste once. Nothing you tick leaves the page.
+- **Chat apps (Claude, ChatGPT, Gemini):** [the picker](https://khadauraroshan.github.io/i-am-neurodivergent/). Tick, copy, paste once. Nothing you tick leaves the page.
 - **Coding tools (Claude Code, Cursor, Copilot, Gemini CLI, Codex):** paste this into your agent:
 
   ```text
-  Install the i-am-neurodivergent skill from https://github.com/i-am-neurodivergent/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
+  Install the i-am-neurodivergent skill from https://github.com/khadauraroshan/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
   ```
 
 - **Step by step for every app and tool:** [INSTALL.md](INSTALL.md).

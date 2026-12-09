@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://i-am-neurodivergent.github.io/i-am-neurodivergent/"><strong>一分钟做好你自己的版本 →</strong></a>
+  <a href="https://khadauraroshan.github.io/i-am-neurodivergent/"><strong>一分钟做好你自己的版本 →</strong></a>
 </p>
 
 <p align="center">
@@ -67,11 +67,11 @@
 
 ## 获取
 
-- **聊天应用（Claude、ChatGPT、Gemini）：** [选择页面](https://i-am-neurodivergent.github.io/i-am-neurodivergent/)。勾选，复制，粘贴一次就好。你勾选的内容不会离开这个页面。
+- **聊天应用（Claude、ChatGPT、Gemini）：** [选择页面](https://khadauraroshan.github.io/i-am-neurodivergent/)。勾选，复制，粘贴一次就好。你勾选的内容不会离开这个页面。
 - **编程工具（Claude Code、Cursor、Copilot、Gemini CLI、Codex）：** 把下面这段话粘贴给你的智能体（agent）：
 
   ```text
-  Install the i-am-neurodivergent skill from https://github.com/i-am-neurodivergent/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
+  Install the i-am-neurodivergent skill from https://github.com/khadauraroshan/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
   ```
 
 - **每个应用和工具的分步说明：** [INSTALL.md](../../INSTALL.md)。

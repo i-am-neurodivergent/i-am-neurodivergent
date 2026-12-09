@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://i-am-neurodivergent.github.io/i-am-neurodivergent/"><strong>1分であなた用を作る →</strong></a>
+  <a href="https://khadauraroshan.github.io/i-am-neurodivergent/"><strong>1分であなた用を作る →</strong></a>
 </p>
 
 <p align="center">
@@ -67,11 +67,11 @@ AIに「ニューロダイバージェントです」と伝えると、かえっ
 
 ## 入手方法
 
-- **チャットアプリ（Claude、ChatGPT、Gemini）：** [選択ページ](https://i-am-neurodivergent.github.io/i-am-neurodivergent/)。チェックして、コピーして、一度貼り付けるだけです。チェックした内容がページの外に出ることはありません。
+- **チャットアプリ（Claude、ChatGPT、Gemini）：** [選択ページ](https://khadauraroshan.github.io/i-am-neurodivergent/)。チェックして、コピーして、一度貼り付けるだけです。チェックした内容がページの外に出ることはありません。
 - **コーディングツール（Claude Code、Cursor、Copilot、Gemini CLI、Codex）：** 次の文をエージェントに貼り付けてください。
 
   ```text
-  Install the i-am-neurodivergent skill from https://github.com/i-am-neurodivergent/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
+  Install the i-am-neurodivergent skill from https://github.com/khadauraroshan/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
   ```
 
 - **すべてのアプリとツールの手順：** [INSTALL.md](../../INSTALL.md)。

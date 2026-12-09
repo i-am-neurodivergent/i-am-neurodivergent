@@ -1,6 +1,6 @@
 # Agent guide
 
-The map for AI agents working with [i-am-neurodivergent](https://github.com/i-am-neurodivergent/i-am-neurodivergent). It doesn't replace the skill itself: that's `skills/i-am-neurodivergent/SKILL.md`.
+The map for AI agents working with [i-am-neurodivergent](https://github.com/khadauraroshan/i-am-neurodivergent). It doesn't replace the skill itself: that's `skills/i-am-neurodivergent/SKILL.md`.
 
 ## Installing for a person
 

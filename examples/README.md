@@ -4,7 +4,7 @@ Every example below is a real, unedited answer from the test run in [evals/](../
 
 - **Plain AI:** "You are a helpful assistant." Nothing else.
 - **Told the label:** told the person's label and to adapt, the way most people try today.
-- **The paste-in:** only the text from [the picker](https://i-am-neurodivergent.github.io/i-am-neurodivergent/), the way a ChatGPT or Gemini user would use it.
+- **The paste-in:** only the text from [the picker](https://khadauraroshan.github.io/i-am-neurodivergent/), the way a ChatGPT or Gemini user would use it.
 - **The skill:** the full skill, the way Claude and coding tools use it.
 
 The answers were picked by test number, not by how good they look. Some are close. Read them and judge for yourself.

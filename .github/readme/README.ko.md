@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://i-am-neurodivergent.github.io/i-am-neurodivergent/"><strong>1분 만에 내 것 만들기 →</strong></a>
+  <a href="https://khadauraroshan.github.io/i-am-neurodivergent/"><strong>1분 만에 내 것 만들기 →</strong></a>
 </p>
 
 <p align="center">
@@ -67,11 +67,11 @@ AI에게 신경다양인이라고 말하면, 오히려 나에게 더 안 좋아�
 
 ## 시작하기
 
-- **채팅 앱(Claude, ChatGPT, Gemini):** [선택 페이지](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). 체크하고, 복사하고, 한 번 붙여 넣으면 돼요. 체크한 내용은 이 페이지 밖으로 나가지 않아요.
+- **채팅 앱(Claude, ChatGPT, Gemini):** [선택 페이지](https://khadauraroshan.github.io/i-am-neurodivergent/). 체크하고, 복사하고, 한 번 붙여 넣으면 돼요. 체크한 내용은 이 페이지 밖으로 나가지 않아요.
 - **코딩 도구(Claude Code, Cursor, Copilot, Gemini CLI, Codex):** 에이전트에 아래 내용을 붙여 넣어 주세요.
 
   ```text
-  Install the i-am-neurodivergent skill from https://github.com/i-am-neurodivergent/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
+  Install the i-am-neurodivergent skill from https://github.com/khadauraroshan/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
   ```
 
 - **모든 앱과 도구의 단계별 안내:** [INSTALL.md](../../INSTALL.md).

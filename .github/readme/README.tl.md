@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://i-am-neurodivergent.github.io/i-am-neurodivergent/"><strong>Gawin ang sa iyo sa loob ng isang minuto →</strong></a>
+  <a href="https://khadauraroshan.github.io/i-am-neurodivergent/"><strong>Gawin ang sa iyo sa loob ng isang minuto →</strong></a>
 </p>
 
 <p align="center">
@@ -67,11 +67,11 @@ Kaya karamihan sa atin ay nauuwi sa ginagawa natin kahit saan. Nagma-mask tayo. 
 
 ## Paano makuha
 
-- **Mga chat app (Claude, ChatGPT, Gemini):** [ang picker](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). Mag-tsek, kopyahin, i-paste nang isang beses. Hindi lumalabas sa page ang kahit anong tsinek mo.
+- **Mga chat app (Claude, ChatGPT, Gemini):** [ang picker](https://khadauraroshan.github.io/i-am-neurodivergent/). Mag-tsek, kopyahin, i-paste nang isang beses. Hindi lumalabas sa page ang kahit anong tsinek mo.
 - **Mga coding tool (Claude Code, Cursor, Copilot, Gemini CLI, Codex):** i-paste ito sa agent mo:
 
   ```text
-  Install the i-am-neurodivergent skill from https://github.com/i-am-neurodivergent/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
+  Install the i-am-neurodivergent skill from https://github.com/khadauraroshan/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
   ```
 
 - **Hakbang-hakbang para sa bawat app at tool:** [INSTALL.md](../../INSTALL.md).

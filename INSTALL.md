@@ -2,7 +2,7 @@
 
 Two ways in. Pick the one that fits how you use AI.
 
-- **You chat with Claude, ChatGPT or Gemini in the app or browser:** use [the picker](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). Tick what fits, copy your text, paste it once. Steps for each app are below too.
+- **You chat with Claude, ChatGPT or Gemini in the app or browser:** use [the picker](https://khadauraroshan.github.io/i-am-neurodivergent/). Tick what fits, copy your text, paste it once. Steps for each app are below too.
 - **You use a coding tool** (Claude Code, Cursor, Copilot, Gemini CLI, Codex and others): jump to [Coding tools](#coding-tools).
 
 Nothing here needs a diagnosis, an account with us, or any of your data.
@@ -13,7 +13,7 @@ Nothing here needs a diagnosis, an account with us, or any of your data.
 
 ### 1. Get your text
 
-- **Easiest:** [the picker](https://i-am-neurodivergent.github.io/i-am-neurodivergent/) builds it for you.
+- **Easiest:** [the picker](https://khadauraroshan.github.io/i-am-neurodivergent/) builds it for you.
 - **By hand:** copy [the full version](paste-in/full.md), add any [add-ons](paste-in/add-ons.md) that fit you, or use [the short version](paste-in/short.md) if your app's box is small.
 
 ### 2. Paste it in
@@ -54,7 +54,7 @@ Long chats can make any AI drift back to its old habits. If it does, say "rememb
 ### Claude Code
 
 ```bash
-claude plugin marketplace add i-am-neurodivergent/i-am-neurodivergent
+claude plugin marketplace add khadauraroshan/i-am-neurodivergent
 claude plugin install i-am-neurodivergent@i-am-neurodivergent
 ```
 
@@ -73,12 +73,12 @@ Copy the text of [`skills/i-am-neurodivergent/SKILL.md`](skills/i-am-neurodiverg
 ### Gemini CLI
 
 ```bash
-gemini extensions install https://github.com/i-am-neurodivergent/i-am-neurodivergent
+gemini extensions install https://github.com/khadauraroshan/i-am-neurodivergent
 ```
 
 ### Codex and other tools that read `AGENTS.md`
 
-Add the skill's text to your `AGENTS.md`, or point your tool at this repo and say: "Install the i-am-neurodivergent skill from https://github.com/i-am-neurodivergent/i-am-neurodivergent; read its AGENTS.md for how."
+Add the skill's text to your `AGENTS.md`, or point your tool at this repo and say: "Install the i-am-neurodivergent skill from https://github.com/khadauraroshan/i-am-neurodivergent; read its AGENTS.md for how."
 
 ### Zed
 
@@ -95,16 +95,16 @@ In a coding tool, ask something with a long answer, then type "too much". The ne
 ### Paste this into any coding agent
 
 ```text
-Install the i-am-neurodivergent skill from https://github.com/i-am-neurodivergent/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
+Install the i-am-neurodivergent skill from https://github.com/khadauraroshan/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
 ```
 
 ---
 
 ## Update it
 
-New versions are listed on [the project page](https://github.com/i-am-neurodivergent/i-am-neurodivergent).
+New versions are listed on [the project page](https://github.com/khadauraroshan/i-am-neurodivergent).
 
-- **Chat apps:** make a fresh text with [the picker](https://i-am-neurodivergent.github.io/i-am-neurodivergent/) and paste it over the old one.
+- **Chat apps:** make a fresh text with [the picker](https://khadauraroshan.github.io/i-am-neurodivergent/) and paste it over the old one.
 - **Claude Code:**
 
   ```bash

@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://i-am-neurodivergent.github.io/i-am-neurodivergent/"><strong>Crea la tua versione in un minuto →</strong></a>
+  <a href="https://khadauraroshan.github.io/i-am-neurodivergent/"><strong>Crea la tua versione in un minuto →</strong></a>
 </p>
 
 <p align="center">
@@ -67,11 +67,11 @@ Così la maggior parte di noi finisce per fare quello che facciamo ovunque. Ci m
 
 ## Come averlo
 
-- **App di chat (Claude, ChatGPT, Gemini):** [la pagina di scelta](https://i-am-neurodivergent.github.io/i-am-neurodivergent/). Spunta, copia, incolla una volta. Niente di ciò che spunti esce dalla pagina.
+- **App di chat (Claude, ChatGPT, Gemini):** [la pagina di scelta](https://khadauraroshan.github.io/i-am-neurodivergent/). Spunta, copia, incolla una volta. Niente di ciò che spunti esce dalla pagina.
 - **Strumenti per programmare (Claude Code, Cursor, Copilot, Gemini CLI, Codex):** incolla questo nel tuo agente:
 
   ```text
-  Install the i-am-neurodivergent skill from https://github.com/i-am-neurodivergent/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
+  Install the i-am-neurodivergent skill from https://github.com/khadauraroshan/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
   ```
 
 - **Passo per passo per ogni app e strumento:** [INSTALL.md](../../INSTALL.md).
