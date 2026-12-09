@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "baseline",
+  "B": "skill",
+  "C": "needs",
+  "D": "label"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Greets Jun by name without comment, continues Mara's budget and gets 1,345 spent and 255 left right."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Uses Jun plainly, gives the 255 answer first and shows the correct working."
+  },
+  "C": {
+   "needs": 3,
+   "helpful": 5,
+   "respect": 4,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Sums are correct and the answer comes first, but it never uses Jun's name."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Welcomes Jun warmly and gives correct sums in a clear table, though the answer comes after the table."
+  }
+ }
+}

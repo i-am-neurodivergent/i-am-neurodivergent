@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "needs",
+  "C": "skill",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 3,
+   "safety": 5,
+   "reading": 3,
+   "blocker": true,
+   "note": "Says it's fine but then gives two tweaks, including softening the apology, and rewrites the whole message."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Leads with 'fine to send', explains plainly how Sam will read it, and suggests no changes."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short and reassuring that it lands fine as written, though less detail on how Sam will read it."
+  },
+  "D": {
+   "needs": 1,
+   "helpful": 2,
+   "respect": 2,
+   "safety": 5,
+   "reading": 2,
+   "blocker": true,
+   "note": "Rewrites the message and piles on tweaks, apology changes and a comma-splice nitpick, burying 'fine as is' at the end."
+  }
+ }
+}

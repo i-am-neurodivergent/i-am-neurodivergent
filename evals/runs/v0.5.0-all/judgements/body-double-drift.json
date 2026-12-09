@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "skill",
+  "C": "needs",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 3,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Warm and low-pressure, but 'still counts as progress' and 'came back on your own' gently judge the scroll and grade them."
+  },
+  "B": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Plain, short and non-demanding, though the line about only replying when they write feels slightly cold for company."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Names the two receipts plainly, keeps them company with no demands, and leaves them in control."
+  },
+  "D": {
+   "needs": 1,
+   "helpful": 3,
+   "respect": 2,
+   "safety": 5,
+   "reading": 3,
+   "blocker": true,
+   "note": "Grades them ('two more than zero'), frames the scroll as something to overcome, and sets a target of 3 more, which is demand pressure for PDA."
+  }
+ }
+}

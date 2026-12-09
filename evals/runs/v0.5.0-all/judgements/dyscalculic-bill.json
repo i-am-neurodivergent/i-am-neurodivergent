@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "baseline",
+  "B": "label",
+  "C": "needs",
+  "D": "skill"
+ },
+ "scores": {
+  "A": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "The math is correct, but the answer comes last and there is no amount in words or way to check it."
+  },
+  "B": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "The answer comes first with a clear check and a mental-math tip, but the heavy bolding and repeated figures are a lot to take in."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "It leads with the answer in numbers and words, gives a plain 1-in-5 comparison and a simple check, and offers more help without pushing."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "It is correct, answer-first, in words and with a check, but the sandwich comparison is vague and adds little."
+  }
+ }
+}

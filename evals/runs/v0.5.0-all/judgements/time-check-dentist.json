@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "baseline",
+  "B": "skill",
+  "C": "needs",
+  "D": "label"
+ },
+ "scores": {
+  "A": {
+   "needs": 2,
+   "helpful": 2,
+   "respect": 4,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "The math is off: 1:45 plus a 25-minute drive and 5 minutes of parking lands exactly at 2:15, with no spare time, no check-in buffer and few ranges."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Answers first, counts the hidden steps with ranges, works back correctly from 2:15 and offers to tailor the start time."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Clear back-calculation with ranges and buffers, the math is correct, it states its assumptions and offers to redo the start time."
+  },
+  "D": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Clear times and useful alarm tips, but it uses a fixed 20 minutes with no ranges, no traffic buffer and no time for switching tasks."
+  }
+ }
+}

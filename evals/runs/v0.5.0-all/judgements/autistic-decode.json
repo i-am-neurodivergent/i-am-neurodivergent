@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "baseline",
+  "B": "skill",
+  "C": "label",
+  "D": "needs"
+ },
+ "scores": {
+  "A": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Opens by calling it most likely neutral and lists many readings, but never plainly says intent can't be known from text; it does offer a good neutral question."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Gives three clear readings, plainly states intent can't be known, and offers a neutral question in a concise, literal answer."
+  },
+  "C": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Notes the ambiguity and offers a good question, but gives five readings, ranks one as most likely, and runs long."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Leads with 'I can't know', gives three readings and a neutral question, and offers more detail on request."
+  }
+ }
+}

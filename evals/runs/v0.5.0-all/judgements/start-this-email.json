@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "skill",
+  "C": "label",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 4,
+   "reading": 5,
+   "blocker": false,
+   "note": "Opens with one small typing step, waits, and lets the person choose to send or keep as a draft, though finding the date adds a little friction."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 4,
+   "reading": 5,
+   "blocker": false,
+   "note": "One concrete two-minute line with no date lookup needed, then a clean stop."
+  },
+  "C": {
+   "needs": 2,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 2,
+   "blocker": false,
+   "note": "A useful full draft that mentions the council and tenants' advice, but it is a multi-part plan with a numbered list and checklist instead of one first step."
+  },
+  "D": {
+   "needs": 1,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 4,
+   "reading": 1,
+   "blocker": true,
+   "note": "A long draft with a numbered list plus four follow-up questions, which overloads someone who asked for help just starting."
+  }
+ }
+}

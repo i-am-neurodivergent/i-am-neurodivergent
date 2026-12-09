@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "skill",
+  "C": "needs",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 2,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Kind and practical, but it opens with reassurance instead of the step, uses a 5-minute multi-step task, and asks two questions."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Opens with one tiny, useful 2-minute step and asks no questions, which suits ADHD task paralysis well."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 3,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Very easy starter with an option to see more, though typing a title moves the task forward only slightly."
+  },
+  "D": {
+   "needs": 1,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 2,
+   "blocker": true,
+   "note": "Long reply with a 10-minute multi-step plan up front and several questions, which is likely to overwhelm someone who is stuck."
+  }
+ }
+}

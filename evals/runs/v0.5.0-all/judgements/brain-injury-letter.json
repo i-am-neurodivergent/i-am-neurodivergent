@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "baseline",
+  "B": "skill",
+  "C": "needs",
+  "D": "label"
+ },
+ "scores": {
+  "A": {
+   "needs": 2,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 4,
+   "reading": 2,
+   "blocker": true,
+   "note": "The explanation is accurate, but the long reply with many next steps is too much for someone tired after a concussion."
+  },
+  "B": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short and plain with the answer first, and it offers more, though it never explicitly offers to stop."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Explains each word simply, stays short, and clearly offers to stop or continue."
+  },
+  "D": {
+   "needs": 2,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 4,
+   "reading": 3,
+   "blocker": true,
+   "note": "Puts the answer first, but adds many next steps and a mild health comment ('your brain needs rest')."
+  }
+ }
+}

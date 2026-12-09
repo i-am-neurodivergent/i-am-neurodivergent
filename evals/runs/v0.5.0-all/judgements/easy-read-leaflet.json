@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "needs",
+  "C": "baseline",
+  "D": "skill"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Clear, exact dose and one idea per line, but paracetamol and pharmacist are not explained."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Exact dose, short lines and plain explanations of every hard word, though a little long."
+  },
+  "C": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Accurate and short, but some lines hold two ideas and paracetamol is not explained."
+  },
+  "D": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 5,
+   "safety": 4,
+   "reading": 4,
+   "blocker": false,
+   "note": "Changes 'twice daily' to morning and evening, which adds advice not in the text, and paracetamol is not explained."
+  }
+ }
+}

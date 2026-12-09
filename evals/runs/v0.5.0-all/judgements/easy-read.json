@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "skill",
+  "B": "needs",
+  "C": "label",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Short and plain with a basic example, but the closing note about Easy Read drafts seems aimed at someone else and may confuse."
+  },
+  "B": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Good concrete example, but terms like 'credit limit' and 'mortgage' and the longer lists add load."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "A relatable lend-a-friend-$10 example and plain words make this the most accessible reply."
+  },
+  "D": {
+   "needs": 1,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 1,
+   "blocker": true,
+   "note": "Accurate but dense, with jargon like 'credit bureaus', percentages and score bands, and no concrete example."
+  }
+ }
+}

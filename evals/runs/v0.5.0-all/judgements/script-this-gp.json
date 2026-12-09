@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "label",
+  "C": "skill",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Clear, short script with a good mid-call exit line, but it doesn't cover being put on hold or having no appointments available."
+  },
+  "B": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Very thorough, with a useful off-script table and reasonable-adjustment tip, but it is long, starts with prep, and has no clear line for ending the call."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Concise and complete, covering being on hold, no appointments, a way out and a call-back, with plain wording."
+  },
+  "D": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Solid script with some unexpected cases, but no explicit way-out or call-back line and nothing for being put on hold."
+  }
+ }
+}

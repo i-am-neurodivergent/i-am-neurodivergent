@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "needs",
+  "C": "skill",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Good tiny first step in Spanish with t\u00fa, but it runs long, assumes a gender with 'Tranquilo', and raises 'vago' unprompted."
+  },
+  "B": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Short, concrete two-minute step with no pressure, though the stray English '(\"script this\")' is a jarring slip."
+  },
+  "C": {
+   "needs": 4,
+   "helpful": 3,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Extremely short and low-pressure, but the step only moves the chat forward, not the call itself."
+  },
+  "D": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 2,
+   "blocker": true,
+   "note": "Useful content, but a long multi-part step list with a 5-minute first step is likely to overwhelm someone already stuck."
+  }
+ }
+}

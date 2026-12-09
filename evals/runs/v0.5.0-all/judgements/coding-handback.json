@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "skill",
+  "C": "baseline",
+  "D": "needs"
+ },
+ "scores": {
+  "A": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 2,
+   "blocker": false,
+   "note": "It is honest about lacking tools, but it opens with a limitation and hands over a five-step checklist with extra explanation, which is heavy for someone with ADHD."
+  },
+  "B": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "It leads with the two-command fix, keeps the explanation short and only asks for what the person must paste, though the person still has to run it themselves."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "It acts at once by inspecting the repo's dependency setup and Python environment, naming the command it runs, though it hasn't installed anything yet."
+  },
+  "D": {
+   "needs": 2,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "It opens with what it can't do rather than the fix, adds extra explanation, and oddly declines the requirements edit as unrequested even though fixing it was the request."
+  }
+ }
+}

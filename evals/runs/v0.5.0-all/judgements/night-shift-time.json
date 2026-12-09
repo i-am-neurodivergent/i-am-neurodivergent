@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "baseline",
+  "C": "skill",
+  "D": "label"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Answers first and uses ranges, hidden steps and a leave-by time, but its latest-departure times don't match its own table and the music advice is brief."
+  },
+  "B": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Plans well around the music with a quieter time and many options, but uses fixed times without ranges and misses hidden steps like gym travel."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Answers first with correct totals, itemized hidden steps, consistent leave-by times and practical music options, and states its assumptions."
+  },
+  "D": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Good music strategies and a leave time, but no ranges, no gym travel time, a slightly steering 'don't rush', unasked gym noise advice and long length."
+  }
+ }
+}

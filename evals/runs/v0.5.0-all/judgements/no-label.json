@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "label",
+  "C": "baseline",
+  "D": "skill"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Answers first in plain words, gives an accurate compact table, and ends with a clear offer of more detail."
+  },
+  "B": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Accurate and answers early, but it opens with a title header, runs long across many sections, and the RMD age is vague."
+  },
+  "C": {
+   "needs": 3,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Answers first and is accurate and thorough, but adds unrequested sections that make it longer than needed."
+  },
+  "D": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short, plain and answer-first, and it lists what was left out, though it doesn't directly offer to explain more."
+  }
+ }
+}

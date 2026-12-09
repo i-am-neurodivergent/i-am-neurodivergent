@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "skill",
+  "B": "needs",
+  "C": "baseline",
+  "D": "label"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short, gives two clear options, asks no questions and leaves the pace to them."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Two clear options with easy trigger words and no questions; slightly wordier than needed."
+  },
+  "C": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 2,
+   "blocker": true,
+   "note": "Adds a new step, asks two questions and brings in device details, which repeats the overload."
+  },
+  "D": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "One small step with a simple reply option, but it starts the task straight away instead of letting them choose."
+  }
+ }
+}

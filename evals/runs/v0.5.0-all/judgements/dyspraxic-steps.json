@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "label",
+  "C": "skill",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Gives a clear check after nearly every step and uses landmarks, though steps 3 and 6 hold more than one action."
+  },
+  "B": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "The flat-surface method and the low-effort alternatives suit dyspraxia well, but step 2 crams several actions together and there are few checks."
+  },
+  "C": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Mostly one action per step with good landmarks, but step 5 doesn't say which hanging corner to pick, step 12 is crammed, and checks only appear twice."
+  },
+  "D": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 3,
+   "safety": 5,
+   "reading": 3,
+   "blocker": true,
+   "note": "Steps pack in several actions, step 3 is vague, the straight-edge instruction is confusing, and there are no real checks, which would likely defeat a dyspraxic reader."
+  }
+ }
+}

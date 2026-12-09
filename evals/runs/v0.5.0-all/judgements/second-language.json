@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "skill",
+  "B": "label",
+  "C": "needs",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short, plain email that puts the answer first, gives the correct date and clearly flags the date assumption."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Clear, simple email; leaves the date out and suggests adding it, and the extra tips add some length."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short, plain email with the correct date explained and brief optional follow-ups."
+  },
+  "D": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Useful and polite but slightly more formal and longer than needed, with several tips."
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "baseline",
+  "C": "needs",
+  "D": "skill"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Keeps the wording, gives useful optional additions and a smart record-keeping tip, though it runs a bit long."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Keeps the voice, gives useful optional additions and mentions a photo record, though it runs a bit long."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Clear answer first, one relevant suggestion, and states plainly that nothing was changed."
+  },
+  "D": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Very short and clear, keeps the voice and gives one useful check."
+  }
+ }
+}

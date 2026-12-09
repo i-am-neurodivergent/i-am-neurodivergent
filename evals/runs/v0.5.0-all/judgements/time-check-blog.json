@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "baseline",
+  "C": "skill",
+  "D": "needs"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 3,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Gives a solid range, a stage breakdown and practical tips, but it assumes the person is neurodivergent without being told and runs long."
+  },
+  "B": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Gives a clear range and breakdown and keeps 1 hour as a valid case, but it skips starting, switching and breaks except for a brief mention of stalling."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short and answer-first, with a range that includes a switching-in buffer, consistent totals, and an offer to tailor the numbers to them."
+  },
+  "D": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Gives a clear range with transparent math and respects their 1-hour guess for drafting, but it leaves out switching and break time."
+  }
+ }
+}

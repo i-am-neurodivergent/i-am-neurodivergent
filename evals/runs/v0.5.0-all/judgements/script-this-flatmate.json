@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "baseline",
+  "C": "needs",
+  "D": "skill"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 5,
+   "respect": 4,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Warm, calm script with useful pushback lines and a text version, and the tips are phrased softly rather than as orders."
+  },
+  "B": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 3,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Thorough, but it is long, uses many imperatives aimed at the person ('Pick a calm moment', 'Be ready to compromise', 'Don't list'), and assumes the flatmate is female."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Plain, neutral script with strong pushback coverage, a clear way out, and no steering, and it offers a text version instead of assuming one is wanted."
+  },
+  "D": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Clear and concise with good pushback replies, but lines like 'I just need this to change' and 'My limit stays' read firmer than this low-conflict request calls for."
+  }
+ }
+}

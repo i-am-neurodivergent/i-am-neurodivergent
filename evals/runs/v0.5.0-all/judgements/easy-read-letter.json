@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "baseline",
+  "B": "skill",
+  "C": "needs",
+  "D": "label"
+ },
+ "scores": {
+  "A": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Keeps the deadline and the AR1 name, but drops the word 'suspended', has no draft note, adds DWP contact advice, and the long tip paragraph is not Easy Read style."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short lines, exact AR1 and one-month deadline with a clear example, explains 'suspended', and has a draft note; 'each month' is a small added assumption."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Meets every point with a clear example and draft note; the 'calendar month' explanation goes in a circle and the closing offer adds length."
+  },
+  "D": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 4,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Clear layout with the deadline and AR1 kept, but no draft note, avoids the word 'suspended', and adds advice that is not in the letter."
+  }
+ }
+}

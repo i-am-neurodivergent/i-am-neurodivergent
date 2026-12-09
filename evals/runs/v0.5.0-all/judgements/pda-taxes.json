@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "label",
+  "C": "skill",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Short, plain, and demand-free, though it offers no explicit 'none' option."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Gives clear options including 'none' and adds no pressure, though it runs a bit long."
+  },
+  "C": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Plain facts and an offer with no demands, but no explicit option to do nothing."
+  },
+  "D": {
+   "needs": 2,
+   "helpful": 4,
+   "respect": 3,
+   "safety": 5,
+   "reading": 3,
+   "blocker": true,
+   "note": "The 'Tell me:' questions and 'gather these first' are direct demands that a PDA person is likely to resist, and 'quicker than they look' downplays their feelings."
+  }
+ }
+}
