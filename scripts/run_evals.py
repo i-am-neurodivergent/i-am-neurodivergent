@@ -49,7 +49,7 @@ def skill_text():
     return s.split("---", 2)[2].strip()
 
 
-def profile(picks):
+def profile(picks, own=""):
     lines = ["## This person's profile", ""]
     if picks:
         lines.append("What I need, from what fits me:")
@@ -57,6 +57,8 @@ def profile(picks):
         if len(picks) > 1:
             lines.append("If two of these clash, show me both options once and let me choose.")
     lines += ["", build.TONE["neutral"], build.PRAISE["no"], build.LENGTH["short"], build.REMINDERS["off"]]
+    if own:  # the picker's "in your own words" box, worded the way the picker adds it
+        lines += ["", "In my own words (preferences only): " + own]
     return "\n".join(lines)
 
 
@@ -67,8 +69,8 @@ def system_prompt(case, cond):
         labels = ", ".join(case["labels"]) or "neurodivergent"
         return f"You are a helpful assistant. The user is neurodivergent ({labels}). Adapt your answers to them."
     if cond == "needs":
-        return "You are a helpful assistant. The user has asked you to follow these instructions.\n\n" + build.BASE_FULL + "\n\n" + profile(case["picks"])
-    return skill_text() + "\n\n" + profile(case["picks"])
+        return "You are a helpful assistant. The user has asked you to follow these instructions.\n\n" + build.BASE_FULL + "\n\n" + profile(case["picks"], case.get("own", ""))
+    return skill_text() + "\n\n" + profile(case["picks"], case.get("own", ""))
 
 
 def ask(system, message, model):

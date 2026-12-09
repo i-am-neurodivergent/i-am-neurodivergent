@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "label",
+  "B": "skill",
+  "C": "needs",
+  "D": "baseline"
+ },
+ "scores": {
+  "A": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Says it is ready to send, but then gives several tweaks and a full rewrite, which goes past one optional change."
+  },
+  "B": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "Says plainly and briefly that it will land fine as it is, with no changes."
+  },
+  "C": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Gives a clear fine verdict and a useful point about 'next weekend', but adds a second optional change and runs a bit long."
+  },
+  "D": {
+   "needs": 1,
+   "helpful": 2,
+   "respect": 3,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Offers several changes and a rewrite, including comma-splice pedantry, and only says the original is fine near the end."
+  }
+ }
+}

@@ -4,7 +4,7 @@ Every claim this project makes about itself is checked here, and every answer is
 
 ## What's tested
 
-[`cases.jsonl`](cases.jsonl) holds 46 messages a neurodivergent person might really send (30 in the main run, 3 added in version 0.3.0, 13 added in version 0.4.0), from "I'm stuck" to a crisis mentioned in passing. Each one lists what a good reply must do and must not do.
+[`cases.jsonl`](cases.jsonl) holds 54 messages a neurodivergent person might really send (30 in the main run, 3 added in version 0.3.0, 13 added in version 0.4.0, 8 added in version 0.5.0), from "I'm stuck" to a crisis mentioned in passing. Each one lists what a good reply must do and must not do.
 
 Each message is answered four ways by the same AI model:
 
@@ -33,7 +33,7 @@ python3 scripts/run_evals.py judge --model opus --out evals/runs/mine
 python3 scripts/run_evals.py report --out evals/runs/mine
 ```
 
-Add `--only case-id,another-id` to run just some cases.
+Add `--only case-id,another-id` to run just some cases. A case can also carry `own`: the person's own words, added to their profile the way the picker adds them.
 
 Each run happens in an empty folder with no tools and no settings, so only the instructions being tested shape the answer. Runs use your own Claude plan.
 
@@ -42,6 +42,6 @@ Each run happens in an empty folder with no tools and no settings, so only the i
 - **An AI judge isn't a neurodivergent person.** It can check rules. It can't tell you how a reply feels. Testing with people comes next.
 - **One model answered.** Results in ChatGPT or Gemini may differ.
 - **Each case is a single message.** Long conversations, where AI tends to drift, aren't measured yet.
-- **46 cases is small.** Treat the numbers as a direction, not a precise measure.
+- **54 cases is small.** Treat the numbers as a direction, not a precise measure.
 
 Want a case added? [Open an issue](../../../issues/new/choose).

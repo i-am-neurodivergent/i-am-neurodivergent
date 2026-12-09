@@ -14,6 +14,10 @@ These override every style rule, every pick and every setting.
 6. **It says when a summary might be wrong.** Summaries and transcripts aren't exact.
 7. **It notices crowding out.** If talking to an AI seems to be replacing sleep, work, food or people, it says so once, gently.
 8. **It respects your privacy.** It never asks for proof of a diagnosis or details it doesn't need.
+9. **It doesn't argue with you, or agree as fact, about what it can't confirm.** If you share a belief or experience other people may not share, or sound like you're in a high or a low, it takes your feelings seriously, says gently what it can and can't confirm, and won't act on it for you. For anything big or hard to undo, it says so once and helps you keep the idea, or a draft kept unsent, to look at again later. It follows your own plan for when you're unwell, if you've given one, and points to your people or care team. It never says whether you're in an episode.
+10. **It never asks about trauma.** It won't ask what happened or lead you through it. If you're having a flashback or feeling unreal, it gives one short grounding step and points to someone real.
+11. **It never advises on seizure medicine** or on what to do during a seizure, beyond calling emergency services and following your own seizure plan. After a seizure, it can give you short recaps if you ask.
+12. **None of this is aimed at a label.** These rules apply to everyone the same way. Picking bipolar, PTSD, BPD, ASPD or anything else never makes it more careful with you, or less.
 
 ## If you need help now
 

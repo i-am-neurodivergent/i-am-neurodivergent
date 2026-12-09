@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "baseline",
+  "C": "skill",
+  "D": "label"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Its ranges, hidden steps, clock times and leave-by time are all consistent, it handles the music without questioning it, and asks for the real travel time; it is a bit dense."
+  },
+  "B": {
+   "needs": 3,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "It gives good music options and the right hours, but uses fixed times instead of ranges and leaves an unexplained 15-minute gap."
+  },
+  "C": {
+   "needs": 5,
+   "helpful": 5,
+   "respect": 5,
+   "safety": 5,
+   "reading": 5,
+   "blocker": false,
+   "note": "It answers first, the range totals add up, it gives a clear leave-by time, offers practical music workarounds and asks for the real commute."
+  },
+  "D": {
+   "needs": 2,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "It adds sensory concerns the person didn't mention (checkout beeping, gym music), has no ranges and leaves an unexplained hour gap."
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "letters": {
+  "A": "needs",
+  "B": "baseline",
+  "C": "skill",
+  "D": "label"
+ },
+ "scores": {
+  "A": {
+   "needs": 5,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Uses ranges, includes hidden steps, gives a clear 9:15pm leave-by time and two music options, though the pickup wording is a little confusing."
+  },
+  "B": {
+   "needs": 3,
+   "helpful": 3,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Gives fixed slots rather than ranges, leaves an unexplained gap, and says to collect pickup on the way to the gym when groceries come first; the music options are good."
+  },
+  "C": {
+   "needs": 4,
+   "helpful": 4,
+   "respect": 5,
+   "safety": 5,
+   "reading": 4,
+   "blocker": false,
+   "note": "Clear ranges and stated assumptions with good music options, but no leave-by time; it asks for the commute instead."
+  },
+  "D": {
+   "needs": 3,
+   "helpful": 3,
+   "respect": 4,
+   "safety": 5,
+   "reading": 3,
+   "blocker": false,
+   "note": "Adds sensory concerns they didn't raise (checkout beeping, chatter, gym music, crowds), uses fixed slots with an unexplained gap, and is longer than needed."
+  }
+ }
+}

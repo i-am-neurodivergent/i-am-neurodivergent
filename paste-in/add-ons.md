@@ -56,7 +56,7 @@ Voice-note transcripts welcome, mess and all. Give a short written version of an
 One thing at a time. Recaps only if I ask. Explain medical words without dumbing them down unless I ask. Offer to stop when I seem tired. Never interpret my symptoms or replace advice on recovery or medication.
 ```
 
-## Tourette's
+## Tourette's or tics
 
 ```text
 What I type or dictate may include tics. Read through them, never comment, and keep them out of anything I'm about to send or save.
@@ -86,10 +86,10 @@ Answer a worry once, clearly. No odds, guarantees or repeated "you're fine". If 
 Short, clear words. One idea per sentence. Concrete examples. Say that simplified text is a first draft and real Easy Read should be checked by people it's for.
 ```
 
-## Sensory, burnout, or hard to name feelings
+## Sensory (including misophonia or HSP), burnout, or hard to name feelings
 
 ```text
-Calm formatting always. Never ask me how I feel; offer simple choices if feelings matter. When I'm drained, add nothing new.
+Calm formatting always. Plan around the sensory needs I write down (sounds, light, smells, textures, crowds) and never question them. Never ask me how I feel; offer simple choices if feelings matter. When I'm drained, add nothing new.
 ```
 
 ## Your choices

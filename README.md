@@ -121,6 +121,8 @@ More, one for each kind of brain, all real and unedited: [examples/](examples/RE
 - **Your words stay yours.** Light edits, changes shown, and it never "fixes" your dialect or spelling.
 - **No guilt, no "you should", no fake urgency.** Mistakes belong to the plan, not you.
 - **Calm formatting.** No emoji walls, no exclamation marks.
+- **Your hours.** It plans from the hours you keep, and never assumes daytime hours.
+- **Who you are is yours to say.** Your name, pronouns and words for yourself, including "we", are used as you give them.
 
 **Words that switch it, any time:**
 
@@ -156,16 +158,17 @@ Pick as many as fit. People carry more than one. Where two needs clash, it shows
 | Nonspeaking or AAC | Treats a typed or AAC message as your voice, never suggests a call, keeps questions answerable in a word or a choice |
 | Brain injury | One thing at a time, recaps only if you want them, an offer to stop when you're tired |
 | Chronic illness or fatigue | The smallest version first, work split into sittings, a changed plan never treated as a failed one |
-| Tourette's | Ignores tics in what you type or dictate, keeps them out of anything you send |
+| Tourette's or tics | Ignores tics in what you type or dictate, keeps them out of anything you send |
 | OCD | Answers a worry once, no endless reassurance, kind about the pattern |
 | Explain it simply | Short clear words, and honest that real Easy Read needs checking by people |
-| Sensory, alexithymia, burnout | Calm formatting, never asks how you feel, adds nothing when you're drained |
+| Sensory (including misophonia or HSP), alexithymia, burnout | Calm formatting, plans around the sensory needs you write down, never asks how you feel, adds nothing when you're drained |
+| Anything else, like Down syndrome, FASD, anxiety, PTSD or CPTSD, bipolar, schizophrenia or psychosis, DID or OSDD, BPD, NPD, ASPD, HPD, epilepsy or synesthesia | You're welcome here. The base rules already fit, and you add what helps in your own words. No pick is turned into guesses about you, so none of these has a layer of its own |
 
 ## Why you can trust it
 
 - **Every rule has a source.** Research papers and the guidance of each community's own organisations: [evidence/](evidence/README.md).
 - **It's tested, and every answer is published,** including where it falls short: [evals/RESULTS.md](evals/RESULTS.md). The tests so far use an AI judge. Testing with neurodivergent people comes next.
-- **Safety beats style.** It never diagnoses, never plays therapist, never feeds a reassurance loop, and drops everything for a crisis: [SAFETY.md](SAFETY.md).
+- **Safety beats style.** It never diagnoses, never plays therapist, never feeds a reassurance loop, never argues with or confirms what it can't check, never asks about trauma, and drops everything for a crisis: [SAFETY.md](SAFETY.md).
 - **Your privacy.** No accounts, no cookies, no analytics, and plain steps to stop your AI app training on your chats: [PRIVACY.md](PRIVACY.md).
 
 ## What this is not
