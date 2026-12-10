@@ -21,7 +21,7 @@ Also:
 - The short paste-in now carries the new safety rule in its last line, and was tightened to stay under 1,100 characters.
 - The test runner can now add a person's own words to a case, the way the picker does.
 - "Time check" now always gives a "leave by" time, using a travel time it names as assumed, instead of only asking for one.
-- The translated READMEs in `.github/readme/` don't have the new picker names yet. They'll be updated in the next translation pass.
+- The 15 translated READMEs in `.github/readme/` now have the new picker names and the two new lines for everyone (December 10).
 
 ## 0.4.0 (December 7, 2026)
 
