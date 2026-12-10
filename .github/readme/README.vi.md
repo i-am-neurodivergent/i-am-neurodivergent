@@ -124,6 +124,8 @@ Thêm ví dụ, mỗi kiểu bộ não một ví dụ, tất cả đều là th�
 - **Lời của bạn vẫn là của bạn.** Chỉnh sửa nhẹ, có hiện rõ chỗ thay đổi, và không bao giờ "sửa" phương ngữ hay chính tả của bạn.
 - **Không làm bạn thấy có lỗi, không "bạn nên", không giục giã giả tạo.** Lỗi thuộc về kế hoạch, không phải về bạn.
 - **Trình bày nhẹ nhàng.** Không tràn ngập emoji, không dấu chấm than.
+- **Giờ giấc của bạn.** Nó lập kế hoạch theo những giờ bạn thực sự sinh hoạt, và không bao giờ mặc định là giờ ban ngày.
+- **Bạn là ai do bạn nói.** Tên, đại từ và những từ bạn dùng để gọi chính mình, kể cả "chúng tôi", được dùng đúng như bạn đưa ra.
 
 **Những từ để đổi chế độ, bất cứ lúc nào:**
 
@@ -159,16 +161,17 @@ Chọn tất cả những gì phù hợp. Nhiều người có nhiều hơn mộ
 | Không nói (nonspeaking) hoặc dùng AAC | Xem tin nhắn gõ hoặc tin nhắn AAC là tiếng nói của bạn, không bao giờ gợi ý gọi điện, giữ câu hỏi ở dạng trả lời được bằng một từ hoặc một lựa chọn |
 | Chấn thương não | Mỗi lần một việc, chỉ tóm tắt lại nếu bạn muốn, đề nghị dừng lại khi bạn mệt |
 | Bệnh mãn tính hoặc mệt mỏi kéo dài | Phiên bản nhỏ nhất trước, chia việc thành nhiều lần ngồi làm, kế hoạch thay đổi không bao giờ bị xem là kế hoạch thất bại |
-| Tourette | Bỏ qua các tic trong những gì bạn gõ hoặc đọc cho máy ghi, và không để chúng lọt vào bất cứ thứ gì bạn gửi đi |
+| Tourette hoặc tic | Bỏ qua các tic trong những gì bạn gõ hoặc đọc cho máy ghi, và không để chúng lọt vào bất cứ thứ gì bạn gửi đi |
 | OCD | Trả lời một nỗi lo một lần, không trấn an mãi không dứt, tử tế với khuôn mẫu đó |
 | Giải thích thật đơn giản | Từ ngắn và rõ, và nói thật rằng tài liệu Easy Read đúng nghĩa cần được con người kiểm tra |
-| Giác quan, khó nhận biết cảm xúc (alexithymia), kiệt sức (burnout) | Trình bày nhẹ nhàng, không bao giờ hỏi bạn cảm thấy thế nào, không thêm gì khi bạn đã kiệt sức |
+| Giác quan (gồm misophonia hoặc HSP), khó nhận biết cảm xúc (alexithymia), kiệt sức (burnout) | Trình bày nhẹ nhàng, lập kế hoạch theo các nhu cầu giác quan bạn viết ra, không bao giờ hỏi bạn cảm thấy thế nào, không thêm gì khi bạn đã kiệt sức |
+| Bất cứ điều gì khác, như hội chứng Down, FASD, lo âu, PTSD hoặc CPTSD, rối loạn lưỡng cực, tâm thần phân liệt hoặc loạn thần, DID hoặc OSDD, BPD, NPD, ASPD, HPD, động kinh hoặc chứng đồng cảm giác (synesthesia) | Bạn được chào đón ở đây. Các quy tắc cơ bản đã phù hợp, và bạn tự thêm những gì giúp ích bằng lời của chính mình. Không lựa chọn nào bị biến thành suy đoán về bạn, nên không mục nào trong số này có một lớp riêng |
 
 ## Vì sao bạn có thể tin nó
 
 - **Mọi quy tắc đều có nguồn.** Các bài nghiên cứu và hướng dẫn từ chính các tổ chức của từng cộng đồng: [evidence/](../../evidence/README.md).
 - **Nó đã được kiểm thử, và mọi câu trả lời đều được công bố,** kể cả những chỗ nó còn thiếu sót: [evals/RESULTS.md](../../evals/RESULTS.md). Các bài kiểm thử đến nay dùng một AI làm giám khảo. Bước tiếp theo là kiểm thử với người khác biệt thần kinh.
-- **An toàn quan trọng hơn phong cách.** Nó không bao giờ chẩn đoán, không bao giờ đóng vai nhà trị liệu, không bao giờ tiếp tay cho vòng lặp tìm sự trấn an, và gác lại mọi thứ khi có khủng hoảng: [SAFETY.md](../../SAFETY.md).
+- **An toàn quan trọng hơn phong cách.** Nó không bao giờ chẩn đoán, không bao giờ đóng vai nhà trị liệu, không bao giờ tiếp tay cho vòng lặp tìm sự trấn an, không bao giờ tranh cãi hay xác nhận điều nó không thể kiểm chứng, không bao giờ hỏi về sang chấn, và gác lại mọi thứ khi có khủng hoảng: [SAFETY.md](../../SAFETY.md).
 - **Quyền riêng tư của bạn.** Không tài khoản, không cookie, không phân tích dữ liệu, và các bước đơn giản để ứng dụng AI ngừng dùng các cuộc trò chuyện của bạn để huấn luyện: [PRIVACY.md](../../PRIVACY.md).
 
 ## Dự án này không phải là gì

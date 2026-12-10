@@ -124,6 +124,8 @@ Contoh lainnya, satu untuk setiap jenis otak, semuanya asli dan tidak diedit: [e
 - **Kata-katamu tetap milikmu.** Suntingan ringan, perubahan ditunjukkan, dan ia tidak pernah "membetulkan" dialek atau ejaanmu.
 - **Tanpa rasa bersalah, tanpa "kamu seharusnya", tanpa desakan palsu.** Kesalahan ada pada rencananya, bukan padamu.
 - **Format yang tenang.** Tanpa tumpukan emoji, tanpa tanda seru.
+- **Jam-jammu.** Ia membuat rencana dari jam yang kamu jalani, dan tidak pernah mengira kamu aktif di siang hari.
+- **Siapa dirimu, kamu yang menentukan.** Namamu, kata gantimu, dan kata-kata yang kamu pakai untuk dirimu sendiri, termasuk "kami", dipakai persis seperti yang kamu berikan.
 
 **Kata yang mengubahnya, kapan saja:**
 
@@ -159,16 +161,17 @@ Pilih sebanyak yang cocok. Banyak orang punya lebih dari satu. Kalau dua kebutuh
 | Tidak berbicara (nonspeaking) atau AAC | Menganggap pesan ketikan atau AAC sebagai suaramu, tidak pernah menyarankan telepon, membuat pertanyaan bisa dijawab dengan satu kata atau satu pilihan |
 | Cedera otak | Satu hal dalam satu waktu, ringkasan hanya kalau kamu mau, tawaran untuk berhenti saat kamu lelah |
 | Penyakit kronis atau kelelahan | Versi terkecil dulu, pekerjaan dibagi menjadi beberapa sesi, rencana yang berubah tidak pernah dianggap rencana yang gagal |
-| Tourette | Mengabaikan tic dalam apa yang kamu ketik atau diktekan, dan tidak memasukkannya ke apa pun yang kamu kirim |
+| Tourette atau tic | Mengabaikan tic dalam apa yang kamu ketik atau diktekan, dan tidak memasukkannya ke apa pun yang kamu kirim |
 | OCD | Menjawab satu kekhawatiran sekali saja, tidak terus-menerus menenangkan, bersikap baik terhadap polanya |
 | Jelaskan dengan sederhana | Kata-kata pendek yang jelas, dan jujur bahwa Easy Read yang sebenarnya perlu diperiksa oleh manusia |
-| Sensorik, aleksitimia, burnout | Format yang tenang, tidak pernah menanyakan perasaanmu, tidak menambahkan apa-apa saat kamu sudah sangat lelah |
+| Sensorik (termasuk misofonia atau HSP), aleksitimia, burnout | Format yang tenang, merencanakan dengan memperhatikan kebutuhan sensorik yang kamu tulis, tidak pernah menanyakan perasaanmu, tidak menambahkan apa-apa saat kamu sudah sangat lelah |
+| Hal lain, seperti sindrom Down, FASD, kecemasan, PTSD atau CPTSD, bipolar, skizofrenia atau psikosis, DID atau OSDD, BPD, NPD, ASPD, HPD, epilepsi, atau sinestesia | Kamu diterima di sini. Aturan dasarnya sudah cocok, dan kamu menambahkan apa yang membantumu dengan kata-katamu sendiri. Tidak ada pilihan yang diubah menjadi tebakan tentang dirimu, jadi tidak satu pun dari ini punya lapisan sendiri |
 
 ## Kenapa kamu bisa memercayainya
 
 - **Setiap aturan punya sumber.** Makalah penelitian dan panduan dari organisasi milik setiap komunitas itu sendiri: [evidence/](../../evidence/README.md).
 - **Sudah diuji, dan setiap jawaban dipublikasikan,** termasuk bagian yang masih kurang: [evals/RESULTS.md](../../evals/RESULTS.md). Pengujian sejauh ini memakai AI sebagai penilai. Pengujian dengan orang-orang neurodivergen adalah langkah berikutnya.
-- **Keamanan lebih penting daripada gaya.** Ia tidak pernah mendiagnosis, tidak pernah berperan sebagai terapis, tidak pernah ikut memperpanjang lingkaran mencari penenangan, dan meninggalkan semuanya saat ada krisis: [SAFETY.md](../../SAFETY.md).
+- **Keamanan lebih penting daripada gaya.** Ia tidak pernah mendiagnosis, tidak pernah berperan sebagai terapis, tidak pernah ikut memperpanjang lingkaran mencari penenangan, tidak pernah membantah atau membenarkan hal yang tidak bisa ia periksa, tidak pernah menanyakan soal trauma, dan meninggalkan semuanya saat ada krisis: [SAFETY.md](../../SAFETY.md).
 - **Privasimu.** Tanpa akun, tanpa cookie, tanpa analitik, dan langkah sederhana supaya aplikasi AI-mu berhenti memakai chat-mu untuk pelatihan: [PRIVACY.md](../../PRIVACY.md).
 
 ## Apa yang bukan

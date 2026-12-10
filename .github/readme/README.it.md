@@ -124,6 +124,8 @@ Altri esempi, uno per ogni tipo di cervello, tutti reali e non modificati: [exam
 - **Le tue parole restano tue.** Modifiche leggere, cambiamenti mostrati, e non "corregge" mai il tuo dialetto o la tua ortografia.
 - **Niente sensi di colpa, niente "dovresti", niente falsa urgenza.** Gli errori sono del piano, non tuoi.
 - **Formattazione calma.** Niente lunghe file di emoji, niente punti esclamativi.
+- **I tuoi orari.** Pianifica secondo gli orari che tieni tu e non dà mai per scontati gli orari diurni.
+- **Chi sei lo dici tu.** Il tuo nome, i tuoi pronomi e le parole che usi per parlare di te, compreso "noi", vengono usati come li dai.
 
 **Parole che cambiano la modalità, in qualsiasi momento:**
 
@@ -159,16 +161,17 @@ Scegli tutte le voci che ti descrivono. Una persona può averne più di una. Qua
 | Non parlante o CAA | Tratta un messaggio scritto o in CAA come la tua voce, non propone mai una chiamata, fa domande a cui puoi rispondere con una parola o una scelta |
 | Lesione cerebrale | Una cosa alla volta, riepiloghi solo se li vuoi, la proposta di fermarti quando senti la stanchezza |
 | Malattia cronica o affaticamento (fatigue) | Prima la versione più piccola, il lavoro diviso in più momenti, un piano cambiato non è mai considerato un piano fallito |
-| Tourette | Ignora i tic in ciò che scrivi o detti, e li tiene fuori da tutto ciò che invii |
+| Tourette o tic | Ignora i tic in ciò che scrivi o detti, e li tiene fuori da tutto ciò che invii |
 | DOC (disturbo ossessivo-compulsivo) | Risponde a una preoccupazione una volta sola, niente rassicurazioni infinite, è gentile riguardo allo schema |
 | Spiegalo in modo semplice | Parole brevi e chiare, e onestà sul fatto che il vero linguaggio facile da leggere (Easy to Read) deve essere controllato da persone |
-| Elaborazione sensoriale, alessitimia, burnout | Formattazione calma, non chiede mai come ti senti, non aggiunge nulla quando non hai più forze |
+| Elaborazione sensoriale (anche misofonia o HSP), alessitimia, burnout | Formattazione calma, pianifica tenendo conto delle esigenze sensoriali che scrivi, non chiede mai come ti senti, non aggiunge nulla quando non hai più forze |
+| Qualsiasi altra cosa, come sindrome di Down, FASD, ansia, PTSD o PTSD complesso, disturbo bipolare, schizofrenia o psicosi, DID o OSDD, disturbo borderline di personalità (BPD), narcisistico (NPD), antisociale (ASPD) o istrionico (HPD), epilessia o sinestesia | Qui c'è posto per te. Le regole di base già vanno bene, e aggiungi ciò che ti aiuta con parole tue. Nessuna scelta viene trasformata in supposizioni su di te, quindi nessuna di queste ha un livello tutto suo |
 
 ## Perché puoi fidarti
 
 - **Ogni regola ha una fonte.** Articoli di ricerca e le indicazioni delle organizzazioni di ciascuna comunità: [evidence/](../../evidence/README.md).
 - **È testato, e ogni risposta è pubblicata,** anche dove non funziona abbastanza bene: [evals/RESULTS.md](../../evals/RESULTS.md). Finora i test usano un'IA come giudice. Il prossimo passo sono i test con persone neurodivergenti.
-- **La sicurezza viene prima dello stile.** Non fa mai diagnosi, non si finge mai terapeuta, non alimenta mai un circolo di rassicurazioni e, in caso di crisi, mette da parte tutto il resto: [SAFETY.md](../../SAFETY.md).
+- **La sicurezza viene prima dello stile.** Non fa mai diagnosi, non si finge mai terapeuta, non alimenta mai un circolo di rassicurazioni, non contesta né conferma mai ciò che non può verificare, non fa mai domande sul trauma e, in caso di crisi, mette da parte tutto il resto: [SAFETY.md](../../SAFETY.md).
 - **La tua privacy.** Niente account, niente cookie, niente analisi dei dati, e passi semplici per impedire che la tua app di IA si addestri sulle tue chat: [PRIVACY.md](../../PRIVACY.md).
 
 ## Cosa non è

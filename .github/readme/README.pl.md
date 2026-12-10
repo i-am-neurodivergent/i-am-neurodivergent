@@ -124,6 +124,8 @@ Więcej przykładów, po jednym dla każdego rodzaju mózgu, wszystkie prawdziwe
 - **Twoje słowa zostają twoje.** Drobne poprawki, widoczne zmiany i nigdy nie „poprawia” twojego dialektu ani pisowni.
 - **Bez poczucia winy, bez „powinno się”, bez sztucznej presji czasu.** Błąd to sprawa planu, nie twoja.
 - **Spokojne formatowanie.** Bez rzędów emoji, bez wykrzykników.
+- **Twoje godziny.** Planuje według godzin, w których naprawdę żyjesz, i nigdy nie zakłada, że działasz w ciągu dnia.
+- **Kim jesteś, mówisz ty.** Twoje imię, zaimki i słowa, których używasz o sobie, także „my”, są używane tak, jak je podajesz.
 
 **Słowa, które w każdej chwili zmieniają tryb:**
 
@@ -159,16 +161,17 @@ Wybierz tyle, ile pasuje. Jedna osoba może mieć więcej niż jedno. Gdy dwie p
 | Osoba niemówiąca lub AAC | Traktuje wiadomość pisaną lub z AAC jako twój głos, nigdy nie proponuje rozmowy telefonicznej, zadaje pytania, na które można odpowiedzieć jednym słowem lub wyborem |
 | Uraz mózgu | Jedna rzecz naraz, podsumowania tylko, jeśli chcesz, propozycja przerwy, gdy brakuje ci sił |
 | Choroba przewlekła lub przewlekłe zmęczenie | Najpierw najmniejsza wersja, praca podzielona na kilka podejść, zmieniony plan nigdy nie jest traktowany jak nieudany |
-| Zespół Tourette'a | Pomija tiki w tym, co piszesz lub dyktujesz, i nie przenosi ich do niczego, co wysyłasz |
+| Zespół Tourette'a lub tiki | Pomija tiki w tym, co piszesz lub dyktujesz, i nie przenosi ich do niczego, co wysyłasz |
 | OCD (zaburzenie obsesyjno-kompulsyjne) | Odpowiada na obawę raz, bez niekończącego się uspokajania, życzliwie podchodzi do tego schematu |
 | Wytłumacz prosto | Krótkie, jasne słowa i szczera informacja, że prawdziwy tekst łatwy do czytania (ETR) muszą sprawdzić ludzie |
-| Wrażliwość sensoryczna, aleksytymia, wypalenie | Spokojne formatowanie, nigdy nie pyta, jak się czujesz, nic nie dodaje, gdy nie masz już sił |
+| Wrażliwość sensoryczna (także mizofonia lub HSP), aleksytymia, wypalenie | Spokojne formatowanie, planuje z uwzględnieniem potrzeb sensorycznych, które zapiszesz, nigdy nie pyta, jak się czujesz, nic nie dodaje, gdy nie masz już sił |
+| Cokolwiek innego, na przykład zespół Downa, FASD, zaburzenia lękowe, PTSD lub złożone PTSD (CPTSD), choroba afektywna dwubiegunowa, schizofrenia lub psychoza, DID lub OSDD, zaburzenie osobowości typu borderline (BPD), narcystyczne (NPD), dyssocjalne (ASPD) lub histrioniczne (HPD), padaczka lub synestezja | Jest tu dla ciebie miejsce. Podstawowe zasady już pasują, a ty dodajesz to, co ci pomaga, własnymi słowami. Żaden wybór nie zamienia się w domysły na twój temat, więc żadne z tych nie ma własnej warstwy |
 
 ## Dlaczego możesz temu ufać
 
 - **Każda zasada ma źródło.** Prace naukowe i wytyczne organizacji, które prowadzi sama dana społeczność: [evidence/](../../evidence/README.md).
 - **Projekt jest testowany, a każda odpowiedź jest opublikowana,** także tam, gdzie wypada słabo: [evals/RESULTS.md](../../evals/RESULTS.md). Do tej pory odpowiedzi w testach oceniała AI. Następny krok to testy z udziałem osób neuroatypowych.
-- **Bezpieczeństwo jest ważniejsze niż styl.** Nigdy nie stawia diagnozy, nigdy nie prowadzi terapii, nigdy nie podtrzymuje pętli uspokajania i w razie kryzysu odkłada wszystko inne: [SAFETY.md](../../SAFETY.md).
+- **Bezpieczeństwo jest ważniejsze niż styl.** Nigdy nie stawia diagnozy, nigdy nie prowadzi terapii, nigdy nie podtrzymuje pętli uspokajania, nigdy nie spiera się z tym, czego nie może sprawdzić, ani tego nie potwierdza, nigdy nie pyta o traumę i w razie kryzysu odkłada wszystko inne: [SAFETY.md](../../SAFETY.md).
 - **Twoja prywatność.** Bez kont, bez plików cookie, bez analityki i proste kroki, żeby twoja aplikacja AI nie uczyła się na twoich czatach: [PRIVACY.md](../../PRIVACY.md).
 
 ## Czym to nie jest

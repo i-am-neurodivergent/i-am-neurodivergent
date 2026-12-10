@@ -124,6 +124,8 @@ Marami pa, isa para sa bawat uri ng utak, lahat totoo at hindi in-edit: [example
 - **Sa iyo pa rin ang mga salita mo.** Magaang edit, ipinapakita ang mga binago, at hindi nito kailanman "inaayos" ang dialect o spelling mo.
 - **Walang guilt, walang "dapat mong", walang pekeng pagmamadali.** Ang mga pagkakamali ay sa plano, hindi sa iyo.
 - **Kalmadong formatting.** Walang pader ng emoji, walang tandang padamdam.
+- **Ang oras mo.** Nagpaplano ito ayon sa oras na sinusunod mo, at hindi kailanman nag-aassume ng oras ng araw.
+- **Ikaw ang nagsasabi kung sino ka.** Ginagamit ang pangalan mo, mga panghalip mo, at mga salita mo para sa sarili mo, pati ang "kami", ayon sa ibinibigay mo.
 
 **Mga salitang nagpapalit nito, kahit kailan:**
 
@@ -159,16 +161,17 @@ Pumili ng kahit ilan na tugma. Madalas, higit sa isa ang dala ng isang tao. Kapa
 | Nonspeaking o AAC | Itinuturing ang na-type o AAC na mensahe bilang boses mo, hindi kailanman nagmumungkahi ng tawag, pinananatiling masasagot ang mga tanong sa isang salita o isang pagpili |
 | Pinsala sa utak | Isang bagay sa bawat pagkakataon, recap lang kung gusto mo, alok na huminto kapag pagod ka |
 | Chronic illness o matagal na pagkapagod | Ang pinakamaliit na bersyon muna, hinahati ang trabaho sa ilang upuan, hindi kailanman itinuturing na bigo ang planong nagbago |
-| Tourette's | Hindi pinapansin ang tics sa tina-type o dini-dictate mo, at hindi isinasama ang mga ito sa anumang ipapadala mo |
+| Tourette's o tics | Hindi pinapansin ang tics sa tina-type o dini-dictate mo, at hindi isinasama ang mga ito sa anumang ipapadala mo |
 | OCD | Isang beses lang sinasagot ang isang alalahanin, hindi paulit-ulit na nagpapanatag ng loob, mabait tungkol sa pattern |
 | Ipaliwanag nang simple | Maikli at malinaw na salita, at tapat na kailangan pa ring i-check ng mga tao ang totoong Easy Read |
-| Sensory, alexithymia, burnout | Kalmadong formatting, hindi kailanman nagtatanong kung ano ang nararamdaman mo, walang idinadagdag kapag ubos na ubos ka na |
+| Sensory (kasama ang misophonia o HSP), alexithymia, burnout | Kalmadong formatting, nagpaplano ayon sa mga sensory na pangangailangang isinusulat mo, hindi kailanman nagtatanong kung ano ang nararamdaman mo, walang idinadagdag kapag ubos na ubos ka na |
+| Iba pa, tulad ng Down syndrome, FASD, anxiety, PTSD o CPTSD, bipolar, schizophrenia o psychosis, DID o OSDD, BPD, NPD, ASPD, HPD, epilepsy, o synesthesia | Welcome ka rito. Akma na ang mga pangunahing patakaran, at idinadagdag mo ang makakatulong sa iyo gamit ang sarili mong mga salita. Walang pinipili na ginagawang hula tungkol sa iyo, kaya wala sa mga ito ang may sariling layer |
 
 ## Bakit mo ito mapagkakatiwalaan
 
 - **May pinagmulan ang bawat patakaran.** Mga research paper at gabay mula sa sariling mga organisasyon ng bawat komunidad: [evidence/](../../evidence/README.md).
 - **Nasubukan na ito, at nakalathala ang bawat sagot,** pati kung saan ito kulang: [evals/RESULTS.md](../../evals/RESULTS.md). Sa ngayon, AI ang humahatol sa mga test. Susunod ang pag-test kasama ang mga taong neurodivergent.
-- **Mas mahalaga ang kaligtasan kaysa sa estilo.** Hindi ito kailanman nagda-diagnose, hindi nagpapanggap na therapist, hindi nagpapalala sa paulit-ulit na paghahanap ng kasiguruhan, at iniiwan ang lahat kapag may krisis: [SAFETY.md](../../SAFETY.md).
+- **Mas mahalaga ang kaligtasan kaysa sa estilo.** Hindi ito kailanman nagda-diagnose, hindi nagpapanggap na therapist, hindi nagpapalala sa paulit-ulit na paghahanap ng kasiguruhan, hindi kumokontra o nagkukumpirma sa hindi nito masusuri, hindi nagtatanong tungkol sa trauma, at iniiwan ang lahat kapag may krisis: [SAFETY.md](../../SAFETY.md).
 - **Ang privacy mo.** Walang account, walang cookies, walang analytics, at simpleng mga hakbang para hindi na gamitin ng AI app mo ang mga chat mo sa training: [PRIVACY.md](../../PRIVACY.md).
 
 ## Ano ang hindi ito

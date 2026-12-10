@@ -124,6 +124,8 @@ Más ejemplos, uno por cada tipo de cerebro, todos reales y sin editar: [example
 - **Tus palabras siguen siendo tuyas.** Cambios pequeños, siempre a la vista, y nunca "corrige" tu dialecto ni tu ortografía.
 - **Sin culpa, sin "deberías", sin falsa urgencia.** Los errores son del plan, no tuyos.
 - **Formato tranquilo.** Sin muros de emojis, sin signos de exclamación.
+- **Tus horarios.** Planifica con las horas que tú llevas y nunca da por hecho un horario de día.
+- **Quién eres lo dices tú.** Tu nombre, tus pronombres y tus palabras para hablar de ti, incluido "nosotros", se usan tal como los das.
 
 **Palabras que lo cambian, en cualquier momento:**
 
@@ -159,16 +161,17 @@ Elige todas las que encajen. Muchas personas tienen más de una. Si dos necesida
 | No hablante o CAA | Trata un mensaje escrito o con CAA como tu voz, nunca sugiere una llamada, hace preguntas que se pueden responder con una palabra o eligiendo una opción |
 | Lesión cerebral | Una cosa a la vez, resúmenes solo si los quieres, y la opción de parar cuando te cansas |
 | Enfermedad crónica o fatiga | Primero la versión más pequeña, el trabajo dividido en varias sesiones, y un plan cambiado nunca se trata como un plan fallido |
-| Tourette | Ignora los tics en lo que escribes o dictas, y los deja fuera de todo lo que envías |
+| Tourette o tics | Ignora los tics en lo que escribes o dictas, y los deja fuera de todo lo que envías |
 | TOC | Responde a una preocupación una sola vez, sin tranquilizarte sin fin, con amabilidad hacia el patrón |
 | Explícalo de forma sencilla | Palabras cortas y claras, y honestidad: la Lectura Fácil de verdad necesita que la revisen personas |
-| Sensorial, alexitimia, burnout | Formato tranquilo, nunca te pregunta cómo te sientes, no añade nada cuando no te quedan fuerzas |
+| Sensorial (incluida la misofonía o la PAS), alexitimia, burnout | Formato tranquilo, planifica según las necesidades sensoriales que tú escribas, nunca te pregunta cómo te sientes, no añade nada cuando no te quedan fuerzas |
+| Cualquier otra cosa, como síndrome de Down, TEAF, ansiedad, TEPT o TEPT complejo, trastorno bipolar, esquizofrenia o psicosis, TID u OSDD, trastorno límite de la personalidad (TLP), narcisista (TNP), antisocial (TAP) o histriónico (THP), epilepsia o sinestesia | Aquí hay sitio para ti. Las reglas básicas ya encajan, y tú añades lo que te ayuda con tus propias palabras. Ninguna elección se convierte en suposiciones sobre ti, así que ninguna de estas tiene una capa propia |
 
 ## Por qué puedes confiar en él
 
 - **Cada regla tiene una fuente.** Artículos de investigación y las guías de las propias organizaciones de cada comunidad: [evidence/](../../evidence/README.md).
 - **Está probado, y cada respuesta está publicada,** también donde se queda corto: [evals/RESULTS.md](../../evals/RESULTS.md). Hasta ahora, las pruebas usan una IA como juez. Lo siguiente son las pruebas con personas neurodivergentes.
-- **La seguridad va antes que el estilo.** Nunca diagnostica, nunca hace de terapeuta, nunca alimenta un ciclo de pedir tranquilidad, y lo deja todo ante una crisis: [SAFETY.md](../../SAFETY.md).
+- **La seguridad va antes que el estilo.** Nunca diagnostica, nunca hace de terapeuta, nunca alimenta un ciclo de pedir tranquilidad, nunca discute ni confirma lo que no puede comprobar, nunca pregunta por el trauma, y lo deja todo ante una crisis: [SAFETY.md](../../SAFETY.md).
 - **Tu privacidad.** Sin cuentas, sin cookies, sin analíticas, y pasos claros para que tu app de IA no se entrene con tus chats: [PRIVACY.md](../../PRIVACY.md).
 
 ## Lo que esto no es

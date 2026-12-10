@@ -124,6 +124,8 @@ Mehr Beispiele, eins für jede Art von Gehirn, alle echt und unbearbeitet: [exam
 - **Deine Worte bleiben deine.** Kleine Änderungen, die Änderungen werden gezeigt, und es „korrigiert“ nie deinen Dialekt oder deine Rechtschreibung.
 - **Keine Schuldgefühle, kein „du solltest“, keine falsche Dringlichkeit.** Fehler liegen am Plan, nicht an dir.
 - **Ruhige Formatierung.** Keine langen Emoji-Reihen, keine Ausrufezeichen.
+- **Deine Stunden.** Es plant nach deinen Zeiten und geht nie von Tagesstunden aus.
+- **Wer du bist, bestimmst du.** Dein Name, deine Pronomen und deine Worte für dich selbst, auch „wir“, werden so verwendet, wie du sie angibst.
 
 **Wörter, die es umschalten, jederzeit:**
 
@@ -159,16 +161,17 @@ Wähle so viele, wie passen. Ein Mensch kann mehr als eins haben. Wenn sich zwei
 | Nicht sprechend oder Unterstützte Kommunikation (UK) | Behandelt eine getippte Nachricht oder eine Nachricht mit UK als deine Stimme, schlägt nie einen Anruf vor, stellt Fragen so, dass du sie mit einem Wort oder einer Auswahl beantworten kannst |
 | Hirnverletzung | Eins nach dem anderen, Zusammenfassungen nur, wenn du sie willst, das Angebot aufzuhören, wenn du müde bist |
 | Chronische Krankheit oder Erschöpfung (Fatigue) | Zuerst die kleinste Version, Arbeit in mehrere Etappen aufgeteilt, ein geänderter Plan gilt nie als gescheiterter Plan |
-| Tourette | Ignoriert Tics in dem, was du tippst oder diktierst, und lässt sie aus allem heraus, was du verschickst |
+| Tourette oder Tics | Ignoriert Tics in dem, was du tippst oder diktierst, und lässt sie aus allem heraus, was du verschickst |
 | Zwangsstörung (OCD) | Beantwortet eine Sorge einmal, keine endlose Beruhigung, geht freundlich mit dem Muster um |
 | Einfach erklären | Kurze, klare Wörter, und ehrlich darüber, dass echte Leichte Sprache von Menschen geprüft werden muss |
-| Sinneswahrnehmung, Alexithymie, Burnout | Ruhige Formatierung, fragt nie, wie du dich fühlst, fügt nichts hinzu, wenn du keine Kraft mehr hast |
+| Sinneswahrnehmung (auch Misophonie oder HSP), Alexithymie, Burnout | Ruhige Formatierung, plant mit den Sinnesbedürfnissen, die du aufschreibst, fragt nie, wie du dich fühlst, fügt nichts hinzu, wenn du keine Kraft mehr hast |
+| Alles andere, zum Beispiel Down-Syndrom, FASD, Angststörungen, PTBS oder KPTBS, bipolare Störung, Schizophrenie oder Psychose, DIS oder OSDD, Borderline-Persönlichkeitsstörung (BPS), narzisstische Persönlichkeitsstörung (NPS), dissoziale Persönlichkeitsstörung (DPS), histrionische Persönlichkeitsstörung (HPS), Epilepsie oder Synästhesie | Du bist hier willkommen. Die Grundregeln passen schon, und du ergänzt, was dir hilft, in deinen eigenen Worten. Keine Auswahl wird zu Vermutungen über dich, deshalb hat keine davon eine eigene Schicht |
 
 ## Warum du dem Projekt vertrauen kannst
 
 - **Jede Regel hat eine Quelle.** Forschungsarbeiten und die Empfehlungen von Organisationen der jeweiligen Community selbst: [evidence/](../../evidence/README.md).
 - **Es ist getestet, und jede Antwort ist veröffentlicht,** auch dort, wo es nicht gut genug ist: [evals/RESULTS.md](../../evals/RESULTS.md). Bei den bisherigen Tests bewertet eine KI die Antworten. Als Nächstes kommen Tests mit neurodivergenten Menschen.
-- **Sicherheit geht vor Stil.** Es stellt nie Diagnosen, tut nie so, als wäre es eine Therapie, unterstützt nie eine Schleife, in der du immer wieder Beruhigung suchst, und bei einer Krise tritt alles andere zurück: [SAFETY.md](../../SAFETY.md).
+- **Sicherheit geht vor Stil.** Es stellt nie Diagnosen, tut nie so, als wäre es eine Therapie, unterstützt nie eine Schleife, in der du immer wieder Beruhigung suchst, streitet nie über etwas, das es nicht prüfen kann, und bestätigt es auch nicht, fragt nie nach Traumata, und bei einer Krise tritt alles andere zurück: [SAFETY.md](../../SAFETY.md).
 - **Deine Privatsphäre.** Keine Konten, keine Cookies, keine Analyse-Tools und einfache Schritte, damit deine KI-App nicht mit deinen Chats trainiert wird: [PRIVACY.md](../../PRIVACY.md).
 
 ## Was das nicht ist

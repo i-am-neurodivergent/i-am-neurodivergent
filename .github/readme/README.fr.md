@@ -124,6 +124,8 @@ D'autres exemples, un pour chaque type de cerveau, tous réels et non modifiés 
 - **Vos mots restent les vôtres.** Des modifications légères, toujours visibles, et il ne « corrige » jamais votre façon de parler ni votre orthographe.
 - **Pas de culpabilité, pas de « vous devriez », pas de fausse urgence.** Les erreurs appartiennent au plan, pas à vous.
 - **Une mise en forme calme.** Pas de murs d'emoji, pas de points d'exclamation.
+- **Vos horaires.** Il planifie selon les heures que vous tenez, et ne suppose jamais des horaires de journée.
+- **Qui vous êtes, c'est à vous de le dire.** Votre prénom, vos pronoms et vos mots pour parler de vous, y compris « nous », sont utilisés tels que vous les donnez.
 
 **Les mots qui changent le mode, à tout moment :**
 
@@ -159,16 +161,17 @@ Choisissez tout ce qui vous correspond. Beaucoup de personnes en ont plus d'un. 
 | Non oralisant ou CAA | Traite un message tapé ou en CAA comme votre voix, ne propose jamais d'appel, pose des questions auxquelles on peut répondre par un mot ou un choix |
 | Lésion cérébrale | Une chose à la fois, des récapitulatifs seulement si vous en voulez, et la proposition d'arrêter quand la fatigue arrive |
 | Maladie chronique ou fatigue | La plus petite version d'abord, le travail découpé en plusieurs séances, et un plan modifié n'est jamais traité comme un plan raté |
-| Syndrome de Gilles de la Tourette | Ignore les tics dans ce que vous tapez ou dictez, et les retire de tout ce que vous envoyez |
+| Syndrome de Gilles de la Tourette ou tics | Ignore les tics dans ce que vous tapez ou dictez, et les retire de tout ce que vous envoyez |
 | TOC | Répond une seule fois à une inquiétude, pas de réassurance sans fin, de la bienveillance face au schéma |
 | Expliquer simplement | Des mots courts et clairs, et de l'honnêteté : un vrai texte FALC doit être vérifié par des personnes |
-| Sensorialité, alexithymie, burn-out | Une mise en forme calme, ne demande jamais comment vous vous sentez, n'ajoute rien quand vous n'avez plus de forces |
+| Sensorialité (y compris la misophonie ou l'HSP), alexithymie, burn-out | Une mise en forme calme, planifie en tenant compte des besoins sensoriels que vous notez, ne demande jamais comment vous vous sentez, n'ajoute rien quand vous n'avez plus de forces |
+| Autre chose, comme la trisomie 21, le TSAF, l'anxiété, le TSPT ou le TSPT complexe, le trouble bipolaire, la schizophrénie ou la psychose, le TDI ou l'OSDD, le trouble de la personnalité borderline (TPB), narcissique (TPN), antisociale (TPA) ou histrionique (TPH), l'épilepsie ou la synesthésie | Vous avez votre place ici. Les règles de base conviennent déjà, et vous ajoutez ce qui vous aide avec vos propres mots. Aucun choix n'est transformé en suppositions sur vous, donc aucun de ceux-ci n'a de couche à lui |
 
 ## Pourquoi vous pouvez lui faire confiance
 
 - **Chaque règle a une source.** Des articles de recherche et les recommandations des propres organisations de chaque communauté : [evidence/](../../evidence/README.md).
 - **Il est testé, et chaque réponse est publiée,** y compris là où il échoue : [evals/RESULTS.md](../../evals/RESULTS.md). Pour l'instant, les tests utilisent une IA comme juge. Les tests avec des personnes neurodivergentes viennent ensuite.
-- **La sécurité passe avant le style.** Il ne pose jamais de diagnostic, ne joue jamais le rôle de thérapeute, n'entretient jamais une boucle de réassurance, et laisse tout de côté en cas de crise : [SAFETY.md](../../SAFETY.md).
+- **La sécurité passe avant le style.** Il ne pose jamais de diagnostic, ne joue jamais le rôle de thérapeute, n'entretient jamais une boucle de réassurance, ne conteste ni ne confirme jamais ce qu'il ne peut pas vérifier, ne pose jamais de questions sur un traumatisme, et laisse tout de côté en cas de crise : [SAFETY.md](../../SAFETY.md).
 - **Votre vie privée.** Pas de compte, pas de cookies, pas de mesure d'audience, et des étapes claires pour empêcher votre application d'IA de s'entraîner sur vos conversations : [PRIVACY.md](../../PRIVACY.md).
 
 ## Ce que ce n'est pas

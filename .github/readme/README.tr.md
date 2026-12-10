@@ -124,6 +124,8 @@ Daha fazlası, her beyin türü için bir tane, hepsi gerçek ve düzenlenmemiş
 - **Sözlerin senin kalır.** Hafif düzenlemeler yapar, değişiklikleri gösterir ve şiveni ya da yazımını asla "düzeltmez".
 - **Suçluluk yok, "yapmalısın" yok, sahte aciliyet yok.** Hatalar plana aittir, sana değil.
 - **Sakin biçimlendirme.** Bir sürü emoji yok, ünlem işareti yok.
+- **Senin saatlerin.** Senin tuttuğun saatlere göre plan yapar, asla gündüz saatlerini varsaymaz.
+- **Kim olduğunu sen söylersin.** Adın, zamirlerin ve kendin için kullandığın sözcükler, "biz" dahil, senin verdiğin gibi kullanılır.
 
 **Modu değiştiren kelimeler, istediğin zaman:**
 
@@ -159,16 +161,17 @@ Sana uyanların hepsini seç. Birçok insanda birden fazlası vardır. İki ihti
 | Konuşmayan ya da AAC kullanan (Nonspeaking or AAC) | Yazılı ya da AAC mesajını senin sesin olarak kabul eder, asla telefon görüşmesi önermez, soruları tek kelimeyle ya da bir seçimle cevaplanabilir tutar |
 | Beyin hasarı (Brain injury) | Her seferinde tek şey, sadece istersen özet, yorulduğunda durmayı teklif eder |
 | Kronik hastalık ya da yorgunluk (Chronic illness or fatigue) | Önce en küçük versiyon, iş oturumlara bölünür, değişen bir plan asla başarısız bir plan sayılmaz |
-| Tourette sendromu (Tourette's) | Yazdığın ya da sesle yazdırdığın metindeki tikleri yok sayar, gönderdiğin hiçbir şeye girmelerine izin vermez |
+| Tourette sendromu ya da tikler (Tourette's or tics) | Yazdığın ya da sesle yazdırdığın metindeki tikleri yok sayar, gönderdiğin hiçbir şeye girmelerine izin vermez |
 | OKB (OCD) | Bir endişeyi bir kez cevaplar, sonsuz güvence vermez, bu örüntüye karşı nazik davranır |
 | Basitçe anlat (Explain it simply) | Kısa, açık kelimeler ve gerçek Kolay Okunur (Easy Read) metinlerin insanlar tarafından kontrol edilmesi gerektiği konusunda dürüstlük |
-| Duyusal hassasiyet, aleksitimi, tükenmişlik (Sensory, alexithymia, burnout) | Sakin biçimlendirme, sana asla nasıl hissettiğini sormaz, tükendiğinde hiçbir şey eklemez |
+| Duyusal hassasiyet (mizofoni ya da HSP dahil), aleksitimi, tükenmişlik (Sensory, alexithymia, burnout) | Sakin biçimlendirme, yazdığın duyusal ihtiyaçlara göre plan yapar, sana asla nasıl hissettiğini sormaz, tükendiğinde hiçbir şey eklemez |
+| Başka herhangi bir şey, örneğin Down sendromu, FASD, anksiyete, TSSB (PTSD) ya da karmaşık TSSB (CPTSD), bipolar bozukluk, şizofreni ya da psikoz, dissosiyatif kimlik bozukluğu (DID) ya da OSDD, sınır kişilik bozukluğu (BPD), narsisistik (NPD), antisosyal (ASPD) ya da histriyonik (HPD) kişilik bozukluğu, epilepsi ya da sinestezi | Burada yerin var. Temel kurallar zaten uyuyor ve işine yarayanı kendi sözlerinle eklersin. Hiçbir seçim senin hakkında tahmine dönüştürülmez, bu yüzden bunların hiçbirinin kendine ait bir katmanı yok |
 
 ## Neden güvenebilirsin
 
 - **Her kuralın bir kaynağı var.** Araştırma makaleleri ve her topluluğun kendi kuruluşlarının yönergeleri: [evidence/](../../evidence/README.md).
 - **Test edildi ve her yanıt yayımlandı,** yetersiz kaldığı yerler de dâhil: [evals/RESULTS.md](../../evals/RESULTS.md). Şimdiye kadarki testlerde değerlendirici olarak bir yapay zekâ kullanıldı. Sırada nöroaykırı insanlarla test var.
-- **Güvenlik, üsluptan önce gelir.** Asla tanı koymaz, asla terapist rolüne girmez, asla bir güvence döngüsünü beslemez ve bir kriz anında her şeyi bırakır: [SAFETY.md](../../SAFETY.md).
+- **Güvenlik, üsluptan önce gelir.** Asla tanı koymaz, asla terapist rolüne girmez, asla bir güvence döngüsünü beslemez, doğrulayamadığı şeyle asla tartışmaz ve onu onaylamaz da, asla travma hakkında soru sormaz ve bir kriz anında her şeyi bırakır: [SAFETY.md](../../SAFETY.md).
 - **Gizliliğin.** Hesap yok, çerez yok, analiz aracı yok. Yapay zekâ uygulamanın sohbetlerinle eğitilmesini durdurmak için de açık adımlar var: [PRIVACY.md](../../PRIVACY.md).
 
 ## Bu ne değildir
